@@ -1,0 +1,3390 @@
+{
+ "Raw/I_P_ActivatedCarbon.png": {
+  "archive": "art-001.zip",
+  "sha256": "17eb7a1d9936f31b65b9a846efa7dcfc55d84ab461f4e3f7c9ba1ed7633d5d1b"
+ },
+ "Raw/I_P_Alumina.png": {
+  "archive": "art-001.zip",
+  "sha256": "ec7a925ea072cac1a14c3c14f00e2e473a1a983dd239c8a43302539d30211d97"
+ },
+ "Raw/I_P_Aluminium.png": {
+  "archive": "art-001.zip",
+  "sha256": "18de947f94164b9d86052ec352685e6adab68d6e600774e48a95caa98e3a4c2f"
+ },
+ "Raw/I_P_Armoured.png": {
+  "archive": "art-001.zip",
+  "sha256": "2fe0ee12309b94d73c5271b8b9074aa1a55d307be6923800f37b2cdea2bd441d"
+ },
+ "Raw/I_P_AshBinder.png": {
+  "archive": "art-001.zip",
+  "sha256": "5fe10ce8121d2be10e252c6f19272b059a2950a918b8796e020ab3d22889f602"
+ },
+ "Raw/I_P_Assay.png": {
+  "archive": "art-001.zip",
+  "sha256": "74311d6730fa3e3aec721c6b77580fd4772457532fb1c712ac9ad7480e3173f4"
+ },
+ "Raw/I_P_Auriferite.png": {
+  "archive": "art-001.zip",
+  "sha256": "1a7b02aca255caa675ae4fdba3aa4ae5e0e8cfe3629de38ec1755b9752877b5a"
+ },
+ "Raw/I_P_Axlebox.png": {
+  "archive": "art-001.zip",
+  "sha256": "3449c5b2876fe87b022447fed81c96bc31f253fb4c67f035e39c5078fc8b0c6f"
+ },
+ "Raw/I_P_BackingPump.png": {
+  "archive": "art-001.zip",
+  "sha256": "75ca2d812d2660799514ca9194e184f7ac1ba8fa3d1d71ad7b150a251101af8e"
+ },
+ "Raw/I_P_BearingBlank.png": {
+  "archive": "art-001.zip",
+  "sha256": "20cb7cf059c124c0fccdf5b2eb3cc1912963adc67055d47a7bfa141497b4c8dc"
+ },
+ "Raw/I_P_Bearingset.png": {
+  "archive": "art-001.zip",
+  "sha256": "9b8ba1f6e81b0b4548c6cc24b9977dc4e81cfc234f768a8bb0b2cb440aa5f489"
+ },
+ "Raw/I_P_BearingSteel.png": {
+  "archive": "art-001.zip",
+  "sha256": "c17c7eed2ed5f39a05b13b440b0420060bd66545f2784b9ddcebeae66ecd2aa8"
+ },
+ "Raw/I_P_BearingTray.png": {
+  "archive": "art-001.zip",
+  "sha256": "3379e79c11e8256f82cf117dfb18705afc957238f1663a5d072fe851a6cbd2f2"
+ },
+ "Raw/I_P_Bellows.png": {
+  "archive": "art-001.zip",
+  "sha256": "87743ed1f2a39a0690a10a0b5a97b958804fb0b9cbbadc80b28c7c8f9219abd3"
+ },
+ "Raw/I_P_BeltLoad.png": {
+  "archive": "art-001.zip",
+  "sha256": "88d783d31b9c5f9ead7ec4232725e2811de2571bb260a5c4216f6a8477053fc5"
+ },
+ "Raw/I_P_BitterWater.png": {
+  "archive": "art-001.zip",
+  "sha256": "1b9a6928350348c585c2d7b454bc9b8930b5c9b947b8a492c133ba1013160084"
+ },
+ "Raw/I_P_BlackSand.png": {
+  "archive": "art-001.zip",
+  "sha256": "eb149a0283a6477611c512f9f766e992afdc140100bbdf006d02a046d8eb6e6a"
+ },
+ "Raw/I_P_Bleach.png": {
+  "archive": "art-001.zip",
+  "sha256": "fbf825e06566c0333f3e660d5c3f782494cfdf1eef3c478822ba8a116f50962b"
+ },
+ "Raw/I_P_Breccia.png": {
+  "archive": "art-001.zip",
+  "sha256": "06aa13d3a2564e6e9d26532a097d1a4a409652f20783ec74e7ec797177d766ee"
+ },
+ "Raw/I_P_Brimstone.png": {
+  "archive": "art-001.zip",
+  "sha256": "5233689869b58c294b37cdc979fe0896510c7de7b5a10ebe9fa1ac368b58d67c"
+ },
+ "Raw/I_P_Brine.png": {
+  "archive": "art-001.zip",
+  "sha256": "2de2c0c265e18f4e726db4a0bc3fddc88d2e65379d484590c49a8c3723990b18"
+ },
+ "Raw/I_P_Broach.png": {
+  "archive": "art-001.zip",
+  "sha256": "a6c84e43edc240d260d5aeae06cd6335a4b155e9781c6f7a21e445d1ac68ab5c"
+ },
+ "Raw/I_P_Bronze.png": {
+  "archive": "art-001.zip",
+  "sha256": "95f3ca5205781e008b4c445d54ccff9001b3d79d3e911f84a1161386ea377e4f"
+ },
+ "Raw/I_P_Bushing.png": {
+  "archive": "art-001.zip",
+  "sha256": "590fc7066caf50e8afbdb74d6d11f71726b5b1fd809caffae2564fe7acbd8e9d"
+ },
+ "Raw/I_P_Cablehoist.png": {
+  "archive": "art-001.zip",
+  "sha256": "f5d2fadaf78e9d5e0a8606d07a0f1bafaee2931ff3763bb84d4e9b48b2946968"
+ },
+ "Raw/I_P_Capacitor.png": {
+  "archive": "art-001.zip",
+  "sha256": "d7a0bdcbc83b2b89b1e3fd49e6364b3c8720322c9b15ec038eb637d09471c1fe"
+ },
+ "Raw/I_P_CarbonBlack.png": {
+  "archive": "art-001.zip",
+  "sha256": "18ad0ba3da8bd57864cdf90ee94c70ea407e92fe0942a76ef1ccc8b65c12809a"
+ },
+ "Raw/I_P_CarbonBlock.png": {
+  "archive": "art-001.zip",
+  "sha256": "6b00350911deba96223e4df1d41ffc34ae75821e49151bdfa3deb134cc591748"
+ },
+ "Raw/I_P_CarbonBrush.png": {
+  "archive": "art-001.zip",
+  "sha256": "7a796f69d099c9847e613c0b5a04a8d72ddd2a296b7a6a3105227fd593f32293"
+ },
+ "Raw/I_P_Cardstock.png": {
+  "archive": "art-001.zip",
+  "sha256": "bfd51c6a3b0f918d0796ac6536ca8ccc939d5595770dc50dc1ce56a74d2734e0"
+ },
+ "Raw/I_P_Casing.png": {
+  "archive": "art-001.zip",
+  "sha256": "d99904e0e0f75f710fc564d214698480a4657d26c906d3ec17225b3be263362d"
+ },
+ "Raw/I_P_Cassiterite.png": {
+  "archive": "art-001.zip",
+  "sha256": "449c6e196ce7469f3536ffc956e271bda607d11f6a9f5be28802c79a9a93a7fa"
+ },
+ "Raw/I_P_Catalyst.png": {
+  "archive": "art-001.zip",
+  "sha256": "efe3a9aa75261492a0f8e7a616dad259ddda74a37474b527e8cb453e593d660f"
+ },
+ "Raw/I_P_Caustic.png": {
+  "archive": "art-001.zip",
+  "sha256": "8f7b7576e81bbf1631e70c233b911a4b00433ae991168fdf6dba8813b9d14c84"
+ },
+ "Raw/I_P_CellStack.png": {
+  "archive": "art-001.zip",
+  "sha256": "2c9991b9403943b5c0d6bdaa167218b838bde572867a96b2a55c579ce4c1c5f6"
+ },
+ "Raw/I_P_CeramicBed.png": {
+  "archive": "art-001.zip",
+  "sha256": "50ee03fe3d485a082dc20c763fd9822b01b4644da76e63957894b456d0791146"
+ },
+ "Raw/I_P_Chalcopyrite.png": {
+  "archive": "art-001.zip",
+  "sha256": "5cc2c6363055ee2366d6c7c502fbb093512856b737b5db311254c42004978807"
+ },
+ "Raw/I_P_Channel.png": {
+  "archive": "art-001.zip",
+  "sha256": "88788eef77237903ced47c0a28dda525617e52fa65f6b1da049d9eb46a17bcf9"
+ },
+ "Raw/I_P_Charge.png": {
+  "archive": "art-001.zip",
+  "sha256": "07779c76cee18c6fa7f3536108ecfa453901177250d1cbd33cf66573bfbd3271"
+ },
+ "Raw/I_P_ChargedCell.png": {
+  "archive": "art-001.zip",
+  "sha256": "2dc1cc7422dd27ecdd1fd5d7340baba0b4cf2e7cbc3a6ca3da9099f03c1e27d3"
+ },
+ "Raw/I_P_Checkvalve.png": {
+  "archive": "art-001.zip",
+  "sha256": "979e886569e8aa47f3825848d261bb388d953e41a28fedb44d7b4864d2e96ced"
+ },
+ "Raw/I_P_Clay.png": {
+  "archive": "art-001.zip",
+  "sha256": "a3113660c823294fe3cbd96ac9bf7251219ae26eb07cd66bf3008a680bdaeec2"
+ },
+ "Raw/I_P_CleanWafer.png": {
+  "archive": "art-001.zip",
+  "sha256": "9e9d0acff006fbd9000af4849a902172901ae0364acfbddf5d078af913187e98"
+ },
+ "Raw/I_P_Clinker.png": {
+  "archive": "art-001.zip",
+  "sha256": "ec74be547abbbf009031676afe80fa6e6a81c0992f72a37c2a81ee117e851462"
+ },
+ "Raw/I_P_Cloudengine.png": {
+  "archive": "art-001.zip",
+  "sha256": "48aec060f2a637ddf162b3f1aae586c5ef076acf61f273eca13dcefc0014dabb"
+ },
+ "Raw/I_P_Cloudlouvre.png": {
+  "archive": "art-001.zip",
+  "sha256": "3623e9728e9f78b13dc2e47f8a7d3dbe100b3c1525a7c9736968fc43e3779b6e"
+ },
+ "Raw/I_P_CoalFines.png": {
+  "archive": "art-001.zip",
+  "sha256": "9333183c038b318bc263fec2fbf6dc1195305580db20900c44dcc9ccaac2dd05"
+ },
+ "Raw/I_P_CoalTar.png": {
+  "archive": "art-001.zip",
+  "sha256": "8d40f81bf26a1d7c91b22212ea7b9f43b1610224a0b8cbf0e1eb0bedf055a74c"
+ },
+ "Raw/I_P_Coil.png": {
+  "archive": "art-001.zip",
+  "sha256": "fa2bd69de21ede19069e21abddd043e64d7e09784fb1b4558e277e80e23e77af"
+ },
+ "Raw/I_P_Coke.png": {
+  "archive": "art-001.zip",
+  "sha256": "ea105fa3658b502b35b8c1994196621ff3a9fbdc80e132dfe115f3a1a5ae7817"
+ },
+ "Raw/I_P_CokingCoal.png": {
+  "archive": "art-001.zip",
+  "sha256": "62994a2cb5862613cd7f46a05e7e4b01c0f6578f289929087a20ee98cfd830c3"
+ },
+ "Raw/I_P_Coldhead.png": {
+  "archive": "art-001.zip",
+  "sha256": "112894fd7eef04599c2bcebc592b8b7c98d250ce88ce7a9a34b1667fc42fb4cb"
+ },
+ "Raw/I_P_ColdTrap.png": {
+  "archive": "art-001.zip",
+  "sha256": "0fa0e9df27c49db5812d30e249d7c3ff9bd92f944b37931fd644fc904654b56e"
+ },
+ "Raw/I_P_Compressor.png": {
+  "archive": "art-001.zip",
+  "sha256": "a4ce599bd2c2e5f684979872e8c873152f5835f0b33470d690b62cd80a5b9e12"
+ },
+ "Raw/I_P_Compressorskid.png": {
+  "archive": "art-001.zip",
+  "sha256": "7fcfe26d26645ca0b23586996d4ed8eb98fe414752ecbd785691757a4afcf9aa"
+ },
+ "Raw/I_P_Condensate.png": {
+  "archive": "art-001.zip",
+  "sha256": "30990027ace0dd07ee89bed52d1e31dbf29fac8c947a1d57e74625ff4e234d0f"
+ },
+ "Raw/I_P_Contact.png": {
+  "archive": "art-001.zip",
+  "sha256": "6d2913c0e5dff8bed2d6fc63be0ad31a6728e496591996222673b2fa26778f85"
+ },
+ "Raw/I_P_Contactor.png": {
+  "archive": "art-001.zip",
+  "sha256": "1e2d5e1e86051ebfd74fa210b2e57ffa2d4f301714263e7d9272dabad2360150"
+ },
+ "Raw/I_P_Coolant.png": {
+  "archive": "art-001.zip",
+  "sha256": "d1c8aae202b29495953eb124f881b90ce978115048afac351c9628443bb931d9"
+ },
+ "Raw/I_P_Copper.png": {
+  "archive": "art-001.zip",
+  "sha256": "5a13a1951428a365f58ab766185d8c172ac6b5c92b57358c885221a1ad9693e4"
+ },
+ "Raw/I_P_CopperFlake.png": {
+  "archive": "art-001.zip",
+  "sha256": "a3c0b1a549e3cd3917cd382127fb002d3f0b14d23b4f2dee69fd6e4b6127f7f4"
+ },
+ "Raw/I_P_CopperMatte.png": {
+  "archive": "art-001.zip",
+  "sha256": "40939a2c2c96ae237bd1576e725c5d11c45596efee90df6a3db4b0076a0dca3e"
+ },
+ "Raw/I_P_CopperSludge.png": {
+  "archive": "art-001.zip",
+  "sha256": "3e7a38341767c959754fce56825a1b42e75adc11fcf818c877980d614860c40e"
+ },
+ "Raw/I_P_Core.png": {
+  "archive": "art-001.zip",
+  "sha256": "7f8ed974b1914cb77b39d094213dff8cc8dfc04a3492128b90f713a68d9684bb"
+ },
+ "Raw/I_P_Creosote.png": {
+  "archive": "art-001.zip",
+  "sha256": "96a485da5aef24bf84e727840079cf90f0e9cc966cf07a1b267c28306a30302b"
+ },
+ "Raw/I_P_Crucible.png": {
+  "archive": "art-001.zip",
+  "sha256": "781a4ceda09f37535781b1c726a802520c4104fbd602ad4cf860e528660a8913"
+ },
+ "Raw/I_P_Crush.png": {
+  "archive": "art-001.zip",
+  "sha256": "161d9093fff2e8b91d472719a29753fb816a0857dd37dd9d2617c9982354c586"
+ },
+ "Raw/I_P_Cubicle.png": {
+  "archive": "art-001.zip",
+  "sha256": "9eae7dd4499fb41f91e1832f29f1866d853cc1e31b1675b0ddb8c10e3361add7"
+ },
+ "Raw/I_P_CuRod.png": {
+  "archive": "art-001.zip",
+  "sha256": "2d24be4d40ba5f1ac8e6a13570ae1fcc7b0f38906d18b2fd3c0d0e786086f940"
+ },
+ "Raw/I_P_DeckPanel.png": {
+  "archive": "art-001.zip",
+  "sha256": "15d5370295be49d20b792a7eb132425d9b2eaca308b1f4846fc2396b21cbd460"
+ },
+ "Raw/I_P_Die.png": {
+  "archive": "art-001.zip",
+  "sha256": "8898613fa5b969325194fe21c816e62728e528b406850f72ba5eed63ebc18a34"
+ },
+ "Raw/I_P_Dielectric.png": {
+  "archive": "art-001.zip",
+  "sha256": "4b02d76969f64d9a94b0e2f86f3c99d3a4996ca9d7219ac80e61905a97b54503"
+ },
+ "Raw/I_P_DigestLiquor.png": {
+  "archive": "art-001.zip",
+  "sha256": "8c7455e24520d815c4ec1a3a3af5bdfc3dcddb5a7309654f5d46720832bdcfc7"
+ },
+ "Raw/I_P_DrawnBars.png": {
+  "archive": "art-001.zip",
+  "sha256": "efdc0c2b453834fc96aba211465d2c1fcb211e18728f09bd67bab2990d2b9b56"
+ },
+ "Raw/I_P_DrivePack.png": {
+  "archive": "art-001.zip",
+  "sha256": "362a3156713ed8cbcb8e4f2a5af4dbf21d10e8cd2aef7d2c8ae396caecb06cc0"
+ },
+ "Raw/I_P_DriveShaft.png": {
+  "archive": "art-001.zip",
+  "sha256": "984dbeafaf60e51cebd13c747a3919f1c3d0804c80d33802932c0bdb858f522a"
+ },
+ "Raw/I_P_Drum.png": {
+  "archive": "art-001.zip",
+  "sha256": "1a57135dc3aa645bb5044a3c3191b7bc0be7e37217d43bb7ced18af70ecaadf3"
+ },
+ "Raw/I_P_DryCrude.png": {
+  "archive": "art-001.zip",
+  "sha256": "6e24a71b4f6843bf759efac6ab44e055853d7c14eb3efd67ff57e372ab806fa3"
+ },
+ "Raw/I_P_DullBroach.png": {
+  "archive": "art-001.zip",
+  "sha256": "61fead9458638697b901505aa380b63aa685671f25efad07986bcc099f7b9b90"
+ },
+ "Raw/I_P_EmptyTray.png": {
+  "archive": "art-001.zip",
+  "sha256": "c09f2585cf513118a285526d6c9cfe3dcd0ec82184e4d406a369f915437f9b77"
+ },
+ "Raw/I_P_Emulsion.png": {
+  "archive": "art-001.zip",
+  "sha256": "d853d9ae5dc5d38eab7095b1cd09a06ac5bcce427fb2a191b99e99785d416d48"
+ },
+ "Raw/I_P_Escapement.png": {
+  "archive": "art-001.zip",
+  "sha256": "e0fc8cb4c89ea9718edb8edf40fba5ff30f654563e03a8a3703ec993f00fc41c"
+ },
+ "Raw/I_P_Etchant.png": {
+  "archive": "art-001.zip",
+  "sha256": "167098da71e7e6f50a8a87fe599c3784dfc5e830708d330943b53781f71cf9ea"
+ },
+ "Raw/I_P_EtchedPanel.png": {
+  "archive": "art-001.zip",
+  "sha256": "ffffeb3695ae170e13e91dd413e2e19640b6ff4e97ca1191e6c519955ac08883"
+ },
+ "Raw/I_P_Felt.png": {
+  "archive": "art-001.zip",
+  "sha256": "e4ff1e7976b984f25f785cdaf7ef6851df2c73cad7c383c2aa002da2ee40a014"
+ },
+ "Raw/I_P_Ferrite.png": {
+  "archive": "art-001.zip",
+  "sha256": "89e59998ac478f1846a73cb6026a9deca2246228d53fcccfd3c44a9bc843b0b8"
+ },
+ "Raw/I_P_Fieldcage.png": {
+  "archive": "art-001.zip",
+  "sha256": "7a662d057ce1f8ae05afac2cdc66e06ce0347c3294ab7d887c223620913fc49d"
+ },
+ "Raw/I_P_FilterCake.png": {
+  "archive": "art-001.zip",
+  "sha256": "1482608efffa8340e2e02784ff6e8c9b1d5370f1e84273f2dc98366ca1819fc9"
+ },
+ "Raw/I_P_FilterFrame.png": {
+  "archive": "art-001.zip",
+  "sha256": "af745e6fdd2ea72deadbd7f848b6ead6f34cae6fd9e398716e5e2934ef99550f"
+ },
+ "Raw/I_P_FilterMedia.png": {
+  "archive": "art-001.zip",
+  "sha256": "d112ece1a6a15b224b6331dada63236aa89eb619f2d3d78b2c056200717e23c4"
+ },
+ "Raw/I_P_Fireclay.png": {
+  "archive": "art-001.zip",
+  "sha256": "210fa6571b9323361bd8cc3427a1d2ad4d208d568eb393c2ea6c3031164d633a"
+ },
+ "Raw/I_P_Flux.png": {
+  "archive": "art-001.zip",
+  "sha256": "d897688cac464226d8cb7fc3edd38394f449e38973d0aeb4d8fb545002ac20a4"
+ },
+ "Raw/I_P_FlyAsh.png": {
+  "archive": "art-001.zip",
+  "sha256": "8a9bf94f8a01b44cf1d0ff05adcdfb9c760a960d2ff833e166e84310ebc94ea3"
+ },
+ "Raw/I_P_Flywheel.png": {
+  "archive": "art-001.zip",
+  "sha256": "6c69dcf75c139fe92174a32a891e74e0031eef7a82cbb338e28d8bc77ea62639"
+ },
+ "Raw/I_P_Foil.png": {
+  "archive": "art-001.zip",
+  "sha256": "f3229fe16cf90e302aa1e58538966081089f29504e83447b741a7f6adf85ad99"
+ },
+ "Raw/I_P_Gangue.png": {
+  "archive": "art-001.zip",
+  "sha256": "afa3b91096c90044cd8a4305bfc63cedfd9d077376cd37b938d583ab589ade03"
+ },
+ "Raw/I_P_Gauge.png": {
+  "archive": "art-001.zip",
+  "sha256": "1e8279b87ddae415b00f3798086f150c76ef5019d7de00c3c2d188ed0b95a63e"
+ },
+ "Raw/I_P_Gauze.png": {
+  "archive": "art-001.zip",
+  "sha256": "65d574a3f5717f45b7d5c7c021cc8906400029866ac6e95f24817bac4ebd1d74"
+ },
+ "Raw/I_P_Gear.png": {
+  "archive": "art-001.zip",
+  "sha256": "6b9a28effa340f50f216390cf86c16817026451f16140864d080a9646dcf5698"
+ },
+ "Raw/I_P_Getter.png": {
+  "archive": "art-001.zip",
+  "sha256": "81d900d75ab140f9a745a44e1e0d1a8f78ae8d2b0d2466c84753f803d8dd3129"
+ },
+ "Raw/I_P_Girder.png": {
+  "archive": "art-001.zip",
+  "sha256": "71b7b32361df9628addbd6c58a027ae69926b7f15cf6621f8ad9da271b3be5f1"
+ },
+ "Raw/I_P_Glaze.png": {
+  "archive": "art-001.zip",
+  "sha256": "60e382c30ed4a7b5d0cf6f1410b0591809398d094f82831851c8e07fc538e5f3"
+ },
+ "Raw/I_P_Governor.png": {
+  "archive": "art-001.zip",
+  "sha256": "b9590bb8574b9359adcb179ed7d02ce39795922057be6b1adb9dcfcbc40864e8"
+ },
+ "Raw/I_P_GraphiteRod.png": {
+  "archive": "art-001.zip",
+  "sha256": "5f21d438b1ad88e8edc587114cc501cb6578379365c6591ab96b4a86ad525974"
+ },
+ "Raw/I_P_Greenware.png": {
+  "archive": "art-001.zip",
+  "sha256": "7a7780c886d4200500b0bb02a10fe6ba3da7b2bcb19a6455fcf01bb9cb27b8ae"
+ },
+ "Raw/I_P_GridLoad.png": {
+  "archive": "art-001.zip",
+  "sha256": "a4c682ee0642a2bae1548dce86779242ac70e7071239ed1c016c89f6071e38bf"
+ },
+ "Raw/I_P_Grindings.png": {
+  "archive": "art-001.zip",
+  "sha256": "85bc7d43ae6590da92352dc11719df8b87665448777558cae1cda4d9fad5f615"
+ },
+ "Raw/I_P_GrindingWheel.png": {
+  "archive": "art-001.zip",
+  "sha256": "0c5f822cd1d565dd436655b416447b3fe0b464c281791b247953c135a664f9f2"
+ },
+ "Raw/I_P_Grit.png": {
+  "archive": "art-001.zip",
+  "sha256": "1a6923ecb31a67181abec9be413a4e43ffb7b6e12e2473d23ccf8ab1c6b9368e"
+ },
+ "Raw/I_P_Gum.png": {
+  "archive": "art-001.zip",
+  "sha256": "8fada81e8fa27285063b8e026ed4bc529eb15c7991c367abe4a7b2f0916e341c"
+ },
+ "Raw/I_P_Gypsum.png": {
+  "archive": "art-001.zip",
+  "sha256": "42ec502e2c31cde32e7afed22546cbc4df958298d9985c75bac63cdd4ff35cae"
+ },
+ "Raw/I_P_HardenedPin.png": {
+  "archive": "art-001.zip",
+  "sha256": "8008b1b9e718ee63cbb128e03451c8fae461eeed903c8ce70abe64c969d70fe2"
+ },
+ "Raw/I_P_HaulRope.png": {
+  "archive": "art-001.zip",
+  "sha256": "e110eb2bc15b2f95e65431ce2570bc167d6aae7e93fc66deb556628eb8a2cc98"
+ },
+ "Raw/I_P_HaulSkip.png": {
+  "archive": "art-001.zip",
+  "sha256": "15023edaa4c0b557d5d65d1a50525a76d84bb9a8814cd448a2239e22c874849b"
+ },
+ "Raw/I_P_Heatstack.png": {
+  "archive": "art-001.zip",
+  "sha256": "6a9c8be0e405cf6000c9611e5b7309430ee4cf3468b8843ea1e0aec90d4ee6ab"
+ },
+ "Raw/I_P_Hoistcrate.png": {
+  "archive": "art-001.zip",
+  "sha256": "9248fd3ec7d0bb4c0a0c4f74b1e80f9c429cda371dd338662c1a36338b33d101"
+ },
+ "Raw/I_P_HotCase.png": {
+  "archive": "art-001.zip",
+  "sha256": "d2bb5c361f782a6c6a0325fb137aaa2c8e3242d3066ce02543da5641826cfee5"
+ },
+ "Raw/I_P_HotCrude.png": {
+  "archive": "art-001.zip",
+  "sha256": "6192e2b295ee5006c3a15827ba653def2be3351cf4694147fc2409070811c279"
+ },
+ "Raw/I_P_Idler.png": {
+  "archive": "art-001.zip",
+  "sha256": "9c6f0bdbbb4af26d4190362e304bcf656b636e8a9da3e7973e3407e903887489"
+ },
+ "Raw/I_P_Insulator.png": {
+  "archive": "art-001.zip",
+  "sha256": "4ce13abe324cebf9a2a2ed00c8ceee9ee03a052883657a84227cdf74643665d2"
+ },
+ "Raw/I_P_Interferometer.png": {
+  "archive": "art-001.zip",
+  "sha256": "7253bd4ac349711dc760618011eb680400cfc2ea60adc818a537a8c18a4660a0"
+ },
+ "Raw/I_P_Inverter.png": {
+  "archive": "art-001.zip",
+  "sha256": "9d7a4085a8561969a88ae182b4973793e07a3d242d50d3232ad03e31ae768b47"
+ },
+ "Raw/I_P_Iron.png": {
+  "archive": "art-001.zip",
+  "sha256": "19d7de7a72af2db0926763713851bd9ed48430b666586e197a767ea94d20f81b"
+ },
+ "Raw/I_P_Jacket.png": {
+  "archive": "art-001.zip",
+  "sha256": "3af52fce49d3cfe78a1dea72db02bfe36b1984237ba7c4b59a4c2e370ac91102"
+ },
+ "Raw/I_P_Jig.png": {
+  "archive": "art-001.zip",
+  "sha256": "deabb22dad10e8f6e37ebb6774cf325bab4e9071f5ef34221191199f503f0181"
+ },
+ "Raw/I_P_Kilngas.png": {
+  "archive": "art-001.zip",
+  "sha256": "87fbf4ef4458c3ae064ccf9380eb85c24325199d192d724e9139b02dca17d806"
+ },
+ "Raw/I_P_Laminate.png": {
+  "archive": "art-001.zip",
+  "sha256": "8c99e657b1a9255961c84bfd74bbde515a0477a31c72e72d0dcbdab1ee35c8f1"
+ },
+ "Raw/I_P_Laterite.png": {
+  "archive": "art-001.zip",
+  "sha256": "f2c2336e0ef8ae8b5e3e706afa7715b992c8d8d6c4486741b4d8f7a89381478d"
+ },
+ "Raw/I_P_Lead.png": {
+  "archive": "art-001.zip",
+  "sha256": "cdbb5efd5c11c3aaf02694fa4d5b0712150092d3d1a0331f5c670b6686b5c8ba"
+ },
+ "Raw/I_P_LeafChain.png": {
+  "archive": "art-001.zip",
+  "sha256": "9cabe917f57a7a74f64b212351c8ea8789fa28cda39fb53d41be8a5a2fae4ed0"
+ },
+ "Raw/I_P_LensBlank.png": {
+  "archive": "art-001.zip",
+  "sha256": "0f56ec9192fc8e4a4a91731b1d713e4390564aa09b35f34c68e16a20633c5d41"
+ },
+ "Raw/I_P_Liftpump.png": {
+  "archive": "art-001.zip",
+  "sha256": "1c89dffe0859e919acda3c71981fce4e358b623424daab35f41a98c67ae8881c"
+ },
+ "Raw/I_P_Lightoil.png": {
+  "archive": "art-001.zip",
+  "sha256": "673487936303af96d03ab0042568cdd7c249b64d13eeeec72905feeecbbf6148"
+ },
+ "Raw/I_P_LimeMeal.png": {
+  "archive": "art-001.zip",
+  "sha256": "5e858919621742f95b3b0a1bf76f2115f042b3977a1447f5d9378f9ab79d89c3"
+ },
+ "Raw/I_P_Linecondenser.png": {
+  "archive": "art-001.zip",
+  "sha256": "6c145c3d69350b19825ebd4b2d06469fc2690cf354d0c21d9215fed82fa0d896"
+ },
+ "Raw/I_P_Liner.png": {
+  "archive": "art-001.zip",
+  "sha256": "46c5485523053484448cb095d34681b9d708495b23c9f63a0f8e582952af6958"
+ },
+ "Raw/I_P_Liquidiron.png": {
+  "archive": "art-001.zip",
+  "sha256": "769f659e75eb0eb96fc6a6092020687dc89cf4775493ea7fa6dee0ce288c5c04"
+ },
+ "Raw/I_P_LoadedBroach.png": {
+  "archive": "art-001.zip",
+  "sha256": "4e09a3af33b2f1195637526fb7279da783912187c517cfb5752a3e99bc3407c0"
+ },
+ "Raw/I_P_LoadedChamber.png": {
+  "archive": "art-001.zip",
+  "sha256": "1debeecccd5b814809258212684e9fde733fe3849a26ef63866b97f21f5a9638"
+ },
+ "Raw/I_P_LoadedFilter.png": {
+  "archive": "art-001.zip",
+  "sha256": "df1f263419e8fce1a2f3e159f0a5e0c9a29365b46067494a29f149a6dbaf2278"
+ },
+ "Raw/I_P_Log.png": {
+  "archive": "art-001.zip",
+  "sha256": "fb385f951f60dcfce75bc5fd46161d09241e05e1edbfc9fa6f31e1d2c69f7a0f"
+ },
+ "Raw/I_P_Loom.png": {
+  "archive": "art-001.zip",
+  "sha256": "619050aa7f6fe8129a7dd5b1816ea5fd19110a6131981cfba690057eccc1c1d6"
+ },
+ "Raw/I_P_Magnet.png": {
+  "archive": "art-001.zip",
+  "sha256": "22701d3260ed02b58feebfadab7bcf3ad0a5ee122a9ef0dfd923c5bb7a1c1c69"
+ },
+ "Raw/I_P_Manifold.png": {
+  "archive": "art-001.zip",
+  "sha256": "7952b79a8d9d9bbaaabf08910ee8c6a11fa43200d760a036ea309a8fc89a8f01"
+ },
+ "Raw/I_P_Marl.png": {
+  "archive": "art-001.zip",
+  "sha256": "1dfc4a91f3d6a0eb41a26864c4a406ecb0a98107ce3dc11e9e615cfea26860d4"
+ },
+ "Raw/I_P_MaskFilm.png": {
+  "archive": "art-001.zip",
+  "sha256": "3161eed778bd28d7f38dab414cefb1235920550bb5da419e93abff3e70f53df1"
+ },
+ "Raw/I_P_MillScale.png": {
+  "archive": "art-001.zip",
+  "sha256": "a3a2c8d3f7cacfe9637167f3ecff7f5ba40e5554c572af4f6772f325aa3b7e2e"
+ },
+ "Raw/I_P_Mineralfiller.png": {
+  "archive": "art-001.zip",
+  "sha256": "0a82f0e127c3e662b58004c7d5b7d4159f0186e66ee015463f9f504f7875301f"
+ },
+ "Raw/I_P_Mineralpulp.png": {
+  "archive": "art-001.zip",
+  "sha256": "0becf5da664df5efb1038fb7b8a42da2a4e4a5cebaca7634937e36bc898deb1b"
+ },
+ "Raw/I_P_MineralSalt.png": {
+  "archive": "art-001.zip",
+  "sha256": "f0b89aa3f9c91ee9775588cb05f4d5e4f64fa2a93ea6dc5bf2a6dce41b6c103b"
+ },
+ "Raw/I_P_Mirror.png": {
+  "archive": "art-001.zip",
+  "sha256": "1b742bcb8d71e8f7d3a63b848dfa5b8e6385bd9b3cbdae2a534010a6ef84f05f"
+ },
+ "Raw/I_P_MirrorBlank.png": {
+  "archive": "art-001.zip",
+  "sha256": "fe747db97ba5eb1c56e04f46add47359e4aac8035e0eeb9dc0a124502a454a72"
+ },
+ "Raw/I_P_Motor.png": {
+  "archive": "art-001.zip",
+  "sha256": "d12a2e38df736bb6bbd453b4b1b9fd486e8a399fc68cef4903eeda1fb02e867c"
+ },
+ "Raw/I_P_Naphtha.png": {
+  "archive": "art-001.zip",
+  "sha256": "dc914827a0c7db5c09fe9d3e46416481dbfd69a9dc0747a856253e3950256761"
+ },
+ "Raw/I_P_OpticalFlat.png": {
+  "archive": "art-001.zip",
+  "sha256": "0439041fe6a8225895ef159f977ae7d5c4a07a84623c6281d607592329602197"
+ },
+ "Raw/I_P_OT_AluminaSolution.png": {
+  "archive": "art-001.zip",
+  "sha256": "31dc516fbaba7d95e02e3a3d19522e0feb482d0582705c7e6007f7c22c1f658d"
+ },
+ "Raw/I_P_OT_AluminumCasing.png": {
+  "archive": "art-001.zip",
+  "sha256": "73ded0c71e80b3aa888a3840a674af4a23edbb4f603657461d9f28d1f04b69b4"
+ },
+ "Raw/I_P_OT_AluminumIngot.png": {
+  "archive": "art-001.zip",
+  "sha256": "a3d5a784877991a215e3399293d236e69e3b342ae656f3c8838c81731c2b5428"
+ },
+ "Raw/I_P_OT_AluminumPlate.png": {
+  "archive": "art-001.zip",
+  "sha256": "e25d8a6873e564b3203a49ef4f6156ca246714a757693dd75190fa62cc5708c0"
+ },
+ "Raw/I_P_OT_AluminumPlateReinforced.png": {
+  "archive": "art-001.zip",
+  "sha256": "5d97b7c2cb1dabd6fc419e73723c6b4541342790c5bd8c8a12e34602ded54bf7"
+ },
+ "Raw/I_P_OT_AluminumScrap.png": {
+  "archive": "art-001.zip",
+  "sha256": "8b94558800602470e2738bcf167f1e3fc8b6987a9643f65eaee11a8365605918"
+ },
+ "Raw/I_P_OT_AshBinder.png": {
+  "archive": "art-001.zip",
+  "sha256": "03779787ac164fa1a27a5b3e7016c8901c3a9463f7620ba7b895b03b5c300e4e"
+ },
+ "Raw/I_P_OT_BlackSand.png": {
+  "archive": "art-001.zip",
+  "sha256": "1e13b31b5f056c88c99faae08c028bc4953ae34d8366a12916c5ff52a958b6c4"
+ },
+ "Raw/I_P_OT_Cable.png": {
+  "archive": "art-001.zip",
+  "sha256": "ea1f66804acafb86fde95ccc3e874d8bbe9213c27cc5875a25cc67ec9a3d8f51"
+ },
+ "Raw/I_P_OT_Cement.png": {
+  "archive": "art-001.zip",
+  "sha256": "108d274b233249d6958e0dd241b8c6c07dfd4c65442088c7b19471a87246d029"
+ },
+ "Raw/I_P_OT_CircuitBoard.png": {
+  "archive": "art-001.zip",
+  "sha256": "35c28790b65362fe9ffb944bffeb36a144b9dc8ff7283be37b26f60f7f42ec06"
+ },
+ "Raw/I_P_OT_CircuitBoardHighSpeed.png": {
+  "archive": "art-001.zip",
+  "sha256": "c7e76a34089d467d0ff38bb96d6f35e02375a88b9be331f764227997e48c715c"
+ },
+ "Raw/I_P_OT_CompactedCoal.png": {
+  "archive": "art-001.zip",
+  "sha256": "1e6ec0e89080c7e81e395a72597dae6ca7ebc46d0a6a8dc5cd52f412b4eb6dc2"
+ },
+ "Raw/I_P_OT_Computer.png": {
+  "archive": "art-001.zip",
+  "sha256": "25f2fbbfbdd7c2ad1cd6b9d24ad61b742617d4900d380b41bb8300fd61018c4d"
+ },
+ "Raw/I_P_OT_ComputerSuper.png": {
+  "archive": "art-001.zip",
+  "sha256": "da8cc10a9a5b3a02f5b4ffc09cda5342377ded1a8aa588461cdac08d29e1e363"
+ },
+ "Raw/I_P_OT_Condensate.png": {
+  "archive": "art-001.zip",
+  "sha256": "21bc8a252fd5f49acc91657c25842391ce6d60585f842a7e9785a11916f36c34"
+ },
+ "Raw/I_P_OT_ConverterTap.png": {
+  "archive": "art-001.zip",
+  "sha256": "0eeb2ba8ead0ad128f6ba628ed136ecfa5925d3c80428ec8f0a48201054bcf2c"
+ },
+ "Raw/I_P_OT_CoolingSystem.png": {
+  "archive": "art-001.zip",
+  "sha256": "ca75fbf523172924eb2e5e1308fb13e5bd0db967eb55482e99d87f0aa4230580"
+ },
+ "Raw/I_P_OT_CopperDust.png": {
+  "archive": "art-001.zip",
+  "sha256": "3b6d92e8c2655a0e873e799458ca8650083d38cd55db3bae21b7f1d62dbbe4de"
+ },
+ "Raw/I_P_OT_CopperSheet.png": {
+  "archive": "art-001.zip",
+  "sha256": "1924414ae17bde6ac63962a4f1c0faf8fe7993880446570415bf6475cd7a50fd"
+ },
+ "Raw/I_P_OT_CrystalOscillator.png": {
+  "archive": "art-001.zip",
+  "sha256": "350c17ee7369c352bc119bdb0684b1d308809ca3e00a915fd1365499bbca2156"
+ },
+ "Raw/I_P_OT_CuAnode.png": {
+  "archive": "art-001.zip",
+  "sha256": "162f06e79c27be567618aef13e7e82d494e3389d8d216ae21debf49000d3d877"
+ },
+ "Raw/I_P_OT_CuCathode.png": {
+  "archive": "art-001.zip",
+  "sha256": "db236ce33632dd88e7419129544a0cece69ac4fcd334fc2191aa17c0b4d73a54"
+ },
+ "Raw/I_P_OT_CuHarvest.png": {
+  "archive": "art-001.zip",
+  "sha256": "a6055f8b520c4c27a18b7d9203c982e0ce88f902c676cf250be7bae61876ae9c"
+ },
+ "Raw/I_P_OT_CuMesh.png": {
+  "archive": "art-001.zip",
+  "sha256": "8730900aee369c61ce5ac9da20ad5cecf3b76ef7bebc9f39a8b0c9b2ac1a71c6"
+ },
+ "Raw/I_P_OT_CuResidue.png": {
+  "archive": "art-001.zip",
+  "sha256": "40ba0aeb2226b2e6793ff15ef4390ce065a7bbe5324376f65c9fa2ab3ec925e9"
+ },
+ "Raw/I_P_OT_CuSlag.png": {
+  "archive": "art-001.zip",
+  "sha256": "c07b40ccc604adcb720a5bf30dbf4045074ebccf0f12a4a62ff856a7f69e5246"
+ },
+ "Raw/I_P_OT_CuTrim.png": {
+  "archive": "art-001.zip",
+  "sha256": "3ae27bc69ff1c07880fbf82f81c94ee2e5146ac384249ba6f412ddc76513c007"
+ },
+ "Raw/I_P_OT_CuTube.png": {
+  "archive": "art-001.zip",
+  "sha256": "969d35194b980f1eaa65ca2b7e504f223a1ad9d4773bcc57fba4c15ce5ee556d"
+ },
+ "Raw/I_P_OT_DarkEnergy.png": {
+  "archive": "art-001.zip",
+  "sha256": "e5e99adeaf3be37f1f37854d8768d0f71bed6900036ad7cdb59eb61cc448df26"
+ },
+ "Raw/I_P_OT_DarkMatter.png": {
+  "archive": "art-001.zip",
+  "sha256": "3d1eb52f3b6655efece6fe6fc22c856f00c02620642cd540e3e65d141eb13aa9"
+ },
+ "Raw/I_P_OT_Diamond.png": {
+  "archive": "art-001.zip",
+  "sha256": "fc4d54cc9c95ad0292a7adfacc9b6a9e43b599c376ebe67abb0a6818b240991f"
+ },
+ "Raw/I_P_OT_Dielectric.png": {
+  "archive": "art-001.zip",
+  "sha256": "d5b742a2fa471e02b84949ab6259cdd56ef528797a6b5d9c7483304675fb4f93"
+ },
+ "Raw/I_P_OT_DissolvedSilica.png": {
+  "archive": "art-001.zip",
+  "sha256": "9a50f83f201712cae456688f9e0c7dc12c5eda4dc1eb6b1ad93faa9f837e8174"
+ },
+ "Raw/I_P_OT_DullBroach.png": {
+  "archive": "art-001.zip",
+  "sha256": "7b83d0886800b0cf2de878cbba9b5dd08110ef01f2f9190438bc7bb344d53f86"
+ },
+ "Raw/I_P_OT_ElectromagneticControlRod.png": {
+  "archive": "art-001.zip",
+  "sha256": "60525b99df16508c523e7e52718dbca88c3532a5ca2b9b32aca50866bcee10e8"
+ },
+ "Raw/I_P_OT_Fabric.png": {
+  "archive": "art-001.zip",
+  "sha256": "66257c6a5090725e88956a58d01fa7225cf1d30a7332492781fb056d61cfe82c"
+ },
+ "Raw/I_P_OT_FicsiteIngot.png": {
+  "archive": "art-001.zip",
+  "sha256": "c38fc410c698d4b1a97725ec4559396155a007b3f6f468f9ca471b152574f588"
+ },
+ "Raw/I_P_OT_FicsiteMesh.png": {
+  "archive": "art-001.zip",
+  "sha256": "25b27bfcb22460f913f73ec0830e7b7af1f8a92870fbef92735c715c1647d238"
+ },
+ "Raw/I_P_OT_Ficsonium.png": {
+  "archive": "art-001.zip",
+  "sha256": "34365bec93b55e0a855e721623b3ce7851f1a0b15bde268e10d26672d7781def"
+ },
+ "Raw/I_P_OT_FluidCanister.png": {
+  "archive": "art-001.zip",
+  "sha256": "824221c07550f14b036b4ad3392561107647cdea30e0c9ca5ec97ea4eeaf6389"
+ },
+ "Raw/I_P_OT_Flux.png": {
+  "archive": "art-001.zip",
+  "sha256": "9612f9e3e2bf3a811121d1df0a0443f2a20fb4532a97d33155c5e14b64bf1c8d"
+ },
+ "Raw/I_P_OT_Gangue.png": {
+  "archive": "art-001.zip",
+  "sha256": "7f473e37360dd0c26f8ae674980fae9bb876995cc3c54790645737f49ea9d818"
+ },
+ "Raw/I_P_OT_GasTank.png": {
+  "archive": "art-001.zip",
+  "sha256": "0f7a0df80b413966b0aae752bac95203635ffb3dd820b9e82dbbc9571774f120"
+ },
+ "Raw/I_P_OT_GoldIngot.png": {
+  "archive": "art-001.zip",
+  "sha256": "553941e237ebfe62be7df8a194d144c3cf39e241075b454060b2b0e7e9dc0b6d"
+ },
+ "Raw/I_P_OT_HeavyOilResidue.png": {
+  "archive": "art-001.zip",
+  "sha256": "e607c96d6174f17bea0b5f6acb10de647138a5711d139d248c952c9ac7f79a11"
+ },
+ "Raw/I_P_OT_HighSpeedConnector.png": {
+  "archive": "art-001.zip",
+  "sha256": "7d97d6081c073feb0bd0860bfe9a983d341517407e09fb42d7f988acfd6b4ba7"
+ },
+ "Raw/I_P_OT_HighSpeedWire.png": {
+  "archive": "art-001.zip",
+  "sha256": "f9ab33ed572dac22c9f2d970c3e973ddf3c68be02e090b748fd16dfebdb57919"
+ },
+ "Raw/I_P_OT_IronPlate.png": {
+  "archive": "art-001.zip",
+  "sha256": "d7d2a645a8a7e8c06b6a59bbc621e7363179de435379349fda174415c97b867e"
+ },
+ "Raw/I_P_OT_IronPlateReinforced.png": {
+  "archive": "art-001.zip",
+  "sha256": "5eacd5465c9de17e3eff2fa68b80d46018c91be61e0b7d3f83c9831edb4bf6ef"
+ },
+ "Raw/I_P_OT_IronRod.png": {
+  "archive": "art-001.zip",
+  "sha256": "6404fa34700b92b6ad5585c4a149d2ce4770804046747f107aa0078d4bfb7ede"
+ },
+ "Raw/I_P_OT_IronScrew.png": {
+  "archive": "art-001.zip",
+  "sha256": "afe202702ea4b2b93623abc503a4fe69e47fcae6efb07e870ee86ca8cdaed1c4"
+ },
+ "Raw/I_P_OT_LiquidFuel.png": {
+  "archive": "art-001.zip",
+  "sha256": "692324c1986e21760bacfea4dd786416017c56ada34e16301d5c56b8d1a84f69"
+ },
+ "Raw/I_P_OT_ModularFrame.png": {
+  "archive": "art-001.zip",
+  "sha256": "5634740cb549cbc5538837acc3f69dd668e6484dce9dbe8482340e8213edc51c"
+ },
+ "Raw/I_P_OT_ModularFrameFused.png": {
+  "archive": "art-001.zip",
+  "sha256": "17b1997f676b90eb18b148f9c3cc31381065d513d8ada14c944ad11de601314a"
+ },
+ "Raw/I_P_OT_ModularFrameHeavy.png": {
+  "archive": "art-001.zip",
+  "sha256": "ea7d691df4a12d6a012b76042dae8ea664b63ccff7ed8236b9a84fcea725f9bd"
+ },
+ "Raw/I_P_OT_ModularFrameLightweight.png": {
+  "archive": "art-001.zip",
+  "sha256": "b13cc80fb224244e74242c7106851e1154821466dac2c7e6d460c0ddd941c608"
+ },
+ "Raw/I_P_OT_Motor.png": {
+  "archive": "art-001.zip",
+  "sha256": "ba226929d8397932bd0e85e820a6960fa50186a26b8fcf6ef90257f684207ebf"
+ },
+ "Raw/I_P_OT_MotorLightweight.png": {
+  "archive": "art-001.zip",
+  "sha256": "b537b99f101fdd1c0f198e2640c37ab1ad48d504a5ffdbd771e9f87cb619f1b3"
+ },
+ "Raw/I_P_OT_NitricAcid.png": {
+  "archive": "art-001.zip",
+  "sha256": "729e54c4a3b47e173103b19e19deb74bc42d3c7767692c06b135dd3cc3ded30b"
+ },
+ "Raw/I_P_OT_NonFissibleUranium.png": {
+  "archive": "art-001.zip",
+  "sha256": "3296ca51ebb8ab54d656c0b458153f3a6d2b7da03fdc4683370294224fa910cf"
+ },
+ "Raw/I_P_OT_OreBauxite.png": {
+  "archive": "art-001.zip",
+  "sha256": "09633d8390457005dd046ac7d93f36f40b8497d859cedca1b4de2dfd7ac6cc27"
+ },
+ "Raw/I_P_OT_OreCopper.png": {
+  "archive": "art-001.zip",
+  "sha256": "e76d7ade3bdb04b7bd62956c2239c765b45a342b2d1723f49b5832bb391365d7"
+ },
+ "Raw/I_P_OT_OreGold.png": {
+  "archive": "art-001.zip",
+  "sha256": "fff36c48c32a020793b400610f155813bf1ae582d659b5de73956068da3089f4"
+ },
+ "Raw/I_P_OT_OreUranium.png": {
+  "archive": "art-001.zip",
+  "sha256": "7fc3f8c18ca093efe1e34f761e9291072be03b2ac8e4f00c5096226227c26f1a"
+ },
+ "Raw/I_P_OT_PackagedAlumina.png": {
+  "archive": "art-001.zip",
+  "sha256": "2304250b7737042d76737a7ca139986046e849dc00135c5edc72f95660749c62"
+ },
+ "Raw/I_P_OT_PackagedNitricAcid.png": {
+  "archive": "art-001.zip",
+  "sha256": "ae0bb17c06689699bdf9c16ff21e2234bfdce47b2d2f54d45405baffd162047b"
+ },
+ "Raw/I_P_OT_PackagedNitrogenGas.png": {
+  "archive": "art-001.zip",
+  "sha256": "02c770ca643d20cddebcac01de0a72220e34db7ee5e7141d1219662945ef2b45"
+ },
+ "Raw/I_P_OT_PackagedOilResidue.png": {
+  "archive": "art-001.zip",
+  "sha256": "4286f351296911f81c54f5833afd29bd8b255b9b904aeeebb78e8b7d08aa997f"
+ },
+ "Raw/I_P_OT_PackagedSulfuricAcid.png": {
+  "archive": "art-001.zip",
+  "sha256": "c4efc5afafb1783199c2f6dde47d2190768246bba070ade259983e3ac8c6ef74"
+ },
+ "Raw/I_P_OT_PetroleumCoke.png": {
+  "archive": "art-001.zip",
+  "sha256": "bf5b6f7773ac1620265077e53adaf208fdb9ef6fa8ed2931b42fcbe893ec66ec"
+ },
+ "Raw/I_P_OT_Plastic.png": {
+  "archive": "art-001.zip",
+  "sha256": "58bec3a4ee963ef097bd29c12a10ba82810db80db294b6cabefc571dec39deb2"
+ },
+ "Raw/I_P_OT_PlutoniumCell.png": {
+  "archive": "art-001.zip",
+  "sha256": "fbf9fefaae16f45a4dde012b8d18dede400303f77e0f40ab80bbda71a86dab63"
+ },
+ "Raw/I_P_OT_PlutoniumPellet.png": {
+  "archive": "art-001.zip",
+  "sha256": "f1fff9d179b7aba0c06cc255be1d1039ed018d3ce526f42599771abd8da787f0"
+ },
+ "Raw/I_P_OT_PolymerResin.png": {
+  "archive": "art-001.zip",
+  "sha256": "141bb80ba60b9458e9982202bae52bea300f7dd9097845c6d9d45fe2a8228e9c"
+ },
+ "Raw/I_P_OT_PressureConversionCube.png": {
+  "archive": "art-001.zip",
+  "sha256": "48accda8795b07fea311e22b00c03d6a26dd869e92d90db8303eccd20169ab86"
+ },
+ "Raw/I_P_OT_QuantumEnergy.png": {
+  "archive": "art-001.zip",
+  "sha256": "4974cae320afbe2aa9a8a42c53145fe6d5f2dd2404ecefa02cbdafd101f17360"
+ },
+ "Raw/I_P_OT_QuantumOscillator.png": {
+  "archive": "art-001.zip",
+  "sha256": "e18fd6555c912a2e587e7df556b0e83a2dee266c194a5d6d35fc7d9a91212770"
+ },
+ "Raw/I_P_OT_QuartzCrystal.png": {
+  "archive": "art-001.zip",
+  "sha256": "8d189f71d4f2532a40d5087c928e8a97a5a8ce9fce43d7a53ab730b2def7f266"
+ },
+ "Raw/I_P_OT_RawQuartz.png": {
+  "archive": "art-001.zip",
+  "sha256": "3c17b203e1c0960be662ddc2f62a525084b78884a2c3434e8918011c7d619206"
+ },
+ "Raw/I_P_OT_Rotor.png": {
+  "archive": "art-001.zip",
+  "sha256": "196bcc540326d082881de731e45318ea1dcba5e91f192595e8f94129c6eeca65"
+ },
+ "Raw/I_P_OT_Rubber.png": {
+  "archive": "art-001.zip",
+  "sha256": "df5b321e02a7243d084a92ab03d249d24df50d51d5102eeb7292782015eb52a8"
+ },
+ "Raw/I_P_OT_SAM.png": {
+  "archive": "art-001.zip",
+  "sha256": "824c4cbac38e5aad7577e866a824ef8527264efd6534f62fe3295542b3c3ea0e"
+ },
+ "Raw/I_P_OT_SAMFluctuator.png": {
+  "archive": "art-001.zip",
+  "sha256": "0e9f2756a4153b1c40304fd52c1668c91bed0a1df2268bd988152bb93de763ef"
+ },
+ "Raw/I_P_OT_SAMIngot.png": {
+  "archive": "art-001.zip",
+  "sha256": "5d40ba3d35a58ad277f1dff2eac1e13ed7f557ed8a6a20dd7a2fe424263e8409"
+ },
+ "Raw/I_P_OT_Silica.png": {
+  "archive": "art-001.zip",
+  "sha256": "7e97356320eafb4d80e72a39c2e8f2a4cbf6b438c2f8e20ff73f5b3a11fcad55"
+ },
+ "Raw/I_P_OT_SingularityCell.png": {
+  "archive": "art-001.zip",
+  "sha256": "38be4363ce06a2a3c7ef4a8bb80410302957075748348c35427b326627c53994"
+ },
+ "Raw/I_P_OT_SmelterGas.png": {
+  "archive": "art-001.zip",
+  "sha256": "5a3381be99acd015df76d757a50146e8a91497faf210145a8366fba0ce2af5bd"
+ },
+ "Raw/I_P_OT_SolderWire.png": {
+  "archive": "art-001.zip",
+  "sha256": "995c55ca2f4e282baa56864990c8ebbf8ae6553ddbdeef7d51d73c9956885b4f"
+ },
+ "Raw/I_P_OT_SpaceElevatorPart_1.png": {
+  "archive": "art-001.zip",
+  "sha256": "641a7e65788e8fdd437f605e7a22e5613d9650d1ee5c648b4b9b23a0d3c83e8d"
+ },
+ "Raw/I_P_OT_SpaceElevatorPart_10.png": {
+  "archive": "art-001.zip",
+  "sha256": "5f26f6282880070b9c253c594433841a35286d6a949d7552af0a6122ac7e50d3"
+ },
+ "Raw/I_P_OT_SpaceElevatorPart_11.png": {
+  "archive": "art-001.zip",
+  "sha256": "9fd0019e8a74b16c092099b7e0870dbc6b1bf6b8fa313daba314edf78e66f609"
+ },
+ "Raw/I_P_OT_SpaceElevatorPart_12.png": {
+  "archive": "art-001.zip",
+  "sha256": "ad2e351bc7af669108556d77a767ab3b298354da2f2bd6615f3ffc059bb76f14"
+ },
+ "Raw/I_P_OT_SpaceElevatorPart_2.png": {
+  "archive": "art-001.zip",
+  "sha256": "f801df5e134fe8b5c08786d6f8745b621b1f5ae080da56485d0d3b41bb829416"
+ },
+ "Raw/I_P_OT_SpaceElevatorPart_3.png": {
+  "archive": "art-001.zip",
+  "sha256": "ba15da888287dc8b00e4a33efb26203c0471f9135ea3f18d4faa4311c4ae1a0a"
+ },
+ "Raw/I_P_OT_SpaceElevatorPart_4.png": {
+  "archive": "art-001.zip",
+  "sha256": "42f9edc7585318f01f39d819662e7f7a2e1809b7e49a1a2adb2cd9fb11d0de0e"
+ },
+ "Raw/I_P_OT_SpaceElevatorPart_5.png": {
+  "archive": "art-001.zip",
+  "sha256": "ebbd254235c1874e852a0803733efaf5ac19569de5e21c000c92180340bda3f0"
+ },
+ "Raw/I_P_OT_SpaceElevatorPart_6.png": {
+  "archive": "art-001.zip",
+  "sha256": "13427ed0ab2ba867e5d502cf6cca2d97a5b9d7e7c2ac9b23c5242351a328c46d"
+ },
+ "Raw/I_P_OT_SpaceElevatorPart_7.png": {
+  "archive": "art-001.zip",
+  "sha256": "bee8d8878c5cc505017c9778d3e08355168aab738f642dc0a49b414209435a10"
+ },
+ "Raw/I_P_OT_SpaceElevatorPart_8.png": {
+  "archive": "art-001.zip",
+  "sha256": "c9abfedef70d097c1c265740c7982c7bbaa2f1b7e81f0acab93fecc3191d698c"
+ },
+ "Raw/I_P_OT_SpaceElevatorPart_9.png": {
+  "archive": "art-001.zip",
+  "sha256": "bd23abe5b3e56223f111b2de24944ba14bea1d830aa8b19ad45ca58458d857f4"
+ },
+ "Raw/I_P_OT_SpentLiquor.png": {
+  "archive": "art-001.zip",
+  "sha256": "ab4859dc25dac48b2bf5563bc7137f5f9f4b11fcb2fbdd34ed7d33eb541f9daa"
+ },
+ "Raw/I_P_OT_Stator.png": {
+  "archive": "art-001.zip",
+  "sha256": "16640dceadef2e4deeac8ff08f0ea8f9b88fdc188ae2669fd2e3524d3de3b09a"
+ },
+ "Raw/I_P_OT_SteelIngot.png": {
+  "archive": "art-001.zip",
+  "sha256": "1d1c77485fc1141dd749f4d0270e64d6743882a423e1c5acb75f0d1eef8af65a"
+ },
+ "Raw/I_P_OT_SteelPipe.png": {
+  "archive": "art-001.zip",
+  "sha256": "5a27886ff1f625448ae8caf9de784ebaa35381735f77f956c766dc40452c1bcf"
+ },
+ "Raw/I_P_OT_SteelPlate.png": {
+  "archive": "art-001.zip",
+  "sha256": "c6b1535ee45702fdf4cbf2372c189e2907bb923a324224bc7b280447605bf4dd"
+ },
+ "Raw/I_P_OT_SteelPlateReinforced.png": {
+  "archive": "art-001.zip",
+  "sha256": "792a06afa6caf104d094c6fa4f9175ed80b6a9efa24a8eaf9c61a928e2ca32bf"
+ },
+ "Raw/I_P_OT_Sulfur.png": {
+  "archive": "art-001.zip",
+  "sha256": "dac981bd6233b89b35094473c0da124b5e42be95d2d9d77145708e2cd8ad1c43"
+ },
+ "Raw/I_P_OT_SulfuricAcid.png": {
+  "archive": "art-001.zip",
+  "sha256": "4c47e876ff15eface50240655f41c1d43d481d355bca4ff46cceb44de70d9b1d"
+ },
+ "Raw/I_P_OT_SumpOil.png": {
+  "archive": "art-001.zip",
+  "sha256": "bd46704fd53f9bb2fd9b35dbe0bc385de2bbcf1c154d6c10109bd4d6737f573d"
+ },
+ "Raw/I_P_OT_TemporalProcessor.png": {
+  "archive": "art-001.zip",
+  "sha256": "631ff5fdfac4af7f3e1ebeaf738f2a93b809f77fcfb2143ae4a98547f409e1c1"
+ },
+ "Raw/I_P_OT_TimeCrystal.png": {
+  "archive": "art-001.zip",
+  "sha256": "1b66c0c9f94717295f33d9ddcb58e0798f07c314cf84dab4c513e5c47aaa617a"
+ },
+ "Raw/I_P_OT_UraniumCell.png": {
+  "archive": "art-001.zip",
+  "sha256": "19e2c0d5f87777e64a7f8fc46a3f27943b2de634cc6eacbe5ec794f6e412f1f8"
+ },
+ "Raw/I_P_OT_WetZeolite.png": {
+  "archive": "art-001.zip",
+  "sha256": "36b88f1035c937caa0fa4aaa5ca53a3b5890b42a31f543e813006e4be34cc0e3"
+ },
+ "Raw/I_P_OT_Wire.png": {
+  "archive": "art-001.zip",
+  "sha256": "57c41e37950bc7f413aaea90e3fcd7464f9babe8c9389e77dc70f475652be45d"
+ },
+ "Raw/I_P_PackingRing.png": {
+  "archive": "art-001.zip",
+  "sha256": "201431bf0c9730dbf788c781264a75ff469329c4cd192e2c73123eb9b7dd1fb9"
+ },
+ "Raw/I_P_Pallet.png": {
+  "archive": "art-001.zip",
+  "sha256": "0c12abbbf68bc85c388b49f22f9ac918e7a71647fcc23d2de45cd8448d7f36d9"
+ },
+ "Raw/I_P_Pattern.png": {
+  "archive": "art-001.zip",
+  "sha256": "c0de42028d68876bbe24cc839118e13d609c6afafa1a849a623970fed3143f0a"
+ },
+ "Raw/I_P_Pellet.png": {
+  "archive": "art-001.zip",
+  "sha256": "9d545d52abb8dbc6260f773ff81e2ecc3212ec3659866fecabe4414c3818b114"
+ },
+ "Raw/I_P_Pitch.png": {
+  "archive": "art-001.zip",
+  "sha256": "86b14f61ebbb4df35b9d41d907cb86f3f37989b22598635172cac5cb2ce7e644"
+ },
+ "Raw/I_P_PolishingPad.png": {
+  "archive": "art-001.zip",
+  "sha256": "fc1a86b04e3ffd309036e4ad642ea08f5428e99ec9e5ecc24df2a764a6c6a77f"
+ },
+ "Raw/I_P_Porcelain.png": {
+  "archive": "art-001.zip",
+  "sha256": "313ddcf21008089a3b04fc9ff51cef5eee57f7495c3aaae94a56b08df89321ab"
+ },
+ "Raw/I_P_Potting.png": {
+  "archive": "art-001.zip",
+  "sha256": "445d228a5a71c207ee89c6ec94da05dcb527778a35ea6b98c2421cd1886a2adc"
+ },
+ "Raw/I_P_Poweredwinch.png": {
+  "archive": "art-001.zip",
+  "sha256": "6db46a27e1f8be419edeea25f825031d7dcb7babe10863046ed31acefc05c93c"
+ },
+ "Raw/I_P_PressKit.png": {
+  "archive": "art-001.zip",
+  "sha256": "ccbac07a349ac7cc54f6e07246a1f8517c38bc5abe9e4f38b4dd11bf33ad3a2c"
+ },
+ "Raw/I_P_Pressurebed.png": {
+  "archive": "art-001.zip",
+  "sha256": "cba913fe47ffe268593cb318844d0905f1f73d7aa3590a9d1c595e77d3b12d79"
+ },
+ "Raw/I_P_Prism.png": {
+  "archive": "art-001.zip",
+  "sha256": "55f1624cd07a3ceba0e10d1f7316127cdf59796d15e3f6536a30567fb4e7cba4"
+ },
+ "Raw/I_P_Quartzite.png": {
+  "archive": "art-001.zip",
+  "sha256": "038d9e2a9426abf01ceba7023b1ac292ce5c0eb8169cf49fc30539711d7a4313"
+ },
+ "Raw/I_P_Quicklime.png": {
+  "archive": "art-001.zip",
+  "sha256": "b305c243d7dee5acfb23f591bcf2deec2bfa55c89471aebac5931ba56444123b"
+ },
+ "Raw/I_P_Rack.png": {
+  "archive": "art-001.zip",
+  "sha256": "19dd6ca96a711fef826f92dbf466a59480805a03ef048e56f1b3779519237216"
+ },
+ "Raw/I_P_Redsand.png": {
+  "archive": "art-001.zip",
+  "sha256": "6caed6659f58864535290525a0c2344dec2e02217701141268c9f8aab2045776"
+ },
+ "Raw/I_P_Refractory.png": {
+  "archive": "art-001.zip",
+  "sha256": "2b6565fc9317eb8b582fef212e20eaa7d861d1e874a90038a8d6ba450796a95a"
+ },
+ "Raw/I_P_Resin.png": {
+  "archive": "art-001.zip",
+  "sha256": "d910f679136808cf3df4e922bfa2190422dd41fd36c09529c8d5bcd250bb9c18"
+ },
+ "Raw/I_P_Ribbon.png": {
+  "archive": "art-001.zip",
+  "sha256": "18b1f9221fa38e5fabb736380a681162acf66fb0d52af2458c62d520adabd192"
+ },
+ "Raw/I_P_Richiron.png": {
+  "archive": "art-001.zip",
+  "sha256": "5f80313741b891a88013eb8106f29189c0bf18bf737426eee9ce7bf741a08537"
+ },
+ "Raw/I_P_Rivets.png": {
+  "archive": "art-001.zip",
+  "sha256": "42cf782250916cb948c8e1505bb40adc7d0937fdd967e49358df1df482e07841"
+ },
+ "Raw/I_P_RotorCore.png": {
+  "archive": "art-001.zip",
+  "sha256": "da5dd479bf44bf64204b3546da2a237a30225de48a1496a374b200dff0534266"
+ },
+ "Raw/I_P_RotorStack.png": {
+  "archive": "art-001.zip",
+  "sha256": "0e68d251929976369bba691b3013662b5c2db201454b3e56b8ace35654fbd94e"
+ },
+ "Raw/I_P_Saggar.png": {
+  "archive": "art-001.zip",
+  "sha256": "7dda49b7445fec544249df88e54acd9b1449b2c3995b2dc21e4b576394668974"
+ },
+ "Raw/I_P_SaltBlock.png": {
+  "archive": "art-001.zip",
+  "sha256": "041fe32df5ed4cef17b53e93c6aa47352052df26b2afaf7be182cb941e5ed3b7"
+ },
+ "Raw/I_P_Sample.png": {
+  "archive": "art-001.zip",
+  "sha256": "05ec8054a713a7d2be8f6004e410bd4bcb1fe86584c12abe83638f865f611b14"
+ },
+ "Raw/I_P_Scrap.png": {
+  "archive": "art-001.zip",
+  "sha256": "b793dfa835d5d04fedf5db912a9f585fa86b8f9d9c597acd243f4706c766ce7e"
+ },
+ "Raw/I_P_Seal.png": {
+  "archive": "art-001.zip",
+  "sha256": "d068761ffbc8b86a1abd1793e5a52f492069ddc24d3463481a1293a26374fbde"
+ },
+ "Raw/I_P_Section.png": {
+  "archive": "art-001.zip",
+  "sha256": "a451fef386f2c91e44451f37896ea152d1114f45fbfa3f08a7e5320c52e646b5"
+ },
+ "Raw/I_P_ServiceKit.png": {
+  "archive": "art-001.zip",
+  "sha256": "604d3886d46b57a47ae78ee1daea7ce5aaf90f8cff66f2fa1aa6a58d18027fe8"
+ },
+ "Raw/I_P_Servoboard.png": {
+  "archive": "art-001.zip",
+  "sha256": "bede34e84fff5a3e7eeca1aa88b99d949547d9fecd66a413d4134dcfd49edf01"
+ },
+ "Raw/I_P_Servodrive.png": {
+  "archive": "art-001.zip",
+  "sha256": "1bd20188c7b233711f6a8bee48994d3b20de5b098c2182330d588454123e16cf"
+ },
+ "Raw/I_P_Shale.png": {
+  "archive": "art-001.zip",
+  "sha256": "612b4728fa4858b2f950d86f9133a8cde24c6b6642d919f5184dee3becd67617"
+ },
+ "Raw/I_P_Sheave.png": {
+  "archive": "art-001.zip",
+  "sha256": "9970c3c8563a6a1b1a6ea3f65e5ab2b024d098562f3b8323883d3f09a06644cd"
+ },
+ "Raw/I_P_Sheet.png": {
+  "archive": "art-001.zip",
+  "sha256": "8535bee33bbd3d71d99422bd7a4d1e0e44c3bf790058dfad46d99d1210968a95"
+ },
+ "Raw/I_P_Siderite.png": {
+  "archive": "art-001.zip",
+  "sha256": "c0589cf80ac35603e60eeee31e431485612d0518367956a21dbcb2d3c4070cf9"
+ },
+ "Raw/I_P_Sightglass.png": {
+  "archive": "art-001.zip",
+  "sha256": "993437fba7699ff3d1b5ba56d839e97175bc8535b4631156d859696cb2c39f40"
+ },
+ "Raw/I_P_Sightpack.png": {
+  "archive": "art-001.zip",
+  "sha256": "48920d3df32a3a9f91cefeb7bc560fa7282e2c0d47ac77dfe6ed8e9150cfb19d"
+ },
+ "Raw/I_P_Skyrudder.png": {
+  "archive": "art-001.zip",
+  "sha256": "9e4ec2f5339b50ab700aa790c3dfe547a155f4d356fed53ccdcf022da6286303"
+ },
+ "Raw/I_P_Slab.png": {
+  "archive": "art-001.zip",
+  "sha256": "8e0c3327bef654911f12e8df7cfa4d377377f67bf32261f93b205f3c08b727b1"
+ },
+ "Raw/I_P_Slewframe.png": {
+  "archive": "art-001.zip",
+  "sha256": "de5b2c192b9a7f024daebd92018ae63b3ce5c84ba9a83edc2a64d3f133e7e389"
+ },
+ "Raw/I_P_Slewring.png": {
+  "archive": "art-001.zip",
+  "sha256": "b62711dec7df9ac8e69de58f85b670119bbd3fc688cb681810a8f49426e6bbfe"
+ },
+ "Raw/I_P_SlugBlank.png": {
+  "archive": "art-001.zip",
+  "sha256": "a19c66bc8dd389296619a0f8b06a4eb10fbcabbba2951b4b1781cd01315bc0fc"
+ },
+ "Raw/I_P_SoftWater.png": {
+  "archive": "art-001.zip",
+  "sha256": "f9e18d4ca214070c0b1f3abe09f9db4180f0c583921ac55c94200fe9dfc99780"
+ },
+ "Raw/I_P_Solvent.png": {
+  "archive": "art-001.zip",
+  "sha256": "f2eb112dca150a752f3a92e4f9d46d2e03e418d2811f7cd2fbfd377e7e90b7db"
+ },
+ "Raw/I_P_Spectrometer.png": {
+  "archive": "art-001.zip",
+  "sha256": "0b199008250ae9561ccce726926c15e3098ca87f84f7dabaeb6d79e2df042dba"
+ },
+ "Raw/I_P_SpentCase.png": {
+  "archive": "art-001.zip",
+  "sha256": "2668754cd046d34e8ab302538751fe834661020476c1c758f3662e42985ee9b4"
+ },
+ "Raw/I_P_SpentCatalyst.png": {
+  "archive": "art-001.zip",
+  "sha256": "8ee84588a8378bf9cd964ec870b7f8db5b25a7e6bbb87eaf47676cf0ff0946c0"
+ },
+ "Raw/I_P_SpentCell.png": {
+  "archive": "art-001.zip",
+  "sha256": "d2498ed62d824160340f32a886e77d06d7fa60f8b6ae46dd5a42b086269fb67c"
+ },
+ "Raw/I_P_SpentEtchant.png": {
+  "archive": "art-001.zip",
+  "sha256": "6cedc1f3a777ac20b7aa6f02423f3e4930df3dd35b1c86ab2be967369f14381e"
+ },
+ "Raw/I_P_SpentFilter.png": {
+  "archive": "art-001.zip",
+  "sha256": "78284f445b23d705cfce13ee9fd5456e719709f26927812fe62762eec37ee8d0"
+ },
+ "Raw/I_P_SpentGetter.png": {
+  "archive": "art-001.zip",
+  "sha256": "779b29b51e63591c62dadfa029155f2500d3620b283f2866cb756bf1a88ee301"
+ },
+ "Raw/I_P_SpentLiquor.png": {
+  "archive": "art-001.zip",
+  "sha256": "92e90adde133ead0995572c5bf3a362433ad38f27a0bf24a0f2971a1273625ac"
+ },
+ "Raw/I_P_SpentPad.png": {
+  "archive": "art-001.zip",
+  "sha256": "a94a03052bd43b6059d50c1fc1ad86e8951ffbbc0cf4f5cca76647c0f823dd27"
+ },
+ "Raw/I_P_SpentSolvent.png": {
+  "archive": "art-001.zip",
+  "sha256": "b9f3640259a64923af2f9886d122dd53d7d04c458704d1b66533c83201c3e3c0"
+ },
+ "Raw/I_P_Spindle.png": {
+  "archive": "art-001.zip",
+  "sha256": "19e34958ba200dc79c1594db4cb20052b3c2cbe8a088e4d0304359b37a8ddf8b"
+ },
+ "Raw/I_P_Spring.png": {
+  "archive": "art-001.zip",
+  "sha256": "f4bb7da29ef2484c14cf3132a3e8bcd2bab9a79ea5e9d29733766eeec2ac5729"
+ },
+ "Raw/I_P_Standard.png": {
+  "archive": "art-001.zip",
+  "sha256": "27f8fdb9f7c640f0ebeda06c9a4f23706acfe5d4eed53de7e675915685956344"
+ },
+ "Raw/I_P_Steam.png": {
+  "archive": "art-001.zip",
+  "sha256": "4e8f20722a15966d1799f3fa03ec71e4d60b970729816369393b9222b302c112"
+ },
+ "Raw/I_P_Steel.png": {
+  "archive": "art-001.zip",
+  "sha256": "0369a3215f7cc297cf22ac171518e80b21f71dfa80481a16de72f49335b71951"
+ },
+ "Raw/I_P_Strap.png": {
+  "archive": "art-001.zip",
+  "sha256": "16fe8cf56309d40f8d2ff49b39b2840dc0d85f89f36347d3a9438c5365a9ed0f"
+ },
+ "Raw/I_P_StripCoil.png": {
+  "archive": "art-001.zip",
+  "sha256": "6f6331af1e62af72e53d4b232cbe0b98a8e2160ac57914c1202325485394469f"
+ },
+ "Raw/I_P_SumpOil.png": {
+  "archive": "art-001.zip",
+  "sha256": "65aa10dd70e286e2ed4daaaff73c6cef902c93262e13a20d6c3e7880d1ce2b59"
+ },
+ "Raw/I_P_Sumppack.png": {
+  "archive": "art-001.zip",
+  "sha256": "660e3b070d62ad3fdf16676abc665b3f820a8448c3406ecbf48ac8c5d552a3ae"
+ },
+ "Raw/I_P_Surveyroll.png": {
+  "archive": "art-001.zip",
+  "sha256": "7043447d5525dd2c01e1573e9c0ccd5bd7bbd284b6ef16f45e3e6f7ba954331b"
+ },
+ "Raw/I_P_Surveystamp.png": {
+  "archive": "art-001.zip",
+  "sha256": "68ce5f56b40fced9864221dfcec0a82bdb2c725883affad290edccc8f619513c"
+ },
+ "Raw/I_P_Switchblock.png": {
+  "archive": "art-001.zip",
+  "sha256": "f363d0843c2ff3652d8a1bc5bb9dbd5260eaa5ee4ee5e0faa10daae716854788"
+ },
+ "Raw/I_P_TapBox.png": {
+  "archive": "art-001.zip",
+  "sha256": "3d7aa1bddbffad0abd30af3dea8abc4258d9f860df3cfff9489e4b936066b5d8"
+ },
+ "Raw/I_P_Testrecord.png": {
+  "archive": "art-001.zip",
+  "sha256": "e7ec6774963cc61f117a0261d71ce3ad6c557f3ecfb1cbbde4276928736094d6"
+ },
+ "Raw/I_P_Tin.png": {
+  "archive": "art-001.zip",
+  "sha256": "b9cf0a6c73f6cc324144fc717f44364f60336c3b450b9da63a2d14c914a7bef6"
+ },
+ "Raw/I_P_Tinfines.png": {
+  "archive": "art-001.zip",
+  "sha256": "7fedb98914552b5f49419c45b24cc0f59d6c6ac8528667760f50c6bbac57a3dc"
+ },
+ "Raw/I_P_Tractionunit.png": {
+  "archive": "art-001.zip",
+  "sha256": "8c006c2b7466076ef12764bfeca3116bd6b83552c984076ffb00210bbd520907"
+ },
+ "Raw/I_P_Trestle.png": {
+  "archive": "art-001.zip",
+  "sha256": "90f3992300cf752ad777d581ed72b2ecc9a94ac095b72b56b68d20c28b4cfb5b"
+ },
+ "Raw/I_P_Trimvane.png": {
+  "archive": "art-001.zip",
+  "sha256": "ba1dce8ca94ab11b91b9ae40cd1254ae412a5b82eae071cc4e3abdb373ed5b5a"
+ },
+ "Raw/I_P_Tripplate.png": {
+  "archive": "art-001.zip",
+  "sha256": "3014ae4cfb6ab64eab93fc68973e868988db678279e5a4972d1dec78f63263d9"
+ },
+ "Raw/I_P_Triprelay.png": {
+  "archive": "art-001.zip",
+  "sha256": "cf16b51aa8e2430032dc8d05824eaf68909c07420880cba0e7cfdb1828d4ebc0"
+ },
+ "Raw/I_P_TrussLoad.png": {
+  "archive": "art-001.zip",
+  "sha256": "6159299198c7655c211bd1b961075b36553fb056ee685a6290338136ce94a625"
+ },
+ "Raw/I_P_Tube.png": {
+  "archive": "art-001.zip",
+  "sha256": "a53241d23a82d7ad546d518a4848030146ebd1adc6d2ec9ec278a4c620b5acd7"
+ },
+ "Raw/I_P_Turbine.png": {
+  "archive": "art-001.zip",
+  "sha256": "92b2c25179878e6e8dd2add8ef6288ee308a3cf3d219b180633c6234beea4bb7"
+ },
+ "Raw/I_P_VacuumBench.png": {
+  "archive": "art-001.zip",
+  "sha256": "1e173c955e16633800cc37ff9a064519e5bbbab24807733cc37c2c3869c9f21b"
+ },
+ "Raw/I_P_Valvechest.png": {
+  "archive": "art-001.zip",
+  "sha256": "ff7828302f7b82e6c66078636bc2a49f4286c4ef2e3b0ebc740e53fd848b1c12"
+ },
+ "Raw/I_P_Varnish.png": {
+  "archive": "art-001.zip",
+  "sha256": "9c2347944cbfc4f56210cef1b1660993f7df351eb4ca8ceb8f4854463062baae"
+ },
+ "Raw/I_P_Veinstone.png": {
+  "archive": "art-001.zip",
+  "sha256": "62b3c0aa3d768e2f9b240a9d14018940e23114dfb3891d6f14a84b6d0fd00843"
+ },
+ "Raw/I_P_Viewport.png": {
+  "archive": "art-001.zip",
+  "sha256": "1881c23a794570fd9f3fee18356db863019ec474fe4968391440151e0c44740f"
+ },
+ "Raw/I_P_Wafer.png": {
+  "archive": "art-001.zip",
+  "sha256": "62c5685c05ee7226f03fcfda06e53a23d4e07312067267373615fef51e4e946c"
+ },
+ "Raw/I_P_WetZeolite.png": {
+  "archive": "art-001.zip",
+  "sha256": "9098c35b1d9143d52c458119e0e97ad21daf9598e1631e59c8be8c9bef78192d"
+ },
+ "Raw/I_P_Wheelset.png": {
+  "archive": "art-001.zip",
+  "sha256": "b46bc1c02b87707115f6c98bf08c22c9c3a5e85e9a206addd1c8bc247663ddcf"
+ },
+ "Raw/I_P_WornDie.png": {
+  "archive": "art-001.zip",
+  "sha256": "6b19e469a1ce9f1bd8737ccd82d64a94ef35729f616bb37f6ae5713f81ae10ca"
+ },
+ "Raw/I_P_WoundFoil.png": {
+  "archive": "art-001.zip",
+  "sha256": "02254aa6c6cf2875989a20ce7eb507bd134b70554e257b83afe5c1ad7dbd2901"
+ },
+ "Raw/I_P_Zeolite.png": {
+  "archive": "art-001.zip",
+  "sha256": "ddf0e872a16892dd8eb28902893983ed40b7f61c34bd9f484455ce7618dc9a0f"
+ },
+ "Raw/SM_Outcrop.json": {
+  "archive": "art-001.zip",
+  "sha256": "ab5e643042e490ebb0d4fc24adc546716064a3c232fd7381394d1408f817565e"
+ },
+ "Raw/SM_P_ActivatedCarbon.json": {
+  "archive": "art-001.zip",
+  "sha256": "717fe99d0d4edd895480405074a2b845daadda81826b86b939201a395b235af3"
+ },
+ "Raw/SM_P_Alumina.json": {
+  "archive": "art-001.zip",
+  "sha256": "f7b0ff9f3f4e973ca414493ead013da3d9e419d195d696df6488c9790095e9aa"
+ },
+ "Raw/SM_P_Aluminium.json": {
+  "archive": "art-001.zip",
+  "sha256": "9110ee4e834db3e0f373c332491f79ddb69a6907950eab2a7413e0db26abc8c2"
+ },
+ "Raw/SM_P_Armoured.json": {
+  "archive": "art-001.zip",
+  "sha256": "168f29257e547dfc8ab5e4050cacb7f3634d186ecd20f90d1e9731141a7e64fc"
+ },
+ "Raw/SM_P_AshBinder.json": {
+  "archive": "art-001.zip",
+  "sha256": "dd6ed2b6aac80a27d46ed4e2c9eae8c0afc46893702ec476fd70a0c86a8e0fbc"
+ },
+ "Raw/SM_P_Assay.json": {
+  "archive": "art-001.zip",
+  "sha256": "9dc5fe04d5a06aff1bfa14a69729a39f0ab07d08e4cf26a33bea77af875c5943"
+ },
+ "Raw/SM_P_Auriferite.json": {
+  "archive": "art-001.zip",
+  "sha256": "858706291357f8bca814ac8ecbbf0b581f25970464d5dda0179e25448c9b011c"
+ },
+ "Raw/SM_P_Axlebox.json": {
+  "archive": "art-001.zip",
+  "sha256": "51ca68cc1503bae08fecb23980cc0164893862999b3b76ec0ce15f8bf95e35cf"
+ },
+ "Raw/SM_P_BackingPump.json": {
+  "archive": "art-001.zip",
+  "sha256": "b6202c4218647befb11e30513c0b0a8dd66c427f0bd287589b7e34a9b75e9052"
+ },
+ "Raw/SM_P_BearingBlank.json": {
+  "archive": "art-001.zip",
+  "sha256": "8b65622fb35b4a16a2371abb0b1bdf0d161bd3d7f0a8532702f88a240e8853d5"
+ },
+ "Raw/SM_P_Bearingset.json": {
+  "archive": "art-001.zip",
+  "sha256": "6479c4f62c08574cdf3cc1346725eb1e4736196e1a073256d6e646f51fcae08c"
+ },
+ "Raw/SM_P_BearingSteel.json": {
+  "archive": "art-001.zip",
+  "sha256": "dad79ffa54156ebb2988e6d21254f8f7434e0ae5bdcaa4caad466d866ef11a87"
+ },
+ "Raw/SM_P_BearingTray.json": {
+  "archive": "art-001.zip",
+  "sha256": "1e027ffe3fdafb94d4ea3ac1d1995131bb36e64e6b250f8b2a60f0bab25554c5"
+ },
+ "Raw/SM_P_Bellows.json": {
+  "archive": "art-001.zip",
+  "sha256": "f872fae978eea3cc465eeca737d2088706dd10a7bffcb8a3c34eda83a15f1f62"
+ },
+ "Raw/SM_P_BeltLoad.json": {
+  "archive": "art-001.zip",
+  "sha256": "ef82d6a17c975eaf6c8e5b42a4c27fa1cab2ae0bec29943afcfd161a319e389e"
+ },
+ "Raw/SM_P_BitterWater.json": {
+  "archive": "art-001.zip",
+  "sha256": "e359c6c6ac0557c1a2bf2c793cb3cc7d7eca63ff119ae041db8dd85c71a1344b"
+ },
+ "Raw/SM_P_BlackSand.json": {
+  "archive": "art-001.zip",
+  "sha256": "d3b98ed36795561224a9d50d6a87827dbbe3052fe6b7cb9bb294ab552327cf06"
+ },
+ "Raw/SM_P_Bleach.json": {
+  "archive": "art-001.zip",
+  "sha256": "ab2e62c9f6a5bf9811f1370e62c15d21acbbd5d94ec7361603ca689e99c70480"
+ },
+ "Raw/SM_P_Breccia.json": {
+  "archive": "art-001.zip",
+  "sha256": "da1ae37922d1163ddb090383f46a3abd23c8a99b4524e030b6395f7f82e794ec"
+ },
+ "Raw/SM_P_Brimstone.json": {
+  "archive": "art-001.zip",
+  "sha256": "7fb6a23ec165ed675a9909f693ab17cc1d32b4644b7dc7e75c535c30de2dabf6"
+ },
+ "Raw/SM_P_Brine.json": {
+  "archive": "art-001.zip",
+  "sha256": "b4a24d04ac962c8efd6ba40e6cdadc7534483750a870c6d211f521e55674d7e2"
+ },
+ "Raw/SM_P_Broach.json": {
+  "archive": "art-001.zip",
+  "sha256": "eb78e233cd832b744f8a47838736c5b5db1c3f06ce08f65a7742742f5a30403e"
+ },
+ "Raw/SM_P_Bronze.json": {
+  "archive": "art-001.zip",
+  "sha256": "1ded1cecd17a52ef708019fcf5f75d573cf08d85c4a9a29f1173780b952e312e"
+ },
+ "Raw/SM_P_Bushing.json": {
+  "archive": "art-001.zip",
+  "sha256": "fbd382715ba2a4c38157151a8bd025b757d4cc00faa78240787e8b867ae773f7"
+ },
+ "Raw/SM_P_Cablehoist.json": {
+  "archive": "art-001.zip",
+  "sha256": "dd0f950973575f4ede6ef38b53f20655efbee4f5862607c18bc56b9ebee6c864"
+ },
+ "Raw/SM_P_Capacitor.json": {
+  "archive": "art-001.zip",
+  "sha256": "7fce1c9643b611a58918f55f2f7533fbf80cc22f1282c170391221ec7e2c9514"
+ },
+ "Raw/SM_P_CarbonBlack.json": {
+  "archive": "art-001.zip",
+  "sha256": "43612540d74c12619d703f3549d5f1c6536f382fd633123cd27e41d2b1db454e"
+ },
+ "Raw/SM_P_CarbonBlock.json": {
+  "archive": "art-001.zip",
+  "sha256": "a796e7bbd56d3bc0ae185c000a2533c2b8b7e031a0c142e2082308cc01d7071b"
+ },
+ "Raw/SM_P_CarbonBrush.json": {
+  "archive": "art-001.zip",
+  "sha256": "5d6055e1b21730c4459b9727e0a805e7a5750310b8583301f9de1dff8aef8eb2"
+ },
+ "Raw/SM_P_Cardstock.json": {
+  "archive": "art-001.zip",
+  "sha256": "de0e3c4b537acb7324da9f58a8bb019486c70abd913629c4d551e972d339c019"
+ },
+ "Raw/SM_P_Casing.json": {
+  "archive": "art-001.zip",
+  "sha256": "7840871fe63a6ba51c7b8e317458b35a84bf3f03fb470a78732794fd160e5c85"
+ },
+ "Raw/SM_P_Cassiterite.json": {
+  "archive": "art-001.zip",
+  "sha256": "a5823125783453ecfbfe08b650fd96b076680f9316d03dc1aac3c7ae8f749833"
+ },
+ "Raw/SM_P_Catalyst.json": {
+  "archive": "art-001.zip",
+  "sha256": "e5d32fcab6424166463e30d8369e76dcf15cd0b4e7d7311322d07a556707bb94"
+ },
+ "Raw/SM_P_Caustic.json": {
+  "archive": "art-001.zip",
+  "sha256": "8c2e10ac2fa2365de33ceecf3c0f7350dd4d45abe7832233bcd25db544b9b413"
+ },
+ "Raw/SM_P_CellStack.json": {
+  "archive": "art-001.zip",
+  "sha256": "4fbde6220cfad0e57e9403b041e2b73fe1961720fa14ee24a9198f2f4952f7ba"
+ },
+ "Raw/SM_P_CeramicBed.json": {
+  "archive": "art-001.zip",
+  "sha256": "43b30be3aeb5489f39fcb9ebe02dfbda354287998419f1650ecfc9297185d2fa"
+ },
+ "Raw/SM_P_Chalcopyrite.json": {
+  "archive": "art-001.zip",
+  "sha256": "5b09bab5823749837a31b542af59164522551bfab3718dc91e324bda96975e8b"
+ },
+ "Raw/SM_P_Channel.json": {
+  "archive": "art-001.zip",
+  "sha256": "2d8e855e58b49dd2ad787bbd0c50b6fb4089a14b6e3a981e81af6f714d8a654f"
+ },
+ "Raw/SM_P_Charge.json": {
+  "archive": "art-001.zip",
+  "sha256": "290e0b92d73655cb1073af66449d0282a754311ab303d7a8ff9b7a93aef4a487"
+ },
+ "Raw/SM_P_ChargedCell.json": {
+  "archive": "art-001.zip",
+  "sha256": "a3ce8da9f8a48afd66d182382b47bf6eedd88055762ae1e213156cad98641d47"
+ },
+ "Raw/SM_P_Checkvalve.json": {
+  "archive": "art-001.zip",
+  "sha256": "ddb05e742f2ce69fc98ba1782ab0fd0ef6a691252d8f242a5f62d40a4f0fd182"
+ },
+ "Raw/SM_P_Clay.json": {
+  "archive": "art-001.zip",
+  "sha256": "6fdda64f0608ae018c78c6c5764aa69b91f256f82d3f56be76965fecb6142672"
+ },
+ "Raw/SM_P_CleanWafer.json": {
+  "archive": "art-001.zip",
+  "sha256": "75603be9462f322f4dfbf488908b6f80d286bb46e569304cdcc9d254bc63b876"
+ },
+ "Raw/SM_P_Clinker.json": {
+  "archive": "art-001.zip",
+  "sha256": "5b3aacb7fc837b1313040987923b6cbf848873e536196330fedae43647a30c5f"
+ },
+ "Raw/SM_P_Cloudengine.json": {
+  "archive": "art-001.zip",
+  "sha256": "f0dcd7a8df2d0a1c7a8f498e36d43ed7da9725d737a6f96939917604c14e2dc2"
+ },
+ "Raw/SM_P_Cloudlouvre.json": {
+  "archive": "art-001.zip",
+  "sha256": "20c72b73471142574a5411aad087f236a9b5d3eff206f082495ee2152a73d599"
+ },
+ "Raw/SM_P_CoalFines.json": {
+  "archive": "art-001.zip",
+  "sha256": "0a33ae6acd010a88955e2359cea8dc933e3a96f30298e33fc28ade1336bd6d38"
+ },
+ "Raw/SM_P_CoalTar.json": {
+  "archive": "art-001.zip",
+  "sha256": "b47638146c3c77b3b7a0e83a914e44a84a83d8d65dd12b77f1da5410a2c389a5"
+ },
+ "Raw/SM_P_Coil.json": {
+  "archive": "art-001.zip",
+  "sha256": "a729936d9ff74890b8d9e860fb17071d1287a5bd04146e2392d1eb92584f6d63"
+ },
+ "Raw/SM_P_Coke.json": {
+  "archive": "art-001.zip",
+  "sha256": "38c0a1f84dd7168e7d0e33c3dd252f9f3b9ce7cd9a11b03b44aeb318550cdd31"
+ },
+ "Raw/SM_P_CokingCoal.json": {
+  "archive": "art-001.zip",
+  "sha256": "53f95ceeb8acd7dc72466172288afb78e79032c4370a923b4ed83bfc4c6d085a"
+ },
+ "Raw/SM_P_Coldhead.json": {
+  "archive": "art-001.zip",
+  "sha256": "1469e80deb380da5d19f312a42e690111b3981541d4b116af36b4c5c3d196c90"
+ },
+ "Raw/SM_P_ColdTrap.json": {
+  "archive": "art-001.zip",
+  "sha256": "bce30d5527406dbc5bcd0e058dbce3bc5dcdfe9b54f299399f43ebf6414f2a85"
+ },
+ "Raw/SM_P_Compressor.json": {
+  "archive": "art-001.zip",
+  "sha256": "79706f74f2220861a0fa1c5dba9c53080e9b5f302b7ddcdf5b1352bc09a55578"
+ },
+ "Raw/SM_P_Compressorskid.json": {
+  "archive": "art-001.zip",
+  "sha256": "ef27c1d46779ba85f971d1db95e0de3c01c369dde57a8e9c301b9b8b59d35f7a"
+ },
+ "Raw/SM_P_Condensate.json": {
+  "archive": "art-001.zip",
+  "sha256": "7ea640a845d0e0b7dde0866fa268e0742a7e97d3f4eec1d42a1d2913ff85d1a3"
+ },
+ "Raw/SM_P_Contact.json": {
+  "archive": "art-001.zip",
+  "sha256": "7f4b5fcf3c2447e677f87959fddac2c2cf43064f8403403edfd452b964e335c4"
+ },
+ "Raw/SM_P_Contactor.json": {
+  "archive": "art-001.zip",
+  "sha256": "28161d5950b6ae999c24cb424dc7d700bd1d5cccf2aa36a8577889e6a07dd52c"
+ },
+ "Raw/SM_P_Coolant.json": {
+  "archive": "art-001.zip",
+  "sha256": "6baa2dc0548a883ab2ce81814a198bfbce8b8c2c5b51e9fc903c5721614ac582"
+ },
+ "Raw/SM_P_Copper.json": {
+  "archive": "art-001.zip",
+  "sha256": "d67ce0a22f547c8ce5e7695bd7e4b2ca8cf9f0e244ae1b9a52cb06fbce315ec4"
+ },
+ "Raw/SM_P_CopperFlake.json": {
+  "archive": "art-001.zip",
+  "sha256": "64c5e27a74dd4a13e72f4f84741a373d55a455c3359c880c808d5e7b66995d75"
+ },
+ "Raw/SM_P_CopperMatte.json": {
+  "archive": "art-001.zip",
+  "sha256": "abdd9cd33a56c8ac08a2464dc6ac4fdd26609e9805fd9daefc0e3789f43eba78"
+ },
+ "Raw/SM_P_CopperSludge.json": {
+  "archive": "art-001.zip",
+  "sha256": "bcf8fbee103ef1c68f28e6d7c1ae48c1008d5165e78bba03bbb2a6ca60149217"
+ },
+ "Raw/SM_P_Core.json": {
+  "archive": "art-001.zip",
+  "sha256": "25f357de8a3ae709cd353e0800ac07091f559c44de0308c542c2886cae4c2138"
+ },
+ "Raw/SM_P_Creosote.json": {
+  "archive": "art-001.zip",
+  "sha256": "c38f0d2a9390528604a03a594a06bf2b16a54f4af9e634d3e04995bb350ec3d9"
+ },
+ "Raw/SM_P_Crucible.json": {
+  "archive": "art-001.zip",
+  "sha256": "06b9d03e8ca320c231a26a005c33db6a39eb738dd60df283ebc37c3e5223ab2a"
+ },
+ "Raw/SM_P_Crush.json": {
+  "archive": "art-001.zip",
+  "sha256": "70f85f659d6f56c262d267abfea11d68a7eeac02f5b09437164ced93987a6668"
+ },
+ "Raw/SM_P_Cubicle.json": {
+  "archive": "art-001.zip",
+  "sha256": "50a985f99f84bfe2285f504d42eaaff5f606bba111127b13d13c4e8d379d738d"
+ },
+ "Raw/SM_P_CuRod.json": {
+  "archive": "art-001.zip",
+  "sha256": "4ee568e62457bde26c9a5311c39826dc6594ef439c6af1cdd622b68fe7aa9c3b"
+ },
+ "Raw/SM_P_DeckPanel.json": {
+  "archive": "art-001.zip",
+  "sha256": "255ddb8a47e35e6f1a7ca84d9315fe3102f8e32c47c077ce21ac62accfaf7d11"
+ },
+ "Raw/SM_P_Die.json": {
+  "archive": "art-001.zip",
+  "sha256": "4c35c35538266bfe69167eb11346a3e65fe433eeb8d768083551f9d5173a1047"
+ },
+ "Raw/SM_P_Dielectric.json": {
+  "archive": "art-001.zip",
+  "sha256": "b23e26b88453b3bf9d29ef469ca30a51fa7adf5abadd46b62f4982d008eabef5"
+ },
+ "Raw/SM_P_DigestLiquor.json": {
+  "archive": "art-001.zip",
+  "sha256": "8e6abf1deafbac0ae2468a295299a598ea0c6f833572c6dfb7863874f8062f7d"
+ },
+ "Raw/SM_P_DrawnBars.json": {
+  "archive": "art-001.zip",
+  "sha256": "05fdb4da7fb69562a8f1552a72eb69164c66a9ad085e0c519b5aa8a788ab26ba"
+ },
+ "Raw/SM_P_DrivePack.json": {
+  "archive": "art-001.zip",
+  "sha256": "c1f717fe74d1fcbf535f1f26b3dc05f910e5f1317527704c45930eb7df20b15d"
+ },
+ "Raw/SM_P_DriveShaft.json": {
+  "archive": "art-001.zip",
+  "sha256": "cc45bb44ace79b081b72c70e69660d0888e450b217338212af72b1db12ce6ea4"
+ },
+ "Raw/SM_P_Drum.json": {
+  "archive": "art-001.zip",
+  "sha256": "4914d75b1e727226ad1801d00c7b1e67700299801a3278916aa29b1c6d562d2c"
+ },
+ "Raw/SM_P_DryCrude.json": {
+  "archive": "art-001.zip",
+  "sha256": "0adf2ad8cc0e68b5ae8e0cf98bbb55c790069fa3decd6b94a597e44a6be6ebb0"
+ },
+ "Raw/SM_P_DullBroach.json": {
+  "archive": "art-001.zip",
+  "sha256": "cdbe3879792bf84e3ff3a724a60314d98e83959777df6a1e1315e0c186d7e5cc"
+ },
+ "Raw/SM_P_EmptyTray.json": {
+  "archive": "art-001.zip",
+  "sha256": "720f82c6829005c37aa7f290b4812aff22e3dc6b802eefb5caf82c90ebc37871"
+ },
+ "Raw/SM_P_Emulsion.json": {
+  "archive": "art-001.zip",
+  "sha256": "05c9215d766d2f1492c6a5816f089e5061f31a988248d9145e474002d3a5033e"
+ },
+ "Raw/SM_P_Escapement.json": {
+  "archive": "art-001.zip",
+  "sha256": "2da5438eecdc1dd4698f4699af8e85619d963aa2477ac07c9e2d097e70cae1a3"
+ },
+ "Raw/SM_P_Etchant.json": {
+  "archive": "art-001.zip",
+  "sha256": "405f2ff55fa9e6e60a7d77e7f8342984897b8a3d5737b65f279fa4e151ea86c8"
+ },
+ "Raw/SM_P_EtchedPanel.json": {
+  "archive": "art-001.zip",
+  "sha256": "b7a939358adf8b52fe8882aa64e34b747eb2e66d2237c0411c6ad13e44618bd9"
+ },
+ "Raw/SM_P_Felt.json": {
+  "archive": "art-001.zip",
+  "sha256": "ea8c2a42b420a345c08fb7b6c9facd8826344c22b7be16a0492d6ad3ddd81c4b"
+ },
+ "Raw/SM_P_Ferrite.json": {
+  "archive": "art-001.zip",
+  "sha256": "73d75f63d91963b8a56a164f5b34dcda7ce8adf32a9c836f335c08ad6ed83928"
+ },
+ "Raw/SM_P_Fieldcage.json": {
+  "archive": "art-001.zip",
+  "sha256": "3336c6cae54c5d335b1b391f2628222272661ba5befbea41d66e724a5926697d"
+ },
+ "Raw/SM_P_FilterCake.json": {
+  "archive": "art-001.zip",
+  "sha256": "0191da5129f00902c07443ec24016c2dbad8f2968a3bbc05a5ae467383274427"
+ },
+ "Raw/SM_P_FilterFrame.json": {
+  "archive": "art-001.zip",
+  "sha256": "e3057aab78e5b7efed219409a368fa229b06c7f09a8292e320eb3f5ae0289d2a"
+ },
+ "Raw/SM_P_FilterMedia.json": {
+  "archive": "art-001.zip",
+  "sha256": "a5381d690aa844a1b5b25408583003059cb64c3dc7120ec902eb6ff54564bc85"
+ },
+ "Raw/SM_P_Fireclay.json": {
+  "archive": "art-001.zip",
+  "sha256": "457b0756fe41e589e34a2477306b31282254775489ed8a57065ace09a3a2c153"
+ },
+ "Raw/SM_P_Flux.json": {
+  "archive": "art-001.zip",
+  "sha256": "2708054cd5ffb953b3927bf90cfce579c155efd27a591ffc6dbeba4f29153fcf"
+ },
+ "Raw/SM_P_FlyAsh.json": {
+  "archive": "art-001.zip",
+  "sha256": "7e5853ef16702397b978ccb51c6ceb26cc629ac6799163b98cd818aa2139fc26"
+ },
+ "Raw/SM_P_Flywheel.json": {
+  "archive": "art-001.zip",
+  "sha256": "45a5c482e014b59d069c3b213f9683bb3c04798cce857e4c3a586e480c3c9b88"
+ },
+ "Raw/SM_P_Foil.json": {
+  "archive": "art-001.zip",
+  "sha256": "278717a6629b333ec4ab95e372268074a90d83646ad4537eef11ca98facd97f6"
+ },
+ "Raw/SM_P_Gangue.json": {
+  "archive": "art-001.zip",
+  "sha256": "cb2a79bcdb01118d0e9a97743811a389a52d30e73b242d293ff24cdd25c82005"
+ },
+ "Raw/SM_P_Gauge.json": {
+  "archive": "art-001.zip",
+  "sha256": "3157d9bc100f22be73dc5260b12f9bd881bbba5a58180980403f039488717277"
+ },
+ "Raw/SM_P_Gauze.json": {
+  "archive": "art-001.zip",
+  "sha256": "206e664c593207236de2233cccc11992d23d9ab05af11b1e38316d11b87b611e"
+ },
+ "Raw/SM_P_Gear.json": {
+  "archive": "art-001.zip",
+  "sha256": "6ac769e55e94a86961b93818e29d884165307f327d0e58b9356bfdcfd7fd1729"
+ },
+ "Raw/SM_P_Getter.json": {
+  "archive": "art-001.zip",
+  "sha256": "f46763f32dfd3ebd8cbfafd2804295804f22077b6f5437f8951a9fe1947c502f"
+ },
+ "Raw/SM_P_Girder.json": {
+  "archive": "art-001.zip",
+  "sha256": "3e49c392e8c3e9738770181451c0ee3e0fd976d13a19f575f70be3171a735517"
+ },
+ "Raw/SM_P_Glaze.json": {
+  "archive": "art-001.zip",
+  "sha256": "9e3529f0e7629d0c6db89924ff127ab8a466750717fb5df4324632e5097328bd"
+ },
+ "Raw/SM_P_Governor.json": {
+  "archive": "art-001.zip",
+  "sha256": "e83113143e7073669db352bb5f6b5ffcb047c14c96c0f67951a7727b30c6a129"
+ },
+ "Raw/SM_P_GraphiteRod.json": {
+  "archive": "art-001.zip",
+  "sha256": "d395bd4a79dbff0db5d8ac7330efc4f9ddb3fb3d9fad5989304950df31305d5b"
+ },
+ "Raw/SM_P_Greenware.json": {
+  "archive": "art-001.zip",
+  "sha256": "764f1eed4086b97f9ee2bb3d54757661fadcb8a00224b1a0394224c1dcd5ea7a"
+ },
+ "Raw/SM_P_GridLoad.json": {
+  "archive": "art-001.zip",
+  "sha256": "d16a6e5361d7d664dbc056775018bf00e0c1cbc2c5adea0316390fc26d62f681"
+ },
+ "Raw/SM_P_Grindings.json": {
+  "archive": "art-001.zip",
+  "sha256": "27acf790130b5fe39e1b6eb2df2c8be1f8b420ae0906b42f46c51aab70c419bd"
+ },
+ "Raw/SM_P_GrindingWheel.json": {
+  "archive": "art-001.zip",
+  "sha256": "a9d9479d2c5b3e0b13816f29c281b7173fa433e961dc40449048fc8a12eb6ab1"
+ },
+ "Raw/SM_P_Grit.json": {
+  "archive": "art-001.zip",
+  "sha256": "3c9a0155ca6a3bff7f025158172d08f1d20f71cdda986fa57bce9dbb980af999"
+ },
+ "Raw/SM_P_Gum.json": {
+  "archive": "art-001.zip",
+  "sha256": "c583ddb1b4ee276b069877beae6d14f8d06c3e14079d3139d627801e97133a99"
+ },
+ "Raw/SM_P_Gypsum.json": {
+  "archive": "art-001.zip",
+  "sha256": "59a10d1e87d8aec724deb21a82bc7db15be4a518531541fb4da1994be128521a"
+ },
+ "Raw/SM_P_HardenedPin.json": {
+  "archive": "art-001.zip",
+  "sha256": "6c077d45eb64c575da166c78fb06eb8e26ff88ab911e821344a0511660bc32a9"
+ },
+ "Raw/SM_P_HaulRope.json": {
+  "archive": "art-001.zip",
+  "sha256": "2862e10dd76e1185b5254d68dcf377b30ceff5f786518ef99eba039ed3243a9f"
+ },
+ "Raw/SM_P_Heatstack.json": {
+  "archive": "art-001.zip",
+  "sha256": "d69444f0d74fa4f378e8388425f698ed87ef1873def5223351e1346d6123ba07"
+ },
+ "Raw/SM_P_Hoistcrate.json": {
+  "archive": "art-001.zip",
+  "sha256": "e78a098cd22f727e9c15b4b434268eba86cb5cae4aa95b6ebaafd0c1e81af2be"
+ },
+ "Raw/SM_P_HotCase.json": {
+  "archive": "art-001.zip",
+  "sha256": "ec0cbfc4192d0bdb07e8a10a272e1346a0d55110406085599ca22e5899368f5a"
+ },
+ "Raw/SM_P_HotCrude.json": {
+  "archive": "art-001.zip",
+  "sha256": "aaecac70efc18bab4957527addbc7e2e47deecc6396d26304c4272bcff5a8f23"
+ },
+ "Raw/SM_P_Idler.json": {
+  "archive": "art-001.zip",
+  "sha256": "4ed83073824d4f7c5e015ebe45a51478657f209a7f3b3c7f26354cb2c382eb70"
+ },
+ "Raw/SM_P_Insulator.json": {
+  "archive": "art-001.zip",
+  "sha256": "2659fa53afc3bbbe08e10f1ce5a0aa2eba06269cf449edae5cd90f4d59d3ef32"
+ },
+ "Raw/SM_P_Interferometer.json": {
+  "archive": "art-001.zip",
+  "sha256": "5560fc3c40a41a5543277effb980e2f8c67361f0c2cfcf21a0c61d18bf035016"
+ },
+ "Raw/SM_P_Inverter.json": {
+  "archive": "art-001.zip",
+  "sha256": "311785a3d97c893e5e59958c0c7e82c717421255e612ded2038f246dd1815c97"
+ },
+ "Raw/SM_P_Iron.json": {
+  "archive": "art-001.zip",
+  "sha256": "8cb78cebe12116ab3d88823ba67027be57f624c3d325ec593a129f41d285a6a2"
+ },
+ "Raw/SM_P_Jacket.json": {
+  "archive": "art-001.zip",
+  "sha256": "16d4d590c92309b3850a5e436a473ceb80560855d342d87e6977d6a0cc25a437"
+ },
+ "Raw/SM_P_Jig.json": {
+  "archive": "art-001.zip",
+  "sha256": "a00c538daba7c1f10155e1bf21ea71a8b4613582dcc9914ce6e6b2e4e144b851"
+ },
+ "Raw/SM_P_Kilngas.json": {
+  "archive": "art-001.zip",
+  "sha256": "eb1ce3c91fefb0f5eb6d8b0b011a15c57b8baba348393736a195c99536d84e36"
+ },
+ "Raw/SM_P_Laminate.json": {
+  "archive": "art-001.zip",
+  "sha256": "33075dd85019e01c0e518a90bbea6fd4404c228dc830c32d72d7398bea5b837c"
+ },
+ "Raw/SM_P_Laterite.json": {
+  "archive": "art-001.zip",
+  "sha256": "b821e1c98538c4cccb6f8bf4a9f496df0168681642fc8ac1b08ead22ab01cbda"
+ },
+ "Raw/SM_P_Lead.json": {
+  "archive": "art-001.zip",
+  "sha256": "c17a2517fdafd706abd8923c8fc6091f0ef8021f83a0e082388b30c0426cb80c"
+ },
+ "Raw/SM_P_LeafChain.json": {
+  "archive": "art-001.zip",
+  "sha256": "87274c26962bb05e2333818da957ebc0011d97466f938e7f1feef1b063fa14bf"
+ },
+ "Raw/SM_P_LensBlank.json": {
+  "archive": "art-001.zip",
+  "sha256": "28ffd42c3bb456e63cb329cbf1a6f787c55b800978971ab2cec08c01eb34b15d"
+ },
+ "Raw/SM_P_Liftpump.json": {
+  "archive": "art-001.zip",
+  "sha256": "fff54c844f2746a4fbdf4562bc043ee16d344dcfbb7b6ed3fc303ca06876c86e"
+ },
+ "Raw/SM_P_Lightoil.json": {
+  "archive": "art-001.zip",
+  "sha256": "3c246e698fd71815dbe5a0d3ec3bcf7beaf5b3bf8581ce524caafb17d543adda"
+ },
+ "Raw/SM_P_LimeMeal.json": {
+  "archive": "art-001.zip",
+  "sha256": "a3854891b766b9812f11a747e9f1b7115a7f76e15158c038b891e0bc92937ef7"
+ },
+ "Raw/SM_P_Linecondenser.json": {
+  "archive": "art-001.zip",
+  "sha256": "29861808407f935f41e38b760543905ceee23af82dcb2e075f522c24961ebafd"
+ },
+ "Raw/SM_P_Liner.json": {
+  "archive": "art-001.zip",
+  "sha256": "8bdf5dec6a82529400328a93861589f962d817c03873b9274f9e5d966207628a"
+ },
+ "Raw/SM_P_Liquidiron.json": {
+  "archive": "art-001.zip",
+  "sha256": "1b46d4f69618cff047999963750027b1134123f08145f440395a0763b227a44b"
+ },
+ "Raw/SM_P_LoadedBroach.json": {
+  "archive": "art-001.zip",
+  "sha256": "9c2db16f46224570176b53c9978ff4adeb60923b5667d20ec0606df44321d323"
+ },
+ "Raw/SM_P_LoadedChamber.json": {
+  "archive": "art-001.zip",
+  "sha256": "1c5525513e0c2e8b6c433a9270818be2fa562d1a55ef40eaf60c8ba4091d82c5"
+ },
+ "Raw/SM_P_LoadedFilter.json": {
+  "archive": "art-001.zip",
+  "sha256": "a7bc79541ca83f61fea14930dc38152402eb39dbbf1e83d4177d67a5b0151871"
+ },
+ "Raw/SM_P_Log.json": {
+  "archive": "art-001.zip",
+  "sha256": "de07a7f9eec43d35fd84c2c4fef8328e7271092fc032c83990e5c72c86dbc99f"
+ },
+ "Raw/SM_P_Loom.json": {
+  "archive": "art-001.zip",
+  "sha256": "1047519d983df2b46949f2f3e89cc29c02d506f357f1b21e5e97890dc30e78e1"
+ },
+ "Raw/SM_P_Magnet.json": {
+  "archive": "art-001.zip",
+  "sha256": "95f6e50a623fcb2089cac850cce63fd467ac636e2c96d1a090dce4931912f9a7"
+ },
+ "Raw/SM_P_Manifold.json": {
+  "archive": "art-001.zip",
+  "sha256": "e6b7c2f863056fca978752df8e98185b36148c42a702917e8fb239e1e31439e2"
+ },
+ "Raw/SM_P_Marl.json": {
+  "archive": "art-001.zip",
+  "sha256": "a9232e38d714a5635c8e641c0749d31f0c01d38461d0df02d20f454c7f13f46d"
+ },
+ "Raw/SM_P_MaskFilm.json": {
+  "archive": "art-001.zip",
+  "sha256": "4b1e067b8bdbc51d083c8fb75ef0f28123ed284e3319d3134595cac32fb5abb1"
+ },
+ "Raw/SM_P_MillScale.json": {
+  "archive": "art-001.zip",
+  "sha256": "3ff9e164a84dc09d6ffacbee2046b0f610e08a0f4657f2a4b39affdda94183df"
+ },
+ "Raw/SM_P_Mineralfiller.json": {
+  "archive": "art-001.zip",
+  "sha256": "f0cf51634b90ebb522a7890a8877412fd4ea614619cc47d498b54463cbdad253"
+ },
+ "Raw/SM_P_Mineralpulp.json": {
+  "archive": "art-001.zip",
+  "sha256": "eb674c14261d4993935d6b3099650871ba2775456f10210296a91a2ab91b93a6"
+ },
+ "Raw/SM_P_MineralSalt.json": {
+  "archive": "art-001.zip",
+  "sha256": "577c9259fcbae883445c4957ad381dc9b458350b7267e5570a0dbc97f45b2af8"
+ },
+ "Raw/SM_P_Mirror.json": {
+  "archive": "art-001.zip",
+  "sha256": "927c41a61e5855c5b578f0a08cd30aa2c960d989617faf919551c7909bca0f8b"
+ },
+ "Raw/SM_P_MirrorBlank.json": {
+  "archive": "art-001.zip",
+  "sha256": "c07578f492a944afe77294ef960571c6b2ee6c9cc3b88ec5295f2580d30b8d47"
+ },
+ "Raw/SM_P_Motor.json": {
+  "archive": "art-001.zip",
+  "sha256": "6855efcfdf7867f12d520fe0c123eae7468ab1bb151b76fa7bb5d022b7d42e13"
+ },
+ "Raw/SM_P_Naphtha.json": {
+  "archive": "art-001.zip",
+  "sha256": "e6f76fc01a3b16da86683332a90380663d5e800a653be9fe2e594fb4f2d2a6e9"
+ },
+ "Raw/SM_P_OpticalFlat.json": {
+  "archive": "art-001.zip",
+  "sha256": "2181c9824554da22da345c6c9dca806ca9286e6a7e20a41f073145801788de05"
+ },
+ "Raw/SM_P_OT_AluminaSolution.json": {
+  "archive": "art-001.zip",
+  "sha256": "36495a54a99dace45d4654de4a3d3d5b238a66e810a9215dd7983041a412f82c"
+ },
+ "Raw/SM_P_OT_AluminumCasing.json": {
+  "archive": "art-001.zip",
+  "sha256": "4427659986c7e6867849f0571ca5bc44dc18bf8bc09dc5e91f2f8db47f475987"
+ },
+ "Raw/SM_P_OT_AluminumIngot.json": {
+  "archive": "art-001.zip",
+  "sha256": "64df8a825cd549a8c5f5060ac0339729e291e39818296ef37cdcfb1550b27072"
+ },
+ "Raw/SM_P_OT_AluminumPlate.json": {
+  "archive": "art-001.zip",
+  "sha256": "e21ea1aab24cbb3dd52375c17ddc1be5b5859f042285315bc9a412b7c3a61054"
+ },
+ "Raw/SM_P_OT_AluminumPlateReinforced.json": {
+  "archive": "art-001.zip",
+  "sha256": "c3c7b5aa7be417a619888647ccbfd2e13044a19b435bcfe66e7ad17ea529a03d"
+ },
+ "Raw/SM_P_OT_AluminumScrap.json": {
+  "archive": "art-001.zip",
+  "sha256": "b285c2af9a8cf7cc9ee65f6acad17365254b82308cf0ba55f764e52cd04e8c4a"
+ },
+ "Raw/SM_P_OT_AshBinder.json": {
+  "archive": "art-001.zip",
+  "sha256": "3fb489540d71759582e16411fb5dc8379fa5646cb4792f1258544d96e97ac6a2"
+ },
+ "Raw/SM_P_OT_BlackSand.json": {
+  "archive": "art-001.zip",
+  "sha256": "6377fd78d4aacf9375ff660ee13492f5835ed65a320802c5c1ad716e374b48d9"
+ },
+ "Raw/SM_P_OT_Cable.json": {
+  "archive": "art-001.zip",
+  "sha256": "dd6bd7ee07ced3067befa20444470759f648baddd326fc751d982d2768298488"
+ },
+ "Raw/SM_P_OT_Cement.json": {
+  "archive": "art-001.zip",
+  "sha256": "fd8d6e5cbc89600a65a1e525b8c495457f90ef4526cb1f309baad68e349484f7"
+ },
+ "Raw/SM_P_OT_CircuitBoard.json": {
+  "archive": "art-001.zip",
+  "sha256": "56b21e87f6b0377e32f7ce78e8e1aa6779efd7f3982b3fc438b88261146f05ad"
+ },
+ "Raw/SM_P_OT_CircuitBoardHighSpeed.json": {
+  "archive": "art-001.zip",
+  "sha256": "9b9b14d0d10ad30d2989344b9a65f3a35477d858d7baaf6524c9fc653e5a2ef9"
+ },
+ "Raw/SM_P_OT_CompactedCoal.json": {
+  "archive": "art-001.zip",
+  "sha256": "c76c391c882deb03876ea91d0e6ac7e6ff113304452dbb9891945526c0de51c0"
+ },
+ "Raw/SM_P_OT_Computer.json": {
+  "archive": "art-001.zip",
+  "sha256": "f812e36be18decd260e1114b5cecbf88fa542670800bd0ff526f610cf462c2d0"
+ },
+ "Raw/SM_P_OT_ComputerSuper.json": {
+  "archive": "art-001.zip",
+  "sha256": "271bbe54c6999cd5acbd396fa396bd6164a56b9d4a069b16844b3ac0f9a39105"
+ },
+ "Raw/SM_P_OT_Condensate.json": {
+  "archive": "art-001.zip",
+  "sha256": "d222e12c2f2e34d5adeb5946a878ffdcf253cd1c00293e0c130e7de69c037a7f"
+ },
+ "Raw/SM_P_OT_ConverterTap.json": {
+  "archive": "art-001.zip",
+  "sha256": "34926db76b8a27e3c3344344db8657f20911cc694d070bdeea7c75de004a3ef9"
+ },
+ "Raw/SM_P_OT_CoolingSystem.json": {
+  "archive": "art-001.zip",
+  "sha256": "67a5fbd63973309e6dcd5d1d9837c5b5620941e195917e1d6033bb1f4277e90d"
+ },
+ "Raw/SM_P_OT_CopperDust.json": {
+  "archive": "art-001.zip",
+  "sha256": "a1063aeb62c7e2e108f5c9516f21a5edeb9d97f7ddb0d9c11d6a12df57086046"
+ },
+ "Raw/SM_P_OT_CopperSheet.json": {
+  "archive": "art-001.zip",
+  "sha256": "eac9cb072a7b477402e854fba38b0cdca8ddc8e47b4177da33f6fcb3fc05bf84"
+ },
+ "Raw/SM_P_OT_CrystalOscillator.json": {
+  "archive": "art-001.zip",
+  "sha256": "b2e48748d5859fa41ffe2a7ac03129eaadb49564027c94c09dfffd54dbbf1472"
+ },
+ "Raw/SM_P_OT_CuAnode.json": {
+  "archive": "art-001.zip",
+  "sha256": "d8afc7a4e93954c884bb4aeac8770878feec9f26e5884220d58d9fc0d6f9af3d"
+ },
+ "Raw/SM_P_OT_CuCathode.json": {
+  "archive": "art-001.zip",
+  "sha256": "6f4d938917eac61035fb4353b7976e2532e1258e4d1c1b6d2f6b64ade0790816"
+ },
+ "Raw/SM_P_OT_CuHarvest.json": {
+  "archive": "art-001.zip",
+  "sha256": "60a84fd6714762347555679c29def3d832ebee170f23353ca80f55f153e4ffb8"
+ },
+ "Raw/SM_P_OT_CuMesh.json": {
+  "archive": "art-001.zip",
+  "sha256": "a058ef740e9c5f7f21af28ae1c85ab022c0c0652ea9b911dce8ebce210bd5577"
+ },
+ "Raw/SM_P_OT_CuResidue.json": {
+  "archive": "art-001.zip",
+  "sha256": "79ce0442809cedb67279455a539a0e0278e905fb610e03a87fffb50e4cb32095"
+ },
+ "Raw/SM_P_OT_CuSlag.json": {
+  "archive": "art-001.zip",
+  "sha256": "ace256a7c9fb78a4a5ae19b2f9efa509b66074c114b829b8a058020a91b57256"
+ },
+ "Raw/SM_P_OT_CuTrim.json": {
+  "archive": "art-001.zip",
+  "sha256": "1c968aebf71b1e64eb7d3f7449e770eec0c4b2dc1dc2ea3bd72be77c207c5a7d"
+ },
+ "Raw/SM_P_OT_CuTube.json": {
+  "archive": "art-001.zip",
+  "sha256": "7e9474685d768add822b0579ad59433d6046cc6c8745d52c706acb3af3ebc001"
+ },
+ "Raw/SM_P_OT_DarkEnergy.json": {
+  "archive": "art-001.zip",
+  "sha256": "de33bb1f6f7a4e439789942805a1e4184d61fa7140639d8ee2d34dfaedd277fb"
+ },
+ "Raw/SM_P_OT_DarkMatter.json": {
+  "archive": "art-001.zip",
+  "sha256": "d7c0b00cbc445ea702212cc4fa295e8391f80c781c388c220fb26de8ef5970f2"
+ },
+ "Raw/SM_P_OT_Diamond.json": {
+  "archive": "art-001.zip",
+  "sha256": "995d8098189c14ede7d5cb82afccee7e5309b5c023f469cd964c1c4ad81bc9cb"
+ },
+ "Raw/SM_P_OT_Dielectric.json": {
+  "archive": "art-001.zip",
+  "sha256": "24804cdb0bff454965a68250f701d07f36bad33c7c70f60880d437ece684d199"
+ },
+ "Raw/SM_P_OT_DissolvedSilica.json": {
+  "archive": "art-001.zip",
+  "sha256": "32149bada8386fe3117f0b3a3142e627be3f624a5d324667f3b757de022c81ab"
+ },
+ "Raw/SM_P_OT_DullBroach.json": {
+  "archive": "art-001.zip",
+  "sha256": "649e3d426dd48695293fe4e0c4102db38e12fa89f08af47db1d6fc4dbf210765"
+ },
+ "Raw/SM_P_OT_ElectromagneticControlRod.json": {
+  "archive": "art-001.zip",
+  "sha256": "7859cb9d56fffcaac8edf2b01ea4e9d3b84b9d75a6ac8bd0d13d2b7eea97cdae"
+ },
+ "Raw/SM_P_OT_Fabric.json": {
+  "archive": "art-001.zip",
+  "sha256": "c310e99a517515e1bcce0d969847bfceec5933c9beb1fd54a0040ad9b3e289f9"
+ },
+ "Raw/SM_P_OT_FicsiteIngot.json": {
+  "archive": "art-001.zip",
+  "sha256": "43fd14fde3a836eba4189f43a9c208ff55de49991f0651f25670b97f0c56e646"
+ },
+ "Raw/SM_P_OT_FicsiteMesh.json": {
+  "archive": "art-001.zip",
+  "sha256": "bf528304e253e396cd5931214586d278583dc258e167c5db0a19d1cceb8f8c6b"
+ },
+ "Raw/SM_P_OT_Ficsonium.json": {
+  "archive": "art-001.zip",
+  "sha256": "3b736cc37ee5cc596683f3ef3d38223e0fc295b2ccc3f28119e51fd0b4f51d3e"
+ },
+ "Raw/SM_P_OT_FluidCanister.json": {
+  "archive": "art-001.zip",
+  "sha256": "e31590435fd1c4b6f7258064dc9fbf25448f845fd03e7121dbf3fba0b8467f48"
+ },
+ "Raw/SM_P_OT_Flux.json": {
+  "archive": "art-001.zip",
+  "sha256": "e13e58c12a975a7b85ec2ba3d142d59c0556402a00f00846266c82c269b7240c"
+ },
+ "Raw/SM_P_OT_Gangue.json": {
+  "archive": "art-001.zip",
+  "sha256": "4c5f94f25aa8b3db401ba8c3774ba0f63fd6cffe0e4ee6fec1aac8591144dc7e"
+ },
+ "Raw/SM_P_OT_GasTank.json": {
+  "archive": "art-001.zip",
+  "sha256": "e725db67fab30fbbce020c2d8ad8ad1e24818b11c220eb49b3979c30fd1d32e3"
+ },
+ "Raw/SM_P_OT_GoldIngot.json": {
+  "archive": "art-001.zip",
+  "sha256": "27b2b6de9acf241987a97692f270b3a51c70e8298b146729a0ed173745bd348f"
+ },
+ "Raw/SM_P_OT_HeavyOilResidue.json": {
+  "archive": "art-001.zip",
+  "sha256": "e8fddefdc298f1528ba85e8815bc5222910e4a2376e23b1a82fdc8c5ea38e7d8"
+ },
+ "Raw/SM_P_OT_HighSpeedConnector.json": {
+  "archive": "art-001.zip",
+  "sha256": "a60d1da8279f06c5ea4e7994a8a16b20cccacc692711162286f33c999237d061"
+ },
+ "Raw/SM_P_OT_HighSpeedWire.json": {
+  "archive": "art-001.zip",
+  "sha256": "ac38d91a71d1286e494b7eb477a3e44b06712a99821ea489ec5a7406e32ec6a1"
+ },
+ "Raw/SM_P_OT_IronPlate.json": {
+  "archive": "art-001.zip",
+  "sha256": "e5eba5bab4ae1ed10dba5ca16285cd74abdcc37cbd04249837148b0a176077da"
+ },
+ "Raw/SM_P_OT_IronPlateReinforced.json": {
+  "archive": "art-001.zip",
+  "sha256": "e4bb6b68484bbfa3d09f0994b267566bf6ad274f68c4ae0f60f55c4c9d606569"
+ },
+ "Raw/SM_P_OT_IronRod.json": {
+  "archive": "art-001.zip",
+  "sha256": "25939a27b52da5e12a50f0a30a7a165438187a34d16f041e12f9a0cb4c4aeeb2"
+ },
+ "Raw/SM_P_OT_IronScrew.json": {
+  "archive": "art-001.zip",
+  "sha256": "aaf75882334cd166f82ef7fcd1b4b1341a8575a0e9009f41606f0e8b0a70f503"
+ },
+ "Raw/SM_P_OT_LiquidFuel.json": {
+  "archive": "art-001.zip",
+  "sha256": "c65283b482869f4e50266bb4b5c2ebde20c560c37989b9f3c13061efa8762000"
+ },
+ "Raw/SM_P_OT_ModularFrame.json": {
+  "archive": "art-001.zip",
+  "sha256": "eee82d795ce7487321f67ae862c87f5a560df2027d2d896be1fd75d75572b836"
+ },
+ "Raw/SM_P_OT_ModularFrameFused.json": {
+  "archive": "art-001.zip",
+  "sha256": "9682409186bb3eb8d6a88a4b4dc89119c5e0b68dd57f0b588bb9a18dccf83986"
+ },
+ "Raw/SM_P_OT_ModularFrameHeavy.json": {
+  "archive": "art-001.zip",
+  "sha256": "28648a33dedbfd8a38155e412c9b4b8d43032b003bff98394948a8195e99eff2"
+ },
+ "Raw/SM_P_OT_ModularFrameLightweight.json": {
+  "archive": "art-001.zip",
+  "sha256": "5659bc34e052d40c208a63ed42967ec62c9340c78d9ed894c62e9ce588c3e192"
+ },
+ "Raw/SM_P_OT_Motor.json": {
+  "archive": "art-001.zip",
+  "sha256": "197218935cd80aec1b702997abb5bc20e03996c14c5a8f4d3d3aebd3afc91643"
+ },
+ "Raw/SM_P_OT_MotorLightweight.json": {
+  "archive": "art-001.zip",
+  "sha256": "70654662b317d5e2f735187d4488b2d3e05ed6941ddcf0a65801511985246a36"
+ },
+ "Raw/SM_P_OT_NitricAcid.json": {
+  "archive": "art-001.zip",
+  "sha256": "05035edba228894df1452212e09d1150abc64e16c30d7bfc856ae881e3aae7e8"
+ },
+ "Raw/SM_P_OT_NonFissibleUranium.json": {
+  "archive": "art-001.zip",
+  "sha256": "81016bfbb2abf17787108782ae2b0332331cc045dba6d3ede5e7d9aa8405f5bf"
+ },
+ "Raw/SM_P_OT_OreBauxite.json": {
+  "archive": "art-001.zip",
+  "sha256": "6c4586c2fb5096708c54277049a7d353899efffe1ee7d66e52016e091a61a06c"
+ },
+ "Raw/SM_P_OT_OreCopper.json": {
+  "archive": "art-001.zip",
+  "sha256": "bac4dbb5f6c765bef5e945dcefd38e329b4b9aff1fa31522250c02c9c2117c9f"
+ },
+ "Raw/SM_P_OT_OreGold.json": {
+  "archive": "art-001.zip",
+  "sha256": "a5edd3232d73c0c2ab4c387da2ce4aaf0fd895cd67577f5d19edd1356215240f"
+ },
+ "Raw/SM_P_OT_OreUranium.json": {
+  "archive": "art-001.zip",
+  "sha256": "8c51dc01783819535311c1c76f5d149b44835089ccaa30bd785739e8df5aeab1"
+ },
+ "Raw/SM_P_OT_PackagedAlumina.json": {
+  "archive": "art-001.zip",
+  "sha256": "d202492cae39c4b90596f3fc68c9741d0024c2322a6e8901bfb0b3e862dc096a"
+ },
+ "Raw/SM_P_OT_PackagedNitricAcid.json": {
+  "archive": "art-001.zip",
+  "sha256": "c67b9f5a21dedec8b5ec78ec5a60103d7fed4db86c3ee3ceaf8f98b43291d39e"
+ },
+ "Raw/SM_P_OT_PackagedNitrogenGas.json": {
+  "archive": "art-001.zip",
+  "sha256": "d2a70fa3ba02cfceb11975e25f5d7b0a4634a58702b601bdaeee1f8be20e96e0"
+ },
+ "Raw/SM_P_OT_PackagedOilResidue.json": {
+  "archive": "art-001.zip",
+  "sha256": "d14695e91a1313bc04464a20b00c59e833c5bce29cb1932c994c83c95955dd80"
+ },
+ "Raw/SM_P_OT_PackagedSulfuricAcid.json": {
+  "archive": "art-001.zip",
+  "sha256": "bd729852e992fa44fbf7789ba27ca24bde6483e6ef6d01de9c3c24336bf1737f"
+ },
+ "Raw/SM_P_OT_PetroleumCoke.json": {
+  "archive": "art-001.zip",
+  "sha256": "23fd67984308700e94794c268e3983af1ba3679ac7437357155d7a9908548013"
+ },
+ "Raw/SM_P_OT_Plastic.json": {
+  "archive": "art-001.zip",
+  "sha256": "2cf01b752d4acde2af34ceb2398dec9a6a2c6ba143554282824ccafdb7319d89"
+ },
+ "Raw/SM_P_OT_PlutoniumCell.json": {
+  "archive": "art-001.zip",
+  "sha256": "9900a4337df8113cc3f2f5457cb32719e766ca7437f616fa0592cd3a68ebe156"
+ },
+ "Raw/SM_P_OT_PlutoniumPellet.json": {
+  "archive": "art-001.zip",
+  "sha256": "28f6e3c5d7e9340b4349c496cb58668a6899d9fb4b8462998db144d148327f49"
+ },
+ "Raw/SM_P_OT_PolymerResin.json": {
+  "archive": "art-001.zip",
+  "sha256": "1c8056a82cc7002eb2f30119bb2b4b95f454900023a5fe29c102fa56a4c63af3"
+ },
+ "Raw/SM_P_OT_PressureConversionCube.json": {
+  "archive": "art-001.zip",
+  "sha256": "fac6c305effa5a316a2a0f76a73d35b43ae023c42ff3be7a299174cf8a509b74"
+ },
+ "Raw/SM_P_OT_QuantumEnergy.json": {
+  "archive": "art-001.zip",
+  "sha256": "f18c43167395827de7cfb6d1f17bf1c42ba300c77fef1e2a8a4c1198f0c09390"
+ },
+ "Raw/SM_P_OT_QuantumOscillator.json": {
+  "archive": "art-001.zip",
+  "sha256": "cdc32c25aab90be3d465fac9effc86147ca15ff43e3e2e0d61488f5efaa6c19f"
+ },
+ "Raw/SM_P_OT_QuartzCrystal.json": {
+  "archive": "art-001.zip",
+  "sha256": "cbb3ced91088ac87fbd3f116fce96d1c91c8419d71518a57b17354c96a45078e"
+ },
+ "Raw/SM_P_OT_RawQuartz.json": {
+  "archive": "art-001.zip",
+  "sha256": "a9f8089446ea8593ea926b409f0bea736854f4b35190c932cf06c6aa931d4ea0"
+ },
+ "Raw/SM_P_OT_Rotor.json": {
+  "archive": "art-001.zip",
+  "sha256": "760495956f03f1d60c8356baa2cabf7ff9ca07422ff9759d95c672b588f8c375"
+ },
+ "Raw/SM_P_OT_Rubber.json": {
+  "archive": "art-001.zip",
+  "sha256": "dbd7ef82bd1b21128afb89215cc3673f5a855052bf855a44a1ff8e211bf3729a"
+ },
+ "Raw/SM_P_OT_SAM.json": {
+  "archive": "art-001.zip",
+  "sha256": "f0e4116d39caed5ac85255dd1f620a1e62fc38daa5979902d12ec156cf116bb9"
+ },
+ "Raw/SM_P_OT_SAMFluctuator.json": {
+  "archive": "art-001.zip",
+  "sha256": "75f6ac91898cf53c489a10f1d4c345959f6b386a9feea388eb902b5e0406801a"
+ },
+ "Raw/SM_P_OT_SAMIngot.json": {
+  "archive": "art-001.zip",
+  "sha256": "a323a7f2eb002103a7f4a37aa2350ab3e11fc49374f4a9d1e53a6b301950f33f"
+ },
+ "Raw/SM_P_OT_Silica.json": {
+  "archive": "art-001.zip",
+  "sha256": "8f21217cc3a8d9a77c89058498acea1e564151bf48f56c2c66dc15e1afae1dac"
+ },
+ "Raw/SM_P_OT_SingularityCell.json": {
+  "archive": "art-001.zip",
+  "sha256": "009f9e737d9c0473542b908a334489e58160a37f02458be07dad14b16aaf4c29"
+ },
+ "Raw/SM_P_OT_SmelterGas.json": {
+  "archive": "art-001.zip",
+  "sha256": "20430bf9af445e3e32f2a2790e6dff414f39110a766c0b4da39eae14351487bb"
+ },
+ "Raw/SM_P_OT_SolderWire.json": {
+  "archive": "art-001.zip",
+  "sha256": "093f2ad9d07a593274c1c99571daa56f39baffa9c6439e92337dc8277c5a4001"
+ },
+ "Raw/SM_P_OT_SpaceElevatorPart_1.json": {
+  "archive": "art-001.zip",
+  "sha256": "9b58e185402ec6784875022ccc0948fee004a0c78ee5473c10ca48932c5a51c6"
+ },
+ "Raw/SM_P_OT_SpaceElevatorPart_10.json": {
+  "archive": "art-001.zip",
+  "sha256": "320fe5a2a70b0552d1c33aca61fef4d654113350f99c55a549b393ee3329377f"
+ },
+ "Raw/SM_P_OT_SpaceElevatorPart_11.json": {
+  "archive": "art-001.zip",
+  "sha256": "6bb40be9d80143474845b1eac52630789211b52298b488f641e57e1fc94f653c"
+ },
+ "Raw/SM_P_OT_SpaceElevatorPart_12.json": {
+  "archive": "art-001.zip",
+  "sha256": "77cf45e80685275984a06d32ead0b8c99e09796110b765dfd92cb29a2b55cf89"
+ },
+ "Raw/SM_P_OT_SpaceElevatorPart_2.json": {
+  "archive": "art-001.zip",
+  "sha256": "a4a1f350ec1c0dce0ec26deb865346dab35d4e0d0828c51a865c398733815003"
+ },
+ "Raw/SM_P_OT_SpaceElevatorPart_3.json": {
+  "archive": "art-001.zip",
+  "sha256": "183f139f915b23d4f66d04943b9b094d6ba8abf815521961bef337272b4ddb79"
+ },
+ "Raw/SM_P_OT_SpaceElevatorPart_4.json": {
+  "archive": "art-001.zip",
+  "sha256": "8ef0ca033c8ff5baa09191caffd38fe546210475ff487b366d964443d163e43f"
+ },
+ "Raw/SM_P_OT_SpaceElevatorPart_5.json": {
+  "archive": "art-001.zip",
+  "sha256": "3353f59bb72e455f83401f211e859c45457eac3bfb02133ae53b3c8b6e78f438"
+ },
+ "Raw/SM_P_OT_SpaceElevatorPart_6.json": {
+  "archive": "art-001.zip",
+  "sha256": "d04bbd1854adf1f7d2cfb01a4b724672ecd215dc053e4929c4129d56715b9e10"
+ },
+ "Raw/SM_P_OT_SpaceElevatorPart_7.json": {
+  "archive": "art-001.zip",
+  "sha256": "c3a248f478d787ab722471904a5abdc80cbeb371a5e9b449f182b9e8fd162442"
+ },
+ "Raw/SM_P_OT_SpaceElevatorPart_8.json": {
+  "archive": "art-001.zip",
+  "sha256": "ff7c4d761862ad978c452009b3bf54b00db12b0aba6543c9557d93435a428c70"
+ },
+ "Raw/SM_P_OT_SpaceElevatorPart_9.json": {
+  "archive": "art-001.zip",
+  "sha256": "d895b914618a7a372b129794eea18e354228c61a45022bb845bb15f0412db056"
+ },
+ "Raw/SM_P_OT_SpentLiquor.json": {
+  "archive": "art-001.zip",
+  "sha256": "2c7e9a7ed2a07334d94c962de4a16a7870c51edeb5ab95e7da9336fdaa83e0f5"
+ },
+ "Raw/SM_P_OT_Stator.json": {
+  "archive": "art-001.zip",
+  "sha256": "7ca1c24365815d9f03e31ddb0aa13c9fc55e17f801568908b0560c491a5c76d0"
+ },
+ "Raw/SM_P_OT_SteelIngot.json": {
+  "archive": "art-001.zip",
+  "sha256": "866ca8a66b35b9f88a6cfb24119f15b86198eb239f1db09ebf309affedfa449c"
+ },
+ "Raw/SM_P_OT_SteelPipe.json": {
+  "archive": "art-001.zip",
+  "sha256": "0651565e1188519f2a5045678f80a04896b1e61b06f237e9d40bdd392c37b19b"
+ },
+ "Raw/SM_P_OT_SteelPlate.json": {
+  "archive": "art-001.zip",
+  "sha256": "29c8c19c98cb41ab3c06c4bdd9d2a549c114c312fef5b6dc1d8264d28fb42be1"
+ },
+ "Raw/SM_P_OT_SteelPlateReinforced.json": {
+  "archive": "art-001.zip",
+  "sha256": "af92814e8eb25485df7ed6748864457f36d4502f227500690e073355db45f4cd"
+ },
+ "Raw/SM_P_OT_Sulfur.json": {
+  "archive": "art-001.zip",
+  "sha256": "0841cd44286c8ac1fc263ad1e64c4db6d31eda2e5de6294ff8c7ff6b3f38995e"
+ },
+ "Raw/SM_P_OT_SulfuricAcid.json": {
+  "archive": "art-001.zip",
+  "sha256": "54041f00e5a30836142314b4942542bbf21b406a88316e039300c6a5e544a8df"
+ },
+ "Raw/SM_P_OT_SumpOil.json": {
+  "archive": "art-001.zip",
+  "sha256": "0663e522ec19a42d7beef613966d95aa5adb7e76b202b60fc14d77c245b7028a"
+ },
+ "Raw/SM_P_OT_TemporalProcessor.json": {
+  "archive": "art-001.zip",
+  "sha256": "f04c789244af95e04535b62604412b09415505ec00f313cc66eba5d42eb876cd"
+ },
+ "Raw/SM_P_OT_TimeCrystal.json": {
+  "archive": "art-001.zip",
+  "sha256": "5ac991628e00d2d0be04058fac663c0aad30d94507c4699fff148410ff3c42f9"
+ },
+ "Raw/SM_P_OT_UraniumCell.json": {
+  "archive": "art-001.zip",
+  "sha256": "ae27ec638e8799bbf976241b78bd889ea2f7f6a59fbd2b5317398e0a106ed3a9"
+ },
+ "Raw/SM_P_OT_WetZeolite.json": {
+  "archive": "art-001.zip",
+  "sha256": "cf98fd7675f8fbe42d8372e30b423a47cccc531f45c833c95a55222064817dba"
+ },
+ "Raw/SM_P_OT_Wire.json": {
+  "archive": "art-001.zip",
+  "sha256": "76880ff6b938fb2d032594ee7591637e9ba30fe6a64a36d8aa5aa4fc48b8c275"
+ },
+ "Raw/SM_P_PackingRing.json": {
+  "archive": "art-001.zip",
+  "sha256": "b218a1a89d3fc8229dcf4c5bce0de9e5b194f33b97d971dd1fe8b53a5b27ebdf"
+ },
+ "Raw/SM_P_Pallet.json": {
+  "archive": "art-001.zip",
+  "sha256": "ef892e636aa6c30f866318eaa6e95fab9ceec0b818bdaceb42d4ae72969f9813"
+ },
+ "Raw/SM_P_Pattern.json": {
+  "archive": "art-001.zip",
+  "sha256": "abd213b775590f080f4c4de6046b00434f67bda53f083204f115fe02e175e238"
+ },
+ "Raw/SM_P_Pellet.json": {
+  "archive": "art-001.zip",
+  "sha256": "8ecfa030f6459d7d27074363170d789a7a5d1c73020f337e1eb9ba3d4cc7e911"
+ },
+ "Raw/SM_P_Pitch.json": {
+  "archive": "art-001.zip",
+  "sha256": "88acc7ff2584df352c9a413d15b136768fa49731469487d117b4fe8caccbc4a3"
+ },
+ "Raw/SM_P_PolishingPad.json": {
+  "archive": "art-001.zip",
+  "sha256": "684f3a783dfd0162f796302636908e0284f754ac31c4248de7b359f13c5f5f2d"
+ },
+ "Raw/SM_P_Porcelain.json": {
+  "archive": "art-001.zip",
+  "sha256": "ba5864024b798cd141837d85dd8c9052cad1995311d847b35197ed103fa06b8f"
+ },
+ "Raw/SM_P_Potting.json": {
+  "archive": "art-001.zip",
+  "sha256": "29922b7bc9c2a8c607e8f094d93b42236bfd63ba70293da485f8c2b5b91a2052"
+ },
+ "Raw/SM_P_Poweredwinch.json": {
+  "archive": "art-001.zip",
+  "sha256": "4a3bc4b1f57736f80d1687d5721ca6a836e72f6169ca2dc067185289b94b8810"
+ },
+ "Raw/SM_P_PressKit.json": {
+  "archive": "art-001.zip",
+  "sha256": "1a7e16c72ad9f5c9bf92230d14d5924ff83d153463db1ab86345b9d7156a5483"
+ },
+ "Raw/SM_P_Pressurebed.json": {
+  "archive": "art-001.zip",
+  "sha256": "4e26adf781f2f7e634260f479387d73b2a507173ff7c995a3f8fff5015ba6b97"
+ },
+ "Raw/SM_P_Prism.json": {
+  "archive": "art-001.zip",
+  "sha256": "569bd6581ce841d4d649a215eed62a6d320fe03ef077de1ac9681b6642648e38"
+ },
+ "Raw/SM_P_Quartzite.json": {
+  "archive": "art-001.zip",
+  "sha256": "7321278adbacf5b0f74b8940a2f4b46e290e294368d3171c2c4d350ad92bc23c"
+ },
+ "Raw/SM_P_Quicklime.json": {
+  "archive": "art-001.zip",
+  "sha256": "48f5e9e6f0d2394b0ff0bc8d6f11f60bd91873a20505bc0072c639c8276d44d8"
+ },
+ "Raw/SM_P_Rack.json": {
+  "archive": "art-001.zip",
+  "sha256": "063cc407273eb73e593db99ee841bb5e861f75192f0cf3c9d075c492115cb5e2"
+ },
+ "Raw/SM_P_Redsand.json": {
+  "archive": "art-001.zip",
+  "sha256": "0ff4ae7899482da0b4a5c17825befe1f3fe566eccfb894bb0243350468bc7e13"
+ },
+ "Raw/SM_P_Refractory.json": {
+  "archive": "art-001.zip",
+  "sha256": "bbbb8de07c42d12956355e6724731c1b72fa42995f7b468a2ccb17cbd8316c92"
+ },
+ "Raw/SM_P_Resin.json": {
+  "archive": "art-001.zip",
+  "sha256": "90028d24e1f5edbc4e2239b290a79c22fad30ce9ac85c6846f4370a66683585c"
+ },
+ "Raw/SM_P_Ribbon.json": {
+  "archive": "art-001.zip",
+  "sha256": "f4877f412fe96c3624d77bf9d7139919000b99e552d6ea64145758247246ab37"
+ },
+ "Raw/SM_P_Richiron.json": {
+  "archive": "art-001.zip",
+  "sha256": "b96ebfbf32f7b40a47a225683da97ec68ba71042f5113c80f1f789ea623fa84e"
+ },
+ "Raw/SM_P_Rivets.json": {
+  "archive": "art-001.zip",
+  "sha256": "261bf8a69bf3bd3b48801f39ed1af1a691b2e9c8f76faff5c98540aceae020ac"
+ },
+ "Raw/SM_P_RotorCore.json": {
+  "archive": "art-001.zip",
+  "sha256": "3218b3b2b3265353f1ab00579f22bb6961f0d98d9b61f3734b16b698d8980195"
+ },
+ "Raw/SM_P_RotorStack.json": {
+  "archive": "art-001.zip",
+  "sha256": "84da251b31598ac42da1ddbe0cca907ce6adbb213f5f7965c502c15f96049c64"
+ },
+ "Raw/SM_P_Saggar.json": {
+  "archive": "art-001.zip",
+  "sha256": "18674d053f65b818503859cb830a5bafdc164b9d2e730ac8779f0e898c8622ab"
+ },
+ "Raw/SM_P_SaltBlock.json": {
+  "archive": "art-001.zip",
+  "sha256": "8d8256fb3624ff76d0dee94ddacb75176ddf9d0dbecd09b821be1b9f3a9901fb"
+ },
+ "Raw/SM_P_Sample.json": {
+  "archive": "art-001.zip",
+  "sha256": "7e65febbd7e5e363ab686b3438414ef2b699a756d6a188524a84975fb458d622"
+ },
+ "Raw/SM_P_Scrap.json": {
+  "archive": "art-001.zip",
+  "sha256": "85ac6467e7f4759a41881f336e6f0382b389cf0afb3f5154ac4f2e6ccb64edf2"
+ },
+ "Raw/SM_P_Seal.json": {
+  "archive": "art-001.zip",
+  "sha256": "4a418d42bfd25462fb60f57db076bfd0f761e9f46d1624037591412ea0389853"
+ },
+ "Raw/SM_P_Section.json": {
+  "archive": "art-001.zip",
+  "sha256": "2c88f75eab57be2b36574b680679fee5ec9bf4eadeb30e9eb29076425b8b2140"
+ },
+ "Raw/SM_P_ServiceKit.json": {
+  "archive": "art-001.zip",
+  "sha256": "d9191d938dc54ff678c804cad284e38c6105d4308c37a1bda514792db26c4e86"
+ },
+ "Raw/SM_P_Servoboard.json": {
+  "archive": "art-001.zip",
+  "sha256": "38a010186aaad310223e0fb90c46b65eae1cea9e7d3a7e5b70002eacf6149cd1"
+ },
+ "Raw/SM_P_Servodrive.json": {
+  "archive": "art-001.zip",
+  "sha256": "71b757c0a2e8098314121f46e0fdca87f6e2a83405aedcd0472a0409bef9fb2b"
+ },
+ "Raw/SM_P_Shale.json": {
+  "archive": "art-001.zip",
+  "sha256": "d52ac0794a7816c474002c824f17e2c24867a591f3d2fa25856bf1ac4540ce53"
+ },
+ "Raw/SM_P_Sheave.json": {
+  "archive": "art-001.zip",
+  "sha256": "c5d0b11d72f629b78706106300574b43288a0e2d0212fa967b94d6b3b4e7ffbf"
+ },
+ "Raw/SM_P_Sheet.json": {
+  "archive": "art-001.zip",
+  "sha256": "367d2fc3224a78e903e41967cb583b7820c2ca26e2d279869f9cfbb6523ca91f"
+ },
+ "Raw/SM_P_Siderite.json": {
+  "archive": "art-001.zip",
+  "sha256": "b31a44c3458c6431d2d1e77fe0378a3e00b7a572d2341aeec5b2eeabe2d4909a"
+ },
+ "Raw/SM_P_Sightglass.json": {
+  "archive": "art-001.zip",
+  "sha256": "d1733532d9f1f79838b595e8f227082b0a205c089da24c6af7cd8b47b1079ac3"
+ },
+ "Raw/SM_P_Sightpack.json": {
+  "archive": "art-001.zip",
+  "sha256": "d2215b0c25595b9e52e9b1e497cc9fa3102bdf2bac803056cf10f15fd628b784"
+ },
+ "Raw/SM_P_Skyrudder.json": {
+  "archive": "art-001.zip",
+  "sha256": "eeff19f0f31aa46e1f992e0dc36757d550ea72b8e26bae59fbbefc4d2628c081"
+ },
+ "Raw/SM_P_Slab.json": {
+  "archive": "art-001.zip",
+  "sha256": "866be896e6ff4b1f2c68046bbe1585e5ef1e61b9b6606140411acacd940f00f1"
+ },
+ "Raw/SM_P_Slewframe.json": {
+  "archive": "art-001.zip",
+  "sha256": "c6a46dddae9df475871644d43b8c24c2d4bfc3f3ccf34787bf7befa7f9dcaf01"
+ },
+ "Raw/SM_P_Slewring.json": {
+  "archive": "art-001.zip",
+  "sha256": "fda869818d3c74f837bd7fe1f8d2015e0e1fa8534a996f27151c5360b4a62208"
+ },
+ "Raw/SM_P_SlugBlank.json": {
+  "archive": "art-001.zip",
+  "sha256": "65731fb36eac37f6b9250f868a930df7994efe9ec5c2cb0070ef10587395e0ee"
+ },
+ "Raw/SM_P_SoftWater.json": {
+  "archive": "art-001.zip",
+  "sha256": "7f8f80fcb0e74627cc052d07800cc5e923cc44fcb784e96901c6f724c33b8591"
+ },
+ "Raw/SM_P_Solvent.json": {
+  "archive": "art-001.zip",
+  "sha256": "f5110b71d1c0e64e0f50cde7e37cc35dad2997ecc119e6c78fced379ecd06632"
+ },
+ "Raw/SM_P_Spectrometer.json": {
+  "archive": "art-001.zip",
+  "sha256": "0b89df0cb49aa4ae914a0658e62d38c7ab07af6a345e0b5a3f7fedfe1ce4426d"
+ },
+ "Raw/SM_P_SpentCase.json": {
+  "archive": "art-001.zip",
+  "sha256": "9db039e964f2e23be9feb67b06f127011d6e85fd303883c6766cf81e147b73f0"
+ },
+ "Raw/SM_P_SpentCatalyst.json": {
+  "archive": "art-001.zip",
+  "sha256": "25086540ecb36bf335960a847e304c14119dfaceaa8affa38a5ca3db1ecc7c94"
+ },
+ "Raw/SM_P_SpentCell.json": {
+  "archive": "art-001.zip",
+  "sha256": "78edd2461dc6d00d9763b0c6794b835cc0ada0ed61c96684fc2214b203609200"
+ },
+ "Raw/SM_P_SpentEtchant.json": {
+  "archive": "art-001.zip",
+  "sha256": "7d77258fe562047d8db9cd671545c26ad65c7a5f6b7c356ace77248d68d258cc"
+ },
+ "Raw/SM_P_SpentFilter.json": {
+  "archive": "art-001.zip",
+  "sha256": "39a66f9449b125583422b3bf42c7690eaba9d98e19e5b9b5c3d1c1c96dbfcf56"
+ },
+ "Raw/SM_P_SpentGetter.json": {
+  "archive": "art-001.zip",
+  "sha256": "a49af7098b0754f91f71593adc00a39df165ee58c8b88e90cd995e4092a5777f"
+ },
+ "Raw/SM_P_SpentLiquor.json": {
+  "archive": "art-001.zip",
+  "sha256": "1851078a1adec5047ffd3fbb7c4ce567a03689b0d7add705946394256f2ed924"
+ },
+ "Raw/SM_P_SpentPad.json": {
+  "archive": "art-001.zip",
+  "sha256": "ad98c8ade4d29fb6ce1dcded7a76db8e641d84c923043b8d8ca686560a4af47d"
+ },
+ "Raw/SM_P_SpentSolvent.json": {
+  "archive": "art-001.zip",
+  "sha256": "04f4f677ecf4bbee7b76fc4d11df4d65af7405652da2120f7175eca4d753ae24"
+ },
+ "Raw/SM_P_Spindle.json": {
+  "archive": "art-001.zip",
+  "sha256": "f9e1e03e151e8171f9f88e1cef67508a3d331d07d0b36c72467ce9955382d8ce"
+ },
+ "Raw/SM_P_Spring.json": {
+  "archive": "art-001.zip",
+  "sha256": "5d7d892a94065896cb008603359e8decace38554d6a51552338e8095feff7f28"
+ },
+ "Raw/SM_P_Standard.json": {
+  "archive": "art-001.zip",
+  "sha256": "e8a5d090d8170fbc87b2c2bb39cf11ec1ed406f80194b7e21ceae17e5f8577f6"
+ },
+ "Raw/SM_P_Steam.json": {
+  "archive": "art-001.zip",
+  "sha256": "2314e8d07c8446682839644183fcbd947f460f25424627b04c2caaab6c12ddeb"
+ },
+ "Raw/SM_P_Steel.json": {
+  "archive": "art-001.zip",
+  "sha256": "4fcaef7e89f2c3c9ef422f853d5102afb8b0ea54cd91631be125c95919d8f32c"
+ },
+ "Raw/SM_P_Strap.json": {
+  "archive": "art-001.zip",
+  "sha256": "3d5dfdee969a2b21aeeb7047bf52434417cc488b3a46f409e7ca0183ad201a44"
+ },
+ "Raw/SM_P_StripCoil.json": {
+  "archive": "art-001.zip",
+  "sha256": "d008fda3d786ee9a80d6a26ee99f5f2e9c99e0ba8f09876ebbdcbe1aeac3284b"
+ },
+ "Raw/SM_P_SumpOil.json": {
+  "archive": "art-001.zip",
+  "sha256": "13dce3264a84fca7f73116d98d8aff9a71488f8dcbfbf91768ca2cb2aac0fc62"
+ },
+ "Raw/SM_P_Sumppack.json": {
+  "archive": "art-001.zip",
+  "sha256": "d371a7e5ac2dabdbb9942c610fc746b94e06c69751431438e491e3f894135b86"
+ },
+ "Raw/SM_P_Surveyroll.json": {
+  "archive": "art-001.zip",
+  "sha256": "63c9eb792993c0612fc41e201502adc73c3a0c8cc0e4aaedb1f170e3ef789742"
+ },
+ "Raw/SM_P_Surveystamp.json": {
+  "archive": "art-001.zip",
+  "sha256": "55369a5ad4b2c2acb05fe11ab288516925a44a2a42c0213604c9a873d3882919"
+ },
+ "Raw/SM_P_Switchblock.json": {
+  "archive": "art-001.zip",
+  "sha256": "14fca7039bf95579c7a6d4c9de1054b6b46da22efae75d546d966f178b7dd915"
+ },
+ "Raw/SM_P_TapBox.json": {
+  "archive": "art-001.zip",
+  "sha256": "3c16fb8c8c057e9db819937cd4cd835b26e1bb8777370c2262acdd7f0eb9995d"
+ },
+ "Raw/SM_P_Testrecord.json": {
+  "archive": "art-001.zip",
+  "sha256": "7ad69a0c67a3ebb2ecc8b09ca71d32f8ce9a70b847396d2b14f2a97118058ba9"
+ },
+ "Raw/SM_P_Tin.json": {
+  "archive": "art-001.zip",
+  "sha256": "924e21d6692a343e4cb4f65dba681a250f5d4d7b44b3250ec2051e44e898907e"
+ },
+ "Raw/SM_P_Tinfines.json": {
+  "archive": "art-001.zip",
+  "sha256": "2176e8598a70ad776269d6f85a073bf6372ad5971f5b5efc99ec12c96921d5c8"
+ },
+ "Raw/SM_P_Tractionunit.json": {
+  "archive": "art-001.zip",
+  "sha256": "1e1361b2209c7f971da69b6a8036560ffa609b7b67021dfa5baefe392f2d367d"
+ },
+ "Raw/SM_P_Trestle.json": {
+  "archive": "art-001.zip",
+  "sha256": "72bd1722c9aa7e9956f09b69243dab089676a8c3ed586845f74ea6e8337d5c4a"
+ },
+ "Raw/SM_P_Trimvane.json": {
+  "archive": "art-001.zip",
+  "sha256": "461abf417febe8373002b3df125223a04cb77d6071bacaa0fc53f5b881a7300c"
+ },
+ "Raw/SM_P_Tripplate.json": {
+  "archive": "art-001.zip",
+  "sha256": "6b908e0e50a5f426e6eed9a215adf8bac9266bbf52bb78ee4497466fb741b187"
+ },
+ "Raw/SM_P_Triprelay.json": {
+  "archive": "art-001.zip",
+  "sha256": "01db34c7f4bac2c074e05e3bbf3267898d467234c7326a683c988a68ff8f8b69"
+ },
+ "Raw/SM_P_TrussLoad.json": {
+  "archive": "art-001.zip",
+  "sha256": "1d399d1fdcc9ebe357a8a18b4136f9df0631e10d98a1a1f1f386c931fa69ff1a"
+ },
+ "Raw/SM_P_Tube.json": {
+  "archive": "art-001.zip",
+  "sha256": "3732805743d5d4f8d8b945fdd19f7f47e97cac126ff5b907f82db54e8fd9a76f"
+ },
+ "Raw/SM_P_Turbine.json": {
+  "archive": "art-001.zip",
+  "sha256": "4949c9154565c88e8b9f5d5d4a49ea7f2a5a7351652d84729f6a1f2c4109c4bf"
+ },
+ "Raw/SM_P_VacuumBench.json": {
+  "archive": "art-001.zip",
+  "sha256": "225111819e95c11b86628227f97d3b213284bbde9d9cf3937906905224027daf"
+ },
+ "Raw/SM_P_Valvechest.json": {
+  "archive": "art-001.zip",
+  "sha256": "fd59531af2e41d73a245ccb99f20179a284e6cc568db233d29d84913e9065cd6"
+ },
+ "Raw/SM_P_Varnish.json": {
+  "archive": "art-001.zip",
+  "sha256": "d6c1c89c1dfefebb7b70de530a4fed32c8793b1eb5175d0ddf6b06ef84a923a2"
+ },
+ "Raw/SM_P_Veinstone.json": {
+  "archive": "art-001.zip",
+  "sha256": "e27c0b98808de89b7f0e4891ccd871b3436d6c367f032e050f418608a5d876db"
+ },
+ "Raw/SM_P_Viewport.json": {
+  "archive": "art-001.zip",
+  "sha256": "3c5539eadd81836fa0ccf8e1b9b6b8808c47a405662febcbc1afc90e6c4ec33d"
+ },
+ "Raw/SM_P_Wafer.json": {
+  "archive": "art-001.zip",
+  "sha256": "7e6ff75d9480384e320b924d42b17e96b6559dfaf16224e352ba3183e060c2fb"
+ },
+ "Raw/SM_P_WetZeolite.json": {
+  "archive": "art-001.zip",
+  "sha256": "2085aced63821ce9d0ee31f85cfb8032a909024bd08ed4d9231569e6b311a609"
+ },
+ "Raw/SM_P_Wheelset.json": {
+  "archive": "art-001.zip",
+  "sha256": "c86420bd56f666365e96b906455d3803737d381d9a5268390258ea9106b133ea"
+ },
+ "Raw/SM_P_WornDie.json": {
+  "archive": "art-001.zip",
+  "sha256": "ad1c6dba30817c77e78279b41d468616430f64c01c3bb41f03945a936b811aa1"
+ },
+ "Raw/SM_P_WoundFoil.json": {
+  "archive": "art-001.zip",
+  "sha256": "4018c1ec3e266228bd624a93660b2cca483419c578465a4b5f2ec85e6823c6cc"
+ },
+ "Raw/SM_P_Zeolite.json": {
+  "archive": "art-001.zip",
+  "sha256": "2070444f90f65e79113f7f16d245317243948fbcc67d36464775237f7fd73e1c"
+ },
+ "Raw/T_701finish.png": {
+  "archive": "art-001.zip",
+  "sha256": "d13896a70e32a9b9b4a96735fe6b895d12641f6dd6f2dcb695679b5de597815f"
+ },
+ "Raw/T_701normal.png": {
+  "archive": "art-001.zip",
+  "sha256": "6c393d758e110b68d886bfb1a1a0cdaa16af8a2af81aaa555cfaf5747eddda06"
+ },
+ "Raw/T_701surface.png": {
+  "archive": "art-001.zip",
+  "sha256": "8397f28af8a342b746ad57dbed50124e526d2d619d982f67c051cf9e0de075ea"
+ },
+ "Raw/T_701vein.png": {
+  "archive": "art-001.zip",
+  "sha256": "f29152935ce30281cce27864613c4fb3b463c6e15f1762e6a683d9508d72891f"
+ },
+ "Raw/T_HWDriveAlloypotFinish.png": {
+  "archive": "art-001.zip",
+  "sha256": "67c2769ddf5b59ed220ea8c7fec53ac96d381b641913f4f2d02750fd196f2560"
+ },
+ "Raw/T_HWDriveAlloypotNormal.png": {
+  "archive": "art-002.zip",
+  "sha256": "2ccfb857a6c8c1f79a0ee642a41341921f15184872ae22b8b51248a325b2cc8c"
+ },
+ "Raw/T_HWDriveAlloypotSurface.png": {
+  "archive": "art-002.zip",
+  "sha256": "17dad63aa6e6dfe5d2a7d1f0b3487121e0cbdaac006de28b9423c39a6dbb4222"
+ },
+ "Raw/T_HWDriveBreakerFinish.png": {
+  "archive": "art-002.zip",
+  "sha256": "6b232c575765b5df96305279b7c8c95b7f8ed3fc39705adfe88f4ed84c5df7e9"
+ },
+ "Raw/T_HWDriveBreakerNormal.png": {
+  "archive": "art-002.zip",
+  "sha256": "c0ceed9916c0e3ff7f169ae597520ac92be39044a006c33e12774d7204d6b951"
+ },
+ "Raw/T_HWDriveBreakerSurface.png": {
+  "archive": "art-002.zip",
+  "sha256": "622f4083ee4759abd4eea173a5de49e36bb8cf59ba4d631c3357902d9233cb21"
+ },
+ "Raw/T_HWDriveFittingtableFinish.png": {
+  "archive": "art-002.zip",
+  "sha256": "b696f8e6dcd45ceb34e7553ff37436be30eb58b71a0666cfb8bef18f7d85f459"
+ },
+ "Raw/T_HWDriveFittingtableNormal.png": {
+  "archive": "art-002.zip",
+  "sha256": "cb0aac9cb75e37138ec19fa84ce727a45dec78402f4a22d38adcb6d1a0c34488"
+ },
+ "Raw/T_HWDriveFittingtableSurface.png": {
+  "archive": "art-002.zip",
+  "sha256": "e290bd44c452c9483041055b36a434d6081d879ba947ffd092a8650745cc6bf6"
+ },
+ "Raw/T_HWDriveHearthFinish.png": {
+  "archive": "art-002.zip",
+  "sha256": "edc08e3f61c46d9e7d50e1040ea6de1f114a1f4e48156da0c8ba89ef1ba870c6"
+ },
+ "Raw/T_HWDriveHearthNormal.png": {
+  "archive": "art-002.zip",
+  "sha256": "fa51f9743f27cce84b0f9059fe848252b13219f8d66c3568af14a4eec458f640"
+ },
+ "Raw/T_HWDriveHearthSurface.png": {
+  "archive": "art-002.zip",
+  "sha256": "670c676808aebc4bd1bb5773e13ae3e34472a1550cd559eb520e050f90fc1cca"
+ },
+ "Raw/T_HWDriveKilnFinish.png": {
+  "archive": "art-002.zip",
+  "sha256": "f11e1745ab19128d663c48e21e93674f391b24c6bea2e5a9c5bdc8b27f3a6bda"
+ },
+ "Raw/T_HWDriveKilnNormal.png": {
+  "archive": "art-002.zip",
+  "sha256": "dfd55bae5b0867a9324d68690cb2ed873cbe5ee249e1f869a5aad86c20d04180"
+ },
+ "Raw/T_HWDriveKilnSurface.png": {
+  "archive": "art-002.zip",
+  "sha256": "845e80ce6d8940240f373b028864f7290f13a73a034dbf20a06583ce9ea7b5eb"
+ },
+ "Raw/T_HWDriveMixerFinish.png": {
+  "archive": "art-002.zip",
+  "sha256": "cef365b6af49c99ee08b5373cc9fb3b5ae7b5eda5093ae5386dc53e70bdf88c7"
+ },
+ "Raw/T_HWDriveMixerNormal.png": {
+  "archive": "art-002.zip",
+  "sha256": "382701a08d90f0d5775dff5108891aa9358167e94bb60544ca625bc9395a1b73"
+ },
+ "Raw/T_HWDriveMixerSurface.png": {
+  "archive": "art-002.zip",
+  "sha256": "a5dea171c5bbb6c4fd202fac6b8eb3e0f7731405e1f3a4f9f79858b3059bd592"
+ },
+ "Raw/T_HWDriveRollstandFinish.png": {
+  "archive": "art-002.zip",
+  "sha256": "b414d04c63616dc725e7f49d877e1d8e9050df6d9da8fd43f50d011d0d401549"
+ },
+ "Raw/T_HWDriveRollstandNormal.png": {
+  "archive": "art-002.zip",
+  "sha256": "4ad0e59968fd9467294862ccd247ca85a68e4757d1d23a89bb2e666335dfe870"
+ },
+ "Raw/T_HWDriveRollstandSurface.png": {
+  "archive": "art-002.zip",
+  "sha256": "418db22ae9db16d383648da972f3a5b962b79a52beecfcc64032e6b5d3180c71"
+ },
+ "Raw/T_HWDriveShakerFinish.png": {
+  "archive": "art-002.zip",
+  "sha256": "4d2148e64e05359a5a421c914481b98516ae1a74755b9eac3550fc7bf350c4d3"
+ },
+ "Raw/T_HWDriveShakerNormal.png": {
+  "archive": "art-002.zip",
+  "sha256": "f145304525fc27c3ec20c7e2d7fe577c5e1625a91d3ff5e9e88a3f52acb9db2b"
+ },
+ "Raw/T_HWDriveShakerSurface.png": {
+  "archive": "art-002.zip",
+  "sha256": "50c951863957831196ba9812d09f1effb653895206bcc35828b8b0ffc6d94a3d"
+ },
+ "Raw/T_HWDriveToolbenchFinish.png": {
+  "archive": "art-002.zip",
+  "sha256": "80a56d4e896038aab09e56c11810581b9b67208ea80430b719dce5b83e6246cb"
+ },
+ "Raw/T_HWDriveToolbenchNormal.png": {
+  "archive": "art-002.zip",
+  "sha256": "4773f697a37eaba6544808ca6c70677a8b985413d96a21224d47494d412b5ad2"
+ },
+ "Raw/T_HWDriveToolbenchSurface.png": {
+  "archive": "art-002.zip",
+  "sha256": "b4610484d6e463fd35cf71d62025d4143583dbcb7ea5be7aa77ac00196ece77b"
+ },
+ "Raw/T_HWKit10Finish.png": {
+  "archive": "art-002.zip",
+  "sha256": "8d6d4baea807d91c7d034f7f535320ece4cfa7c20cccf285f21a9e028b7bf770"
+ },
+ "Raw/T_HWKit10Normal.png": {
+  "archive": "art-002.zip",
+  "sha256": "3fae91794ab2059459b3b315f30668c383fd4a1d4d5e7474ddca2e8b39ac4499"
+ },
+ "Raw/T_HWKit10Surface.png": {
+  "archive": "art-002.zip",
+  "sha256": "b9830181798a5a8c07ff941d85887d4379ca0db9c9bcee0a88d8ece0f8bf9263"
+ },
+ "Raw/T_HWKit11Finish.png": {
+  "archive": "art-002.zip",
+  "sha256": "2c5d2319a5dfe1f3b2681ecd5e43bbba20dc7b74c6a5f2d380facc7c652a794e"
+ },
+ "Raw/T_HWKit11Normal.png": {
+  "archive": "art-002.zip",
+  "sha256": "c54dc57a12f21cefa5c96c143b22fe1947e4a78755a93f091075297bb04a4cac"
+ },
+ "Raw/T_HWKit11Surface.png": {
+  "archive": "art-002.zip",
+  "sha256": "50fb905c08abacf103b98cce4ce71f1d3418edf616dbc24c7bb8e565c7551320"
+ },
+ "Raw/T_HWKit12Finish.png": {
+  "archive": "art-002.zip",
+  "sha256": "01ef33a98fb4f71d5dc2f4df0ead6a0d9789a501b3e59c7a884674220d3fadf8"
+ },
+ "Raw/T_HWKit12Normal.png": {
+  "archive": "art-002.zip",
+  "sha256": "4c00f7ba948c0d204266b75b66dfa45b2eb2e9c4de4bdb71e15b4b0791f5eda3"
+ },
+ "Raw/T_HWKit12Surface.png": {
+  "archive": "art-002.zip",
+  "sha256": "65d64b4f21bba707af1a8dd1d8b00ae7e70379f6fbfc432fead2f5fc09650cc3"
+ },
+ "Raw/T_HWKit13Finish.png": {
+  "archive": "art-002.zip",
+  "sha256": "fb07d52f7ddce22daf1ae562bd3f05439cf19f17e476e1d4c2d5cbe156d04b61"
+ },
+ "Raw/T_HWKit13Normal.png": {
+  "archive": "art-002.zip",
+  "sha256": "7e9467caaf6baa4101939e426aefb3460204738f1581f54ae2461796dc210bb8"
+ },
+ "Raw/T_HWKit13Surface.png": {
+  "archive": "art-002.zip",
+  "sha256": "e1bc4465296a5f42e8610ef316039801058b22ed044c89227e5fd1467f82db55"
+ },
+ "Raw/T_HWKit14Finish.png": {
+  "archive": "art-002.zip",
+  "sha256": "7d89f606fce016b98b537c31997e7f38937abac565a1ec14235a194ed80f3e89"
+ },
+ "Raw/T_HWKit14Normal.png": {
+  "archive": "art-002.zip",
+  "sha256": "52734b3d4919698e83b3b6dc2a5cb2eaecf6fe7071da799dd4d31ffadfb654c3"
+ },
+ "Raw/T_HWKit14Surface.png": {
+  "archive": "art-002.zip",
+  "sha256": "c13494abaae753ff892becdf9516c0c67c7154fa154fa91473b97c9091331df3"
+ },
+ "Raw/T_HWKit15Finish.png": {
+  "archive": "art-002.zip",
+  "sha256": "0dd80b3b20fa87580b86befe58e3c89094b26a30f38b574ed17f815834748111"
+ },
+ "Raw/T_HWKit15Normal.png": {
+  "archive": "art-002.zip",
+  "sha256": "9930d64bc5026877bcf03aaf3bccb87b360ca638796d4d8a73be39eb251fdeb3"
+ },
+ "Raw/T_HWKit15Surface.png": {
+  "archive": "art-002.zip",
+  "sha256": "4e28f926d54020f6c485831df0e90a17b96b527a4904ac5ee4b21b72b546590b"
+ },
+ "Raw/T_HWKit16Finish.png": {
+  "archive": "art-002.zip",
+  "sha256": "3d1355f1b07da1be1736d8219d3f3d2b13dbb97ba461f28908bab4d1835b8c9a"
+ },
+ "Raw/T_HWKit16Normal.png": {
+  "archive": "art-002.zip",
+  "sha256": "c290f79ac85dffd17d2be842e7e7e8b2d737bb7901f7202d2b97c017ce73ece8"
+ },
+ "Raw/T_HWKit16Surface.png": {
+  "archive": "art-002.zip",
+  "sha256": "eec32a5b1abc948cecf8a51d07b3e7dce09a0c2e13a25706a4f65c37188321ed"
+ },
+ "Raw/T_HWKit17Finish.png": {
+  "archive": "art-002.zip",
+  "sha256": "9d00d3d57c39186101bd038d99056cce6fa1b12a15ec625ca0942ead7028ed02"
+ },
+ "Raw/T_HWKit17Normal.png": {
+  "archive": "art-002.zip",
+  "sha256": "f32c582f502a5a1e9dae3741f4eda218cebaf57be8c6b7267b7fa043373894bf"
+ },
+ "Raw/T_HWKit17Surface.png": {
+  "archive": "art-002.zip",
+  "sha256": "00412668db03a8dfa9236ecb0d05145f133834adad75b393317b61354f2de419"
+ },
+ "Raw/T_HWKit18Finish.png": {
+  "archive": "art-002.zip",
+  "sha256": "7b882a9d98e46b182d637f56a14c79a17d06233e3b1be79e828cfd1cb1bb9b93"
+ },
+ "Raw/T_HWKit18Normal.png": {
+  "archive": "art-002.zip",
+  "sha256": "7b6c1ff4efafcdd427385124868f918ae2bd7cb76b572e322ae0f8906bba185b"
+ },
+ "Raw/T_HWKit18Surface.png": {
+  "archive": "art-002.zip",
+  "sha256": "e8ae8ede210800178392db5c2164fefe470ba1efff0ef685feeb4eb70097c195"
+ },
+ "Raw/T_HWKit19Finish.png": {
+  "archive": "art-002.zip",
+  "sha256": "df20864b34ac4d541b67a70d0d2c46c5a7166d675762a2724ea5a97f37a8bda3"
+ },
+ "Raw/T_HWKit19Normal.png": {
+  "archive": "art-002.zip",
+  "sha256": "99aa683742f431a4b35cace08af4f05817d155e49e2d27899bca7001d7347172"
+ },
+ "Raw/T_HWKit19Surface.png": {
+  "archive": "art-002.zip",
+  "sha256": "b2d437a714784a015b4a8749b9ea1681da093c4a39a638c2bf5e0129c82d4d46"
+ },
+ "Raw/T_HWKit1Finish.png": {
+  "archive": "art-002.zip",
+  "sha256": "727ddbb8f8949172646ec291b2c413f64ceb92b435462a3cec8fa70fc96a532d"
+ },
+ "Raw/T_HWKit1Normal.png": {
+  "archive": "art-002.zip",
+  "sha256": "89aeeb9baa09f53d041adc277d33c4378a68382e4d8702dbceed99c01ed503a0"
+ },
+ "Raw/T_HWKit1Surface.png": {
+  "archive": "art-002.zip",
+  "sha256": "d5c26ab8b9f8ab38370e9b0a1d1e30834286ddc35b50c6bcfcee59a089f53d26"
+ },
+ "Raw/T_HWKit20Finish.png": {
+  "archive": "art-002.zip",
+  "sha256": "2fb0840715d66173d5c999b57851762d88c4fdeb37a4042b1f1793d9eddbcf96"
+ },
+ "Raw/T_HWKit20Normal.png": {
+  "archive": "art-002.zip",
+  "sha256": "a94f32acb99ced440d7e865130383d1e3fb67ac5b585b95acdcede50e3f4498e"
+ },
+ "Raw/T_HWKit20Surface.png": {
+  "archive": "art-002.zip",
+  "sha256": "b5ca7069cddc4eb7fff15bcefb2e00c42525affb8fd30cb98e0dc74a35e1025e"
+ },
+ "Raw/T_HWKit21Finish.png": {
+  "archive": "art-002.zip",
+  "sha256": "c10093c17c93a770cadec5803731fe0cd8720c9d9af351b005bb6f60a13cea32"
+ },
+ "Raw/T_HWKit21Normal.png": {
+  "archive": "art-002.zip",
+  "sha256": "e6711cfa654b18a477d9d7e2fbf35be3925f57e932257bd3f7b314324c843c66"
+ },
+ "Raw/T_HWKit21Surface.png": {
+  "archive": "art-002.zip",
+  "sha256": "e8de16ad38b76a404b8f6836239ec94c621a68b0565771bbfcc572ace4f42d31"
+ },
+ "Raw/T_HWKit22Finish.png": {
+  "archive": "art-002.zip",
+  "sha256": "e5db1ef566d5fd70b5a13b436a329be0cbdd5f06b7ced6c3a0df6b4fb45a8dec"
+ },
+ "Raw/T_HWKit22Normal.png": {
+  "archive": "art-002.zip",
+  "sha256": "337172ce989406ac7fea375f7a4667b71acc3d08b491f0176b180a49c4a555b9"
+ },
+ "Raw/T_HWKit22Surface.png": {
+  "archive": "art-002.zip",
+  "sha256": "4bb34d0841ebf52a25ac130df9590072140ec73a03bcb3a2269e00e0a713b392"
+ },
+ "Raw/T_HWKit24Finish.png": {
+  "archive": "art-002.zip",
+  "sha256": "874f6bb4c7a79cfb444d51127e44b808d010ede7c944244db9250f8cc7ffb416"
+ },
+ "Raw/T_HWKit24Normal.png": {
+  "archive": "art-002.zip",
+  "sha256": "46fe403186fd739593f725a76c7add6657a6449a232e6556d3b5884ed0c94854"
+ },
+ "Raw/T_HWKit24Surface.png": {
+  "archive": "art-002.zip",
+  "sha256": "d76f518b89379dfbe32937c4451463a0bcdfb2371162b1e22f374ada59565393"
+ },
+ "Raw/T_HWKit25Finish.png": {
+  "archive": "art-002.zip",
+  "sha256": "990c55e4b891a9af0d302e711d037c0ebd24df2e4743b2f813540a4fb1cdf1d3"
+ },
+ "Raw/T_HWKit25Normal.png": {
+  "archive": "art-002.zip",
+  "sha256": "ec578c0a5fd9b0ac22baace6e623060e4ef76f6fa9f41877b591db6d4a0a64c5"
+ },
+ "Raw/T_HWKit25Surface.png": {
+  "archive": "art-002.zip",
+  "sha256": "f1a9e0bad7498082d3d1a1847eb7e6881b4c6b4d7e78b79ae59c15bc16fdfd57"
+ },
+ "Raw/T_HWKit26Finish.png": {
+  "archive": "art-002.zip",
+  "sha256": "cceea90e1acb873a197589e4fb467921a72adf129ee19086b2b8870057579f58"
+ },
+ "Raw/T_HWKit26Normal.png": {
+  "archive": "art-002.zip",
+  "sha256": "6100bc0ee28edb833413cd1ebd602e4d46bcd71c2ae8ea4ec9b68aff2a463bce"
+ },
+ "Raw/T_HWKit26Surface.png": {
+  "archive": "art-002.zip",
+  "sha256": "83ebdad6c149b636a58560c25294245cbb98019f9a7730def32851112995f77e"
+ },
+ "Raw/T_HWKit27Finish.png": {
+  "archive": "art-002.zip",
+  "sha256": "fc769ab51ff3499d8fc9c8adae595782236990d1f87e779053b081ee466b1394"
+ },
+ "Raw/T_HWKit27Normal.png": {
+  "archive": "art-003.zip",
+  "sha256": "be0722495aab58e5a7c0e7c722724eb454f5c53ee1354ce97ffdec81393f1d5f"
+ },
+ "Raw/T_HWKit27Surface.png": {
+  "archive": "art-003.zip",
+  "sha256": "9e4aab235f41d666859a89229c0fa59efc3d2dc0cd118143bfe4936aa9fd6ee1"
+ },
+ "Raw/T_HWKit28Finish.png": {
+  "archive": "art-003.zip",
+  "sha256": "da23e57c0418b070b34278d1bd61289f67d323598856616c413995c13c3ba47c"
+ },
+ "Raw/T_HWKit28Normal.png": {
+  "archive": "art-003.zip",
+  "sha256": "2f67a2d259bdce8012a018f43ae174e1732349c4460b0de974f61dc57ac74369"
+ },
+ "Raw/T_HWKit28Surface.png": {
+  "archive": "art-003.zip",
+  "sha256": "fde4f1871f354777a4268c5fc509720b6514a4d56347994c88a40a08d44a4083"
+ },
+ "Raw/T_HWKit29Finish.png": {
+  "archive": "art-003.zip",
+  "sha256": "1ec5f9ae3070718ebcc99021c05cb0efbfac6f4887c656dff4c9739bc117622b"
+ },
+ "Raw/T_HWKit29Normal.png": {
+  "archive": "art-003.zip",
+  "sha256": "16cffecd662df4ec0b0e7bf82479937b005c70f79e6fe1cbbe98163821ef8052"
+ },
+ "Raw/T_HWKit29Surface.png": {
+  "archive": "art-003.zip",
+  "sha256": "8ebe8a01c97a69597056f5d845056dd40851c5149b22ed73d66d5c34a4779946"
+ },
+ "Raw/T_HWKit2Finish.png": {
+  "archive": "art-003.zip",
+  "sha256": "a0ba3c8d595bfd178070e217260e5ba1e485cac672c2c967c070965097babadc"
+ },
+ "Raw/T_HWKit2Normal.png": {
+  "archive": "art-003.zip",
+  "sha256": "7490404ed2de29e4462be477d9341280114f814d79ca8b9df82f91d3b925df02"
+ },
+ "Raw/T_HWKit2Surface.png": {
+  "archive": "art-003.zip",
+  "sha256": "045d7fcc86187ef2d521f59330d240e56fe53a21c34828acb14a72a10696650d"
+ },
+ "Raw/T_HWKit30Finish.png": {
+  "archive": "art-003.zip",
+  "sha256": "d377b159f1d99ffdf6d15526aa24ee8e708ac138a0b3a37f927c512fc468ba30"
+ },
+ "Raw/T_HWKit30Normal.png": {
+  "archive": "art-003.zip",
+  "sha256": "7f8f50afd9869639334f90eab7899645bb2c83f3dcf192a8d1acbc4db1722fc4"
+ },
+ "Raw/T_HWKit30Surface.png": {
+  "archive": "art-003.zip",
+  "sha256": "b05a6a8309c8302f3a8bc87e4a84cda8d7844fdddfe0931c2f251386b359506e"
+ },
+ "Raw/T_HWKit31Finish.png": {
+  "archive": "art-003.zip",
+  "sha256": "ca619b9549401f191def85271b68bbb2b089827626d377cc25c77dd33117c3b3"
+ },
+ "Raw/T_HWKit31Normal.png": {
+  "archive": "art-003.zip",
+  "sha256": "9af37fa453cbd8a95dbac88421a2739fc20b685a9886e0fbb87e063eead452a6"
+ },
+ "Raw/T_HWKit31Surface.png": {
+  "archive": "art-003.zip",
+  "sha256": "e0cb6d2401492849b279e1e1035e864dd546b03942739753de70ed363a37af30"
+ },
+ "Raw/T_HWKit3Finish.png": {
+  "archive": "art-003.zip",
+  "sha256": "e1f8acd75b565c55c8e53c966e7891890a7157c17893a6d87ddea6e38984f233"
+ },
+ "Raw/T_HWKit3Normal.png": {
+  "archive": "art-003.zip",
+  "sha256": "5f678f7715d334f738a2f58c6386b1be3f938e3da1e8b2f9caba474211104c04"
+ },
+ "Raw/T_HWKit3Surface.png": {
+  "archive": "art-003.zip",
+  "sha256": "83792cf21fe3d9fa7845e850c3c595759ed9809c75a602f8c42862be90dd6fe6"
+ },
+ "Raw/T_HWKit4Finish.png": {
+  "archive": "art-003.zip",
+  "sha256": "2178f63d024ae0ae38b5163de5086642fc699b5d145807739c40a4a9663006aa"
+ },
+ "Raw/T_HWKit4Normal.png": {
+  "archive": "art-003.zip",
+  "sha256": "4932b56f849034d2fa9f236dec5bec5a28d87b004f06c8f8223115b89c4df4b7"
+ },
+ "Raw/T_HWKit4Surface.png": {
+  "archive": "art-003.zip",
+  "sha256": "a666800085ab6ddd217617cec4ed9555686d10c2fec3a4a7a4a22bf864e91007"
+ },
+ "Raw/T_HWKit5Finish.png": {
+  "archive": "art-003.zip",
+  "sha256": "35a52f5e65c71d6f0abd4901df1c2550bc2c36cdcd5f4df2efb8a6a61a5f0eb3"
+ },
+ "Raw/T_HWKit5Normal.png": {
+  "archive": "art-003.zip",
+  "sha256": "115f7085376035f8cf234f16dfad693cc0e5a2eda71312e2c6146b05d3d53f26"
+ },
+ "Raw/T_HWKit5Surface.png": {
+  "archive": "art-003.zip",
+  "sha256": "c3bbb3dd008d87bcce76ff62d5f46d5207eed1a60c0b54ff7bc4dd752f14526e"
+ },
+ "Raw/T_HWKit6Finish.png": {
+  "archive": "art-003.zip",
+  "sha256": "c00a88808cfabec814f640217f641b199f15659e794e50cd9021c88840da3673"
+ },
+ "Raw/T_HWKit6Normal.png": {
+  "archive": "art-003.zip",
+  "sha256": "e34380854f866b06a3e3e413042244cd764002f76e6afc38ddaa018d8e68fe48"
+ },
+ "Raw/T_HWKit6Surface.png": {
+  "archive": "art-003.zip",
+  "sha256": "3d5943012f574fe7eb1abd4bd20b6ecfff2e49823a6a04c4bab8c3425b2a2d02"
+ },
+ "Raw/T_HWKit7Finish.png": {
+  "archive": "art-003.zip",
+  "sha256": "ee79a00b5813b6ad654239ea5528de2e090734b14606c7953b8a20edf70a5ffa"
+ },
+ "Raw/T_HWKit7Normal.png": {
+  "archive": "art-003.zip",
+  "sha256": "0d22ac395fe9fe120edaba3f24303fcd5e95258346566e7b810863e22454eedc"
+ },
+ "Raw/T_HWKit7Surface.png": {
+  "archive": "art-003.zip",
+  "sha256": "b80898b19acb85219f4c37e0235d4e1e6102f34f41ce04c424947eed6d1cd46c"
+ },
+ "Raw/T_HWKit8Finish.png": {
+  "archive": "art-003.zip",
+  "sha256": "2ae50a23f85ae78685ba8f54b5e62279cca66fca7c912ca93603474f8e446ece"
+ },
+ "Raw/T_HWKit8Normal.png": {
+  "archive": "art-003.zip",
+  "sha256": "2ac287935176f7ca16a11c1e274e15d090346f56991a2491d844859c296b7cbe"
+ },
+ "Raw/T_HWKit8Surface.png": {
+  "archive": "art-003.zip",
+  "sha256": "b1730930c43c54ed618203e33e31cc61925ac483da20eaefee1a76eedf5ee0ab"
+ },
+ "Raw/T_HWKit9Finish.png": {
+  "archive": "art-003.zip",
+  "sha256": "b70f998f0aa859bd75e1b495ac4fb802005394a33851159af2b6ee06f00adf5c"
+ },
+ "Raw/T_HWKit9Normal.png": {
+  "archive": "art-003.zip",
+  "sha256": "8f68e2a6b17c7deaafafec949d6b4ef2a3219e4e5c8bc320c542296eef658bb4"
+ },
+ "Raw/T_HWKit9Surface.png": {
+  "archive": "art-003.zip",
+  "sha256": "9bba0ba2cc26b6cf1f7120205d6b64c351c0d7ce3021dbb88549655e450f2bf2"
+ },
+ "Raw/T_HWOreFinish.png": {
+  "archive": "art-003.zip",
+  "sha256": "32dfef233fada91e2346adec7175f3e5998e98bdd4936c7d2d556509ef36dbf2"
+ },
+ "Raw/T_HWOreNormal.png": {
+  "archive": "art-003.zip",
+  "sha256": "5c8155cea9052b0fe9ec2cfbad3aff3021b4490dcc7ad997298e075c2ea10dbd"
+ },
+ "Raw/T_HWOreSurface.png": {
+  "archive": "art-003.zip",
+  "sha256": "ae3d8f9dadb2d8119db526fd864ae101f4779fc0adf5c2af40e7265ff782ec09"
+ },
+ "Raw/T_OTfinish.png": {
+  "archive": "art-003.zip",
+  "sha256": "d13896a70e32a9b9b4a96735fe6b895d12641f6dd6f2dcb695679b5de597815f"
+ },
+ "Raw/T_OTnormal.png": {
+  "archive": "art-003.zip",
+  "sha256": "6c393d758e110b68d886bfb1a1a0cdaa16af8a2af81aaa555cfaf5747eddda06"
+ },
+ "Raw/T_OTsurface.png": {
+  "archive": "art-003.zip",
+  "sha256": "8397f28af8a342b746ad57dbed50124e526d2d619d982f67c051cf9e0de075ea"
+ }
+}
