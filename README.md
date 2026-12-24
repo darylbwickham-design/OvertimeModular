@@ -43,6 +43,10 @@ The deck now adjusts to uneven terrain. Sand and rock placements cleared the wal
 
 [Build timeline and source checksums](HISTORY.md)
 
+## Source and artwork
+
+The [plugin directory](Plugin/Highwater) contains the release source, descriptor and editable Unreal packages. [Tools](Tools) contains authoring or build helpers. The original scripts assume the development workspace layout and local SDK paths. Supply your own matching Satisfactory SDK, SML and dependencies. Do not install this checkout as a Steam build. Use the release ZIP for play.
+
 ## Support
 
 [Report an issue](https://github.com/darylbwickham-design/OvertimeModular/issues/new) with the game build, plugin versions, renderer, reproduction steps and relevant log lines. Remove personal paths and account details.
