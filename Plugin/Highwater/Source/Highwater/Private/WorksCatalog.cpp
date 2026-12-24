@@ -3539,20 +3539,10 @@ void UHighwaterWorld::BuildCampaignDefinitions(UModContentRegistry* Registry)
    TEXT("/Game/FactoryGame/Buildable/Factory/ConstructorMk1/Build_ConstructorMk1.Build_ConstructorMk1_C"));
   if(Constructor)
   {
-   auto* Press=GetMutableDefault<UHWCompatibilityPressDescriptor>();
-   Press->Setup(AIndustryPress::StaticClass(),TEXT("BenchPress"),TEXT("Workshop Press"),
-       TEXT("Runs compatible recipes whose only original factory was the Constructor."),80,UHWSectionWorkshop::StaticClass(),false);
-   GetMutableDefault<UHWCompatibilityPressPlacement>()->Setup(TEXT("Workshop Press"),
-       {FItemAmount(UHWPartSheet::StaticClass(),6), FItemAmount(UHWPartGear::StaticClass(),4),
-        FItemAmount(UHWProductCable::StaticClass(),4)},
-       {FItemAmount(UHWCompatibilityPressDescriptor::StaticClass(),1)},1.f,BaseBuildGun);
-   GetMutableDefault<UHWCompatibilityMilestone>()->Setup(TEXT("Constructor compatibility"),
-       TEXT("Unlocks a workshop press for compatible recipes supplied by another mod."),1,TEXT("BenchPress"),
-       {FItemAmount(UHWPartSheet::StaticClass(),6),FItemAmount(UHWPartGear::StaticClass(),4)}, {},
-       {UHWCompatibilityPressPlacement::StaticClass()},0);
+   // Route external recipes to the campaign press already unlocked by training.
    FIndustryProducerRule Rule;
    Rule.Retired=Constructor;
-   Rule.Substitute=AIndustryPress::StaticClass();
+   Rule.Substitute=AHWPlantFieldPress::StaticClass();
    FString OptOut;
    if(FParse::Value(FCommandLine::Get(),TEXT("HighwaterConstructorRecipeOptOut="),OptOut))
    {
@@ -3563,7 +3553,7 @@ void UHighwaterWorld::BuildCampaignDefinitions(UModContentRegistry* Registry)
    }
    ConstructorCompatibility=NewObject<UIndustryProducerCompatibility>(this);
    FText Failure;
-   Registry->RegisterSchematic(TEXT("Highwater"),UHWCompatibilityMilestone::StaticClass());
+
    if(!ConstructorCompatibility->Start(Registry,TEXT("Highwater"),{Rule},Failure) && World->GetNetMode()!=NM_Client)
     UE_LOG(LogHighwater,Error,TEXT("Constructor compatibility unavailable: %s"),*Failure.ToString());
   }
@@ -3602,6 +3592,16 @@ void UHighwaterWorld::BuildCampaignDefinitions(UModContentRegistry* Registry)
  Registry->RegisterSchematic(TEXT("Highwater"),UHWWorksPrinted::StaticClass());
  Registry->RegisterSchematic(TEXT("Highwater"),UHWVeinMetals::StaticClass());
  Registry->RegisterSchematic(TEXT("Highwater"),UHWWorkshopDrives::StaticClass());
+ if(FParse::Param(FCommandLine::Get(),TEXT("HighwaterCheck")))
+ {
+  bool Legacy=false,Drives=false;
+  for(const auto& Entry:Registry->GetRegisteredSchematics())
+  {
+   Legacy |= Entry.RegisteredObject.Get()==UHWCompatibilityMilestone::StaticClass();
+   Drives |= Entry.RegisteredObject.Get()==UHWWorkshopDrives::StaticClass();
+  }
+  UE_LOG(LogHighwater,Display,TEXT("HUB registry: compatibility=%d workshopDrives=%d"),int32(Legacy),int32(Drives));
+ }
  if(!GetMutableDefault<UHWTree0>()->Layout(TEXT("Factory Diagnostics"),TEXT("Aim at a production machine and press F7 to inspect it."),TEXT("Toolbench"),{{UHWStudy01::StaticClass(), 3, 0, {}}, {UHWStudy02::StaticClass(), 3, 1, {FIntPoint(3,0)}}, {UHWStudy03::StaticClass(), 4, 2, {FIntPoint(3,1)}}, {UHWFailure::StaticClass(), 2, 2, {FIntPoint(3,1)}}})){UE_LOG(LogHighwater,Error,TEXT("Cannot populate tree 0"));return;}
  Registry->RegisterResearchTree(TEXT("Highwater"),UHWTree0::StaticClass());
  if(!GetMutableDefault<UHWTree1>()->Layout(TEXT("Fluid Processing"),TEXT("Read elevation, capture surplus kiln gas and collect water on a ridge."),TEXT("Wetassembly"),{{UHWStudy04::StaticClass(), 3, 0, {}}, {UHWStudy05::StaticClass(), 4, 2, {FIntPoint(3,1)}}, {UHWStudy06::StaticClass(), 5, 4, {FIntPoint(4,2)}}, {UHWExchange::StaticClass(), 3, 1, {FIntPoint(3,0)}}, {UHWPolishWater::StaticClass(), 2, 2, {FIntPoint(3,1)}}, {UHWTailWater::StaticClass(), 3, 4, {FIntPoint(2,2), FIntPoint(4,2)}}, {UHWGasWorks::StaticClass(), 4, 3, {FIntPoint(4,2)}}, {UHWTankhouse::StaticClass(), 4, 4, {FIntPoint(4,3)}}})){UE_LOG(LogHighwater,Error,TEXT("Cannot populate tree 1"));return;}

@@ -16,3 +16,6 @@ Reconstructed from retained build receipts. These are internal milestones, not h
 | [8.7.2-dev](history/8.7.2-dev.json) | 55 | 0 | 0 | 0 |
 | [8.7.3-dev](history/8.7.3-dev.json) | 55 | 0 | 2 | 0 |
 | [8.7.4-dev](history/8.7.4-dev.json) | 55 | 0 | 1 | 0 |
+| [8.7.5-dev](history/8.7.5-dev.json) | 55 | 0 | 1 | 0 |
+
+[8.7.5 release changes and test notes](CHANGELOG.md)

@@ -1,8 +1,8 @@
-# Overtime Modular · 8.7.4-dev
+# Overtime Modular · 8.7.5-dev
 
 Build an Outpost, commission the Rift and supply eight shipments.
 
-[Download the Steam ZIP](https://github.com/darylbwickham-design/OvertimeModular/releases/download/v8.7.4-dev/Overtime-Modular-8.7.4-dev-Steam.zip) · [Release notes](https://github.com/darylbwickham-design/OvertimeModular/releases/tag/v8.7.4-dev) · [Developer guide](DEVELOPERS.md)
+[Download the Steam ZIP](https://github.com/darylbwickham-design/OvertimeModular/releases/download/v8.7.5-dev/Overtime-Modular-8.7.5-dev-Steam.zip) · [Release notes](https://github.com/darylbwickham-design/OvertimeModular/releases/tag/v8.7.5-dev) · [Developer guide](DEVELOPERS.md)
 
 ![Outpost in the modular campaign](outpost.png)
 
@@ -21,7 +21,7 @@ This is a separate development track from [Overtime 8.2.5](https://github.com/da
 1. Use an isolated Windows Steam installation with SML 3.12.1 and a fresh mod profile. Close the game.
 2. Extract the complete Steam ZIP into `FactoryGame/Mods`. It contains Highwater and the five modules below. Leave SML installed separately. Check for `Mods/Highwater/Highwater.uplugin` with no extra wrapper folder.
 3. Launch that installation with `-FactoryCampaign=Highwater -d3d12`. Remove any `-FactoryOutpostVanilla` flag because it overrides campaign selection.
-4. Check that Overtime 8.7.4 and all five modules appear in the mod list. Start a new save and check F8. If ordinary Project Assembly is active, check the launch flags and profile before continuing.
+4. Check that Overtime 8.7.5 and all five modules appear in the mod list. Start a new save and check F8. If ordinary Project Assembly is active, check the launch flags and profile before continuing.
 
 For vanilla progression choose individual modules below with their dependencies. Use separate saves for each setup.
 
@@ -33,7 +33,13 @@ For vanilla progression choose individual modules below with their dependencies.
 | [Factory Sounds](https://github.com/darylbwickham-design/FactorySounds) | Optional machine audio and event captions | [0.4.1](https://github.com/darylbwickham-design/FactorySounds/releases/tag/v0.4.1-dev) |
 | [Factory Outpost](https://github.com/darylbwickham-design/FactoryOutpost) | A new home for the HUB and Space Elevator | [0.11.4](https://github.com/darylbwickham-design/FactoryOutpost/releases/tag/v0.11.4-dev) |
 
-## What changed
+## What changed in 8.7.5
+
+Tier 1 no longer offers the **Constructor compatibility** milestone or a duplicate Workshop Press. Eligible third-party Constructor recipes now use the Workshop Press unlocked during training. The five dependency modules are unchanged from 8.7.4.
+
+[Changelog and known issues](CHANGELOG.md)
+
+### Earlier changes
 
 The deck now adjusts to uneven terrain. Sand and rock placements cleared the walkway and HUB in the tested locations. Extreme slopes can still be rejected. Resource seams now use the Nanite material on DX12 and Vulkan.
 
