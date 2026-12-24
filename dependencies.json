@@ -1,0 +1,32 @@
+[
+  {
+    "Name": "SML",
+    "Enabled": true,
+    "SemVersion": "^3.12.1"
+  },
+  {
+    "Name": "FactoryOutpost",
+    "Enabled": true,
+    "SemVersion": "^0.11.4"
+  },
+  {
+    "Name": "FactoryParts",
+    "Enabled": true,
+    "SemVersion": "^0.4.1"
+  },
+  {
+    "Name": "FactoryIndustry",
+    "Enabled": true,
+    "SemVersion": "^0.4.1"
+  },
+  {
+    "Name": "FactoryAnomalies",
+    "Enabled": true,
+    "SemVersion": "^0.4.1"
+  },
+  {
+    "Name": "FactorySounds",
+    "Enabled": true,
+    "SemVersion": "^0.4.1"
+  }
+]
