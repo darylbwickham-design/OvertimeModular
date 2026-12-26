@@ -1,0 +1,10294 @@
+{
+ "phase": "full",
+ "belts": 229,
+ "plans": [
+  {
+   "id": "Breaker",
+   "name": "SM_DPRefitBreaker",
+   "length": 1600,
+   "width": 1200,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      200,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "Hearth",
+   "name": "SM_DPRefitHearth",
+   "length": 800,
+   "width": 1200,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -400,
+     "y": -200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -400,
+     "y": 200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 400,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 400,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -400,
+     "y": -200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -300,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -400,
+     "y": 200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -300,
+      200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 400,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      300,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 400,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      300,
+      200,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "Rollstand",
+   "name": "SM_DPRefitRollstand",
+   "length": 1600,
+   "width": 1200,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -300,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": true,
+     "x": -800,
+     "y": 320,
+     "yaw": 180
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": true,
+     "x": -800,
+     "y": 400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -800,
+      400,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      200,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "Toolbench",
+   "name": "SM_DPRefitToolbench",
+   "length": 800,
+   "width": 1200,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -400,
+     "y": -300,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -400,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": true,
+     "x": -400,
+     "y": 320,
+     "yaw": 180
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 400,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 400,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -400,
+     "y": -400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -300,
+      -400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -400,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -300,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": true,
+     "x": -400,
+     "y": 400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -400,
+      400,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 400,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      300,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 400,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      300,
+      200,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "Fittingtable",
+   "name": "SM_Grid9_Fittingtable",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": -100,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -800,
+     "y": 100,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": false,
+     "x": -800,
+     "y": 400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -600,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -600,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": -200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -800,
+     "y": 200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": false,
+     "x": -800,
+     "y": 600,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      600,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      0,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "Shaker",
+   "name": "SM_DPRefitShaker",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -300,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "fluid": false,
+     "x": 800,
+     "y": 300,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -400,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      -400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "fluid": false,
+     "x": 800,
+     "y": 400,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      400,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "Alloypot",
+   "name": "SM_DPRefitAlloypot",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": -100,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -800,
+     "y": 100,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": true,
+     "x": -800,
+     "y": 412.5,
+     "yaw": 180
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -600,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -600,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": -200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -800,
+     "y": 200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": true,
+     "x": -800,
+     "y": 600,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -800,
+      600,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      200,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "Kiln",
+   "name": "SM_DPRefitKiln",
+   "length": 2400,
+   "width": 2000,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -1200,
+     "y": -500,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -1200,
+     "y": -300,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -1200,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": true,
+     "x": -1200,
+     "y": 275,
+     "yaw": 180
+    },
+    {
+     "s": -1,
+     "j": 4,
+     "fluid": true,
+     "x": -1200,
+     "y": 550,
+     "yaw": 180
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 1200,
+     "y": -300,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 1200,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "fluid": true,
+     "x": 1200,
+     "y": 275,
+     "yaw": 0
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -1200,
+     "y": -800,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1100,
+      -800,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -1200,
+     "y": -400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1100,
+      -400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -1200,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1100,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": true,
+     "x": -1200,
+     "y": 400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1200,
+      400,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": -1,
+     "j": 4,
+     "fluid": true,
+     "x": -1200,
+     "y": 800,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 1200,
+     "y": -400,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      1100,
+      -400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 1200,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      1100,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "fluid": true,
+     "x": 1200,
+     "y": 400,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      1200,
+      400,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "Gantry",
+   "name": "SM_Grid9_Gantry",
+   "length": 3200,
+   "width": 2400,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -1600,
+     "y": -400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -1600,
+     "y": -100,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -1600,
+     "y": 100,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": false,
+     "x": -1600,
+     "y": 400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 1600,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -1600,
+     "y": -600,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1500,
+      -600,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -1600,
+     "y": -200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1500,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -1600,
+     "y": 200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1500,
+      200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": false,
+     "x": -1600,
+     "y": 600,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1500,
+      600,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 1600,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      1500,
+      0,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "Melttower",
+   "name": "SM_Grid9_Melttower",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": true,
+     "x": 800,
+     "y": 0,
+     "yaw": 0
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": true,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      800,
+      0,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "Castingwheel",
+   "name": "SM_Grid9_Castingwheel",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": true,
+     "x": -800,
+     "y": 0,
+     "yaw": 180
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": true,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -800,
+      0,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      0,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "Still",
+   "name": "SM_Grid9_Still",
+   "length": 2400,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": true,
+     "x": -1200,
+     "y": 0,
+     "yaw": 180
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 1200,
+     "y": -100,
+     "yaw": 0,
+     "scale": 1,
+     "support": 0.74
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": true,
+     "x": 1200,
+     "y": 137.5,
+     "yaw": 0
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": true,
+     "x": -1200,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1200,
+      0,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 1200,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      1100,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": true,
+     "x": 1200,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      1200,
+      200,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "Mixer",
+   "name": "SM_DPRefitMixer",
+   "length": 1600,
+   "width": 2400,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -700,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": -400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -800,
+     "y": -100,
+     "yaw": 180,
+     "scale": 1,
+     "support": 0.74
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": true,
+     "x": -800,
+     "y": 137.5,
+     "yaw": 180
+    },
+    {
+     "s": -1,
+     "j": 4,
+     "fluid": true,
+     "x": -800,
+     "y": 412.5,
+     "yaw": 180
+    },
+    {
+     "s": -1,
+     "j": 5,
+     "fluid": true,
+     "x": -800,
+     "y": 687.5,
+     "yaw": 180
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -100,
+     "yaw": 0,
+     "scale": 1,
+     "support": 0.74
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": true,
+     "x": 800,
+     "y": 137.5,
+     "yaw": 0
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -1000,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -1000,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": -600,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -600,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -800,
+     "y": -200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": true,
+     "x": -800,
+     "y": 200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -800,
+      200,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": -1,
+     "j": 4,
+     "fluid": true,
+     "x": -800,
+     "y": 600,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -800,
+      600,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": -1,
+     "j": 5,
+     "fluid": true,
+     "x": -800,
+     "y": 1000,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -800,
+      1000,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": true,
+     "x": 800,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      800,
+      200,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "Cleanbench",
+   "name": "SM_Grid9_Cleanbench",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": -100,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -800,
+     "y": 100,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": false,
+     "x": -800,
+     "y": 400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -600,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -600,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": -200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -800,
+     "y": 200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": false,
+     "x": -800,
+     "y": 600,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      600,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      0,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "Wetassembly",
+   "name": "SM_DPRefitWetassembly",
+   "length": 2400,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -1200,
+     "y": -400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -1200,
+     "y": -100,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -1200,
+     "y": 100,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": true,
+     "x": -1200,
+     "y": 412.5,
+     "yaw": 180
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 1200,
+     "y": -100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 1200,
+     "y": 100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -1200,
+     "y": -600,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1100,
+      -600,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -1200,
+     "y": -200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1100,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -1200,
+     "y": 200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1100,
+      200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": true,
+     "x": -1200,
+     "y": 600,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1200,
+      600,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 1200,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      1100,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 1200,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      1100,
+      200,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "Washdeck",
+   "name": "SM_DPRefitWashdeck",
+   "length": 2400,
+   "width": 2400,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -1200,
+     "y": -100,
+     "yaw": 180,
+     "scale": 1,
+     "support": 0.74
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": true,
+     "x": -1200,
+     "y": 137.5,
+     "yaw": 180
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 1200,
+     "y": -300,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 1200,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "fluid": true,
+     "x": 1200,
+     "y": 275,
+     "yaw": 0
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -1200,
+     "y": -200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1100,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": true,
+     "x": -1200,
+     "y": 200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1200,
+      200,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 1200,
+     "y": -400,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      1100,
+      -400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 1200,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      1100,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "fluid": true,
+     "x": 1200,
+     "y": 400,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      1200,
+      400,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "Cylindermill",
+   "name": "SM_Grid9_Cylindermill",
+   "length": 2400,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -1200,
+     "y": -300,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": true,
+     "x": -1200,
+     "y": 0,
+     "yaw": 180
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": true,
+     "x": -1200,
+     "y": 275,
+     "yaw": 180
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 1200,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -1200,
+     "y": -400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1100,
+      -400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": true,
+     "x": -1200,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1200,
+      0,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": true,
+     "x": -1200,
+     "y": 400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1200,
+      400,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 1200,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      1100,
+      0,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "RidgeRotor",
+   "name": "SM_Grid9_RidgeRotor",
+   "length": 800,
+   "width": 800,
+   "old": [],
+   "slots": []
+  },
+  {
+   "id": "HighMast",
+   "name": "SM_Grid9_HighMast",
+   "length": 1600,
+   "width": 1600,
+   "old": [],
+   "slots": []
+  },
+  {
+   "id": "Settler",
+   "name": "SM_Grid9_Settler",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": true,
+     "x": -800,
+     "y": 0,
+     "yaw": 180
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": true,
+     "x": 800,
+     "y": -137.5,
+     "yaw": 0
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": true,
+     "x": 800,
+     "y": 137.5,
+     "yaw": 0
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": true,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -800,
+      0,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": true,
+     "x": 800,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      800,
+      -200,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": true,
+     "x": 800,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      800,
+      200,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "Preheater",
+   "name": "SM_Grid9_Preheater",
+   "length": 2400,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": true,
+     "x": -1200,
+     "y": -137.5,
+     "yaw": 180
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": true,
+     "x": -1200,
+     "y": 137.5,
+     "yaw": 180
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": true,
+     "x": 1200,
+     "y": 0,
+     "yaw": 0
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": true,
+     "x": -1200,
+     "y": -200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1200,
+      -200,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": true,
+     "x": -1200,
+     "y": 200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1200,
+      200,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": true,
+     "x": 1200,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      1200,
+      0,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "Fractionator",
+   "name": "SM_Grid9_Fractionator",
+   "length": 2400,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": true,
+     "x": -1200,
+     "y": 0,
+     "yaw": 180
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": true,
+     "x": 1200,
+     "y": -137.5,
+     "yaw": 0
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": true,
+     "x": 1200,
+     "y": 137.5,
+     "yaw": 0
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": true,
+     "x": -1200,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1200,
+      0,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": true,
+     "x": 1200,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      1200,
+      -200,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": true,
+     "x": 1200,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      1200,
+      200,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "Reactor",
+   "name": "SM_Grid9_Reactor",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": -100,
+     "yaw": 180,
+     "scale": 1,
+     "support": 0.74
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": true,
+     "x": -800,
+     "y": 137.5,
+     "yaw": 180
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": true,
+     "x": -800,
+     "y": 412.5,
+     "yaw": 180
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -100,
+     "yaw": 0,
+     "scale": 1,
+     "support": 0.74
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": true,
+     "x": 800,
+     "y": 137.5,
+     "yaw": 0
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -600,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -600,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": -200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": true,
+     "x": -800,
+     "y": 200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -800,
+      200,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": true,
+     "x": -800,
+     "y": 600,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -800,
+      600,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": true,
+     "x": 800,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      800,
+      200,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "Filler",
+   "name": "SM_Grid9_Filler",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -100,
+     "yaw": 180,
+     "scale": 1,
+     "support": 0.74
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": true,
+     "x": -800,
+     "y": 137.5,
+     "yaw": 180
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -100,
+     "yaw": 0,
+     "scale": 1,
+     "support": 0.74
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": true,
+     "x": 800,
+     "y": 137.5,
+     "yaw": 0
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": true,
+     "x": -800,
+     "y": 200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -800,
+      200,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": true,
+     "x": 800,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      800,
+      200,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "OilMill",
+   "name": "SM_Grid9_OilMill",
+   "length": 2400,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -1200,
+     "y": -300,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -1200,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": true,
+     "x": -1200,
+     "y": 275,
+     "yaw": 180
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 1200,
+     "y": -100,
+     "yaw": 0,
+     "scale": 1,
+     "support": 0.74
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": true,
+     "x": 1200,
+     "y": 137.5,
+     "yaw": 0
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -1200,
+     "y": -400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1100,
+      -400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -1200,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1100,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": true,
+     "x": -1200,
+     "y": 400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1200,
+      400,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 1200,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      1100,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": true,
+     "x": 1200,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      1200,
+      200,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "Accelerator",
+   "name": "SM_Grid9_Accelerator",
+   "length": 3200,
+   "width": 2400,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -1600,
+     "y": -300,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -1600,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": true,
+     "x": -1600,
+     "y": 275,
+     "yaw": 180
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 1600,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -1600,
+     "y": -400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1500,
+      -400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -1600,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1500,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": true,
+     "x": -1600,
+     "y": 400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1600,
+      400,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 1600,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      1500,
+      0,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "Transmuter",
+   "name": "SM_Grid9_Transmuter",
+   "length": 2400,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -1200,
+     "y": -300,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -1200,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": true,
+     "x": -1200,
+     "y": 275,
+     "yaw": 180
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 1200,
+     "y": -100,
+     "yaw": 0,
+     "scale": 1,
+     "support": 0.74
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": true,
+     "x": 1200,
+     "y": 137.5,
+     "yaw": 0
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -1200,
+     "y": -400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1100,
+      -400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -1200,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1100,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": true,
+     "x": -1200,
+     "y": 400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1200,
+      400,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 1200,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      1100,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": true,
+     "x": 1200,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      1200,
+      200,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "Imprinter",
+   "name": "SM_Grid9_Imprinter",
+   "length": 2400,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -1200,
+     "y": -400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -1200,
+     "y": -100,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -1200,
+     "y": 100,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": true,
+     "x": -1200,
+     "y": 412.5,
+     "yaw": 180
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 1200,
+     "y": -100,
+     "yaw": 0,
+     "scale": 1,
+     "support": 0.74
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": true,
+     "x": 1200,
+     "y": 137.5,
+     "yaw": 0
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -1200,
+     "y": -600,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1100,
+      -600,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -1200,
+     "y": -200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1100,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -1200,
+     "y": 200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1100,
+      200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": true,
+     "x": -1200,
+     "y": 600,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1200,
+      600,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 1200,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      1100,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": true,
+     "x": 1200,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      1200,
+      200,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "MineHead",
+   "name": "SM_Grid9_MineHead",
+   "length": 2400,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -1200,
+     "y": -100,
+     "yaw": 180,
+     "scale": 1,
+     "support": 0.74
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": true,
+     "x": -1200,
+     "y": 137.5,
+     "yaw": 180
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 1200,
+     "y": -100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 1200,
+     "y": 100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -1200,
+     "y": -200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1100,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": true,
+     "x": -1200,
+     "y": 200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1200,
+      200,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 1200,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      1100,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 1200,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      1100,
+      200,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "Boiler",
+   "name": "SM_DPRefitBoiler",
+   "length": 2400,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -1200,
+     "y": -400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -1200,
+     "y": -100,
+     "yaw": 180,
+     "scale": 1,
+     "support": 0.74
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": true,
+     "x": -1200,
+     "y": 137.5,
+     "yaw": 180
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": true,
+     "x": -1200,
+     "y": 412.5,
+     "yaw": 180
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 1200,
+     "y": -100,
+     "yaw": 0,
+     "scale": 1,
+     "support": 0.74
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": true,
+     "x": 1200,
+     "y": 137.5,
+     "yaw": 0
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -1200,
+     "y": -600,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1100,
+      -600,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -1200,
+     "y": -200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1100,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": true,
+     "x": -1200,
+     "y": 200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1200,
+      200,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": true,
+     "x": -1200,
+     "y": 600,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1200,
+      600,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 1200,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      1100,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": true,
+     "x": 1200,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      1200,
+      200,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "SteamTurbine",
+   "name": "SM_Grid9_SteamTurbine",
+   "length": 2400,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": true,
+     "x": -1200,
+     "y": -137.5,
+     "yaw": 180
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": true,
+     "x": -1200,
+     "y": 137.5,
+     "yaw": 180
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": true,
+     "x": 1200,
+     "y": 0,
+     "yaw": 0
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": true,
+     "x": -1200,
+     "y": -200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1200,
+      -200,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": true,
+     "x": -1200,
+     "y": 200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -1200,
+      200,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": true,
+     "x": 1200,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      1200,
+      0,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "Ropeway",
+   "name": "SM_Grid9_Ropeway",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      0,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "DPMechanicalAssembler",
+   "name": "SM_DPMechanicalAssembler",
+   "length": 1600,
+   "width": 2400,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -700,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": -400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -800,
+     "y": -100,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": false,
+     "x": -800,
+     "y": 100,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 4,
+     "fluid": false,
+     "x": -800,
+     "y": 400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 5,
+     "fluid": true,
+     "x": -800,
+     "y": 687.5,
+     "yaw": 180
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -300,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "fluid": true,
+     "x": 800,
+     "y": 275,
+     "yaw": 0
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -1000,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -1000,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": -600,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -600,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -800,
+     "y": -200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": false,
+     "x": -800,
+     "y": 200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 4,
+     "fluid": false,
+     "x": -800,
+     "y": 600,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      600,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 5,
+     "fluid": true,
+     "x": -800,
+     "y": 1000,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -800,
+      1000,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -400,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      -400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "fluid": true,
+     "x": 800,
+     "y": 400,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      800,
+      400,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "DPBlastFurnace",
+   "name": "SM_DPBlastFurnace",
+   "length": 1800,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -900,
+     "y": -300,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -900,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -900,
+     "y": 300,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 900,
+     "y": -100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 900,
+     "y": 100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -900,
+     "y": -400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -800,
+      -400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -900,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -800,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -900,
+     "y": 400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -800,
+      400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 900,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      800,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 900,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      800,
+      200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      200,
+      800,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "DPSteelConverter",
+   "name": "SM_DPSteelConverter",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -100,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": 100,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -300,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "fluid": false,
+     "x": 800,
+     "y": 300,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": 200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -400,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      -400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "fluid": false,
+     "x": 800,
+     "y": 400,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      400,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "DPForgingHammer",
+   "name": "SM_DPForgingHammer",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      200,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "DPWheelLathe",
+   "name": "SM_DPWheelLathe",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      200,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "DPMatteSmelter",
+   "name": "SM_DPMatteSmelter",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -100,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": 100,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": 200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      200,
+      800,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "DPCopperConverter",
+   "name": "SM_DPCopperConverter",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      200,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "DPContinuousCaster",
+   "name": "SM_DPContinuousCaster",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      200,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "DPLimeSlaker",
+   "name": "SM_DPLimeSlaker",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      0,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "DPClinkerCooler",
+   "name": "SM_DPClinkerCooler",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      0,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "DPCementMill",
+   "name": "SM_DPCementMill",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -300,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -800,
+     "y": 300,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -800,
+     "y": 400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      0,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "DPPrecastBed",
+   "name": "SM_DPPrecastBed",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -300,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -800,
+     "y": 300,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -800,
+     "y": 400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      0,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "DPSlagGranulator",
+   "name": "SM_DPSlagGranulator",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      200,
+      800,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "DPTunnelKiln",
+   "name": "SM_DPTunnelKiln",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": -100,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -800,
+     "y": 100,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": false,
+     "x": -800,
+     "y": 400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -600,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -600,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": -200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -800,
+     "y": 200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": false,
+     "x": -800,
+     "y": 600,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      600,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      0,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "DPGlassFurnace",
+   "name": "SM_DPGlassFurnace",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": -100,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -800,
+     "y": 100,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": false,
+     "x": -800,
+     "y": 400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -600,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -600,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": -200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -800,
+     "y": 200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": false,
+     "x": -800,
+     "y": 600,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      600,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      200,
+      800,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "DPFloatBath",
+   "name": "SM_DPFloatBath",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      200,
+      800,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "DPAnnealingLehr",
+   "name": "SM_DPAnnealingLehr",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      0,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "DPFibreBushing",
+   "name": "SM_DPFibreBushing",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "i": 1,
+     "fluid": true,
+     "x": -475,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "i": 1,
+     "fluid": true,
+     "x": -600,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -600,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      200,
+      800,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "DPTimberSplitter",
+   "name": "SM_DPTimberSplitter",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      200,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "DPPropagationNursery",
+   "name": "SM_DPPropagationNursery",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -100,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": 100,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -400,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": -100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "fluid": false,
+     "x": 800,
+     "y": 100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": 1,
+     "j": 3,
+     "fluid": false,
+     "x": 800,
+     "y": 400,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": 200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -600,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      -600,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "fluid": false,
+     "x": 800,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 3,
+     "fluid": false,
+     "x": 800,
+     "y": 600,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      600,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "DPPaperMill",
+   "name": "SM_DPPaperMill",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -300,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -800,
+     "y": 300,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -800,
+     "y": 400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      0,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "DPFilterPress",
+   "name": "SM_DPFilterPress",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -100,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": 100,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "i": 1,
+     "fluid": true,
+     "x": -475,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 3,
+     "i": 1,
+     "fluid": true,
+     "x": 475,
+     "y": 800,
+     "yaw": 90
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": 200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "i": 1,
+     "fluid": true,
+     "x": -600,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -600,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 3,
+     "i": 1,
+     "fluid": true,
+     "x": 600,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      600,
+      800,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "DPSettlingTank",
+   "name": "SM_DPSettlingTank",
+   "length": 1600,
+   "width": 2000,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 1000,
+     "yaw": 90
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "i": 1,
+     "fluid": true,
+     "x": -800,
+     "y": 275,
+     "yaw": 180
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 1000,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 3,
+     "i": 1,
+     "fluid": true,
+     "x": 800,
+     "y": 412.5,
+     "yaw": 0
+    },
+    {
+     "s": 1,
+     "j": 4,
+     "i": 2,
+     "fluid": true,
+     "x": 800,
+     "y": 687.5,
+     "yaw": 0
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 1000,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -200,
+      1000,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "i": 1,
+     "fluid": true,
+     "x": -800,
+     "y": 200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -800,
+      200,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -600,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      -600,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 1000,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      200,
+      1000,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 3,
+     "i": 1,
+     "fluid": true,
+     "x": 800,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      800,
+      200,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 4,
+     "i": 2,
+     "fluid": true,
+     "x": 800,
+     "y": 600,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      800,
+      600,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "DPCokeOvenBattery",
+   "name": "SM_DPCokeOvenBattery",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -400,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": -100,
+     "yaw": 0,
+     "scale": 1,
+     "support": 0.74
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "fluid": true,
+     "x": 800,
+     "y": 137.5,
+     "yaw": 0
+    },
+    {
+     "s": 1,
+     "j": 3,
+     "fluid": true,
+     "x": 800,
+     "y": 412.5,
+     "yaw": 0
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -600,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      -600,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "fluid": true,
+     "x": 800,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      800,
+      200,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 3,
+     "fluid": true,
+     "x": 800,
+     "y": 600,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      800,
+      600,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "DPGasScrubber",
+   "name": "SM_DPGasScrubber",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "i": 1,
+     "fluid": true,
+     "x": -800,
+     "y": 275,
+     "yaw": 180
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "i": 1,
+     "fluid": true,
+     "x": 800,
+     "y": 275,
+     "yaw": 0
+    },
+    {
+     "s": 1,
+     "j": 3,
+     "i": 2,
+     "fluid": true,
+     "x": 800,
+     "y": 550,
+     "yaw": 0
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "i": 1,
+     "fluid": true,
+     "x": -800,
+     "y": 200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -800,
+      200,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -400,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      -400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "i": 1,
+     "fluid": true,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      800,
+      0,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 3,
+     "i": 2,
+     "fluid": true,
+     "x": 800,
+     "y": 400,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      800,
+      400,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "DPTarStill",
+   "name": "SM_DPTarStill",
+   "length": 1600,
+   "width": 2000,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 1000,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 1000,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "i": 1,
+     "fluid": true,
+     "x": 800,
+     "y": 275,
+     "yaw": 0
+    },
+    {
+     "s": 1,
+     "j": 3,
+     "i": 2,
+     "fluid": true,
+     "x": 800,
+     "y": 550,
+     "yaw": 0
+    },
+    {
+     "s": 1,
+     "j": 4,
+     "i": 3,
+     "fluid": true,
+     "x": 800,
+     "y": 825,
+     "yaw": 0
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 1000,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -200,
+      1000,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -600,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      -600,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 1000,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      200,
+      1000,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "i": 1,
+     "fluid": true,
+     "x": 800,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      800,
+      -200,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 3,
+     "i": 2,
+     "fluid": true,
+     "x": 800,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      800,
+      200,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 4,
+     "i": 3,
+     "fluid": true,
+     "x": 800,
+     "y": 600,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      800,
+      600,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "DPRecoveryBoiler",
+   "name": "SM_DPRecoveryBoiler",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "i": 1,
+     "fluid": true,
+     "x": -800,
+     "y": 0,
+     "yaw": 180
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "i": 1,
+     "fluid": true,
+     "x": 800,
+     "y": 275,
+     "yaw": 0
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "i": 1,
+     "fluid": true,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -800,
+      0,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "i": 1,
+     "fluid": true,
+     "x": 800,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      800,
+      200,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "DPProcessReactor",
+   "name": "SM_DPProcessReactor",
+   "length": 1600,
+   "width": 2400,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -100,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": 100,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 1200,
+     "yaw": 90
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "i": 1,
+     "fluid": true,
+     "x": -475,
+     "y": 1200,
+     "yaw": 90
+    },
+    {
+     "s": -1,
+     "j": 4,
+     "i": 2,
+     "fluid": true,
+     "x": -800,
+     "y": 412.5,
+     "yaw": 180
+    },
+    {
+     "s": -1,
+     "j": 5,
+     "i": 3,
+     "fluid": true,
+     "x": -800,
+     "y": 687.5,
+     "yaw": 180
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 1200,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 3,
+     "i": 1,
+     "fluid": true,
+     "x": 475,
+     "y": 1200,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 4,
+     "i": 2,
+     "fluid": true,
+     "x": 800,
+     "y": 412.5,
+     "yaw": 0
+    },
+    {
+     "s": 1,
+     "j": 5,
+     "i": 3,
+     "fluid": true,
+     "x": 800,
+     "y": 687.5,
+     "yaw": 0
+    },
+    {
+     "s": 1,
+     "j": 6,
+     "i": 4,
+     "fluid": true,
+     "x": 800,
+     "y": -412.5,
+     "yaw": 0
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -600,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -600,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": -200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 1200,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -200,
+      1200,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "i": 1,
+     "fluid": true,
+     "x": -600,
+     "y": 1200,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -600,
+      1200,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": -1,
+     "j": 4,
+     "i": 2,
+     "fluid": true,
+     "x": -800,
+     "y": 200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -800,
+      200,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": -1,
+     "j": 5,
+     "i": 3,
+     "fluid": true,
+     "x": -800,
+     "y": 600,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -800,
+      600,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -400,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      -400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 1200,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      200,
+      1200,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 3,
+     "i": 1,
+     "fluid": true,
+     "x": 600,
+     "y": 1200,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      600,
+      1200,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 4,
+     "i": 2,
+     "fluid": true,
+     "x": 800,
+     "y": 400,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      800,
+      400,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 5,
+     "i": 3,
+     "fluid": true,
+     "x": 800,
+     "y": 800,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      800,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 6,
+     "i": 4,
+     "fluid": true,
+     "x": 800,
+     "y": -800,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      800,
+      -800,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "DPAcidPlant",
+   "name": "SM_DPAcidPlant",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "i": 1,
+     "fluid": true,
+     "x": -475,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "i": 1,
+     "fluid": true,
+     "x": -600,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -600,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      200,
+      800,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "DPSolventStill",
+   "name": "SM_DPSolventStill",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "i": 1,
+     "fluid": true,
+     "x": -475,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 3,
+     "i": 1,
+     "fluid": true,
+     "x": 475,
+     "y": 800,
+     "yaw": 90
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "i": 1,
+     "fluid": true,
+     "x": -600,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -600,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 3,
+     "i": 1,
+     "fluid": true,
+     "x": 600,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      600,
+      800,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "DPFibreGrader",
+   "name": "SM_DPFibreGrader",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -300,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "fluid": false,
+     "x": 800,
+     "y": 300,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -400,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      -400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "fluid": false,
+     "x": 800,
+     "y": 400,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      400,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "DPPulpDigester",
+   "name": "SM_DPPulpDigester",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "i": 1,
+     "fluid": true,
+     "x": -800,
+     "y": 275,
+     "yaw": 180
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "i": 1,
+     "fluid": true,
+     "x": -800,
+     "y": 200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -800,
+      200,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      200,
+      800,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "DPFeedHeater",
+   "name": "SM_DPFeedHeater",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "i": 1,
+     "fluid": true,
+     "x": -475,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "i": 1,
+     "fluid": true,
+     "x": 475,
+     "y": 800,
+     "yaw": 90
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "i": 1,
+     "fluid": true,
+     "x": -600,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -600,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "i": 1,
+     "fluid": true,
+     "x": 600,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      600,
+      800,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "DPFractionatingColumn",
+   "name": "SM_DPFractionatingColumn",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "i": 1,
+     "fluid": true,
+     "x": 800,
+     "y": -275,
+     "yaw": 0
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "i": 2,
+     "fluid": true,
+     "x": 800,
+     "y": 0,
+     "yaw": 0
+    },
+    {
+     "s": 1,
+     "j": 3,
+     "i": 3,
+     "fluid": true,
+     "x": 800,
+     "y": 275,
+     "yaw": 0
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "i": 1,
+     "fluid": true,
+     "x": 800,
+     "y": -400,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      800,
+      -400,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "i": 2,
+     "fluid": true,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      800,
+      0,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 3,
+     "i": 3,
+     "fluid": true,
+     "x": 800,
+     "y": 400,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      800,
+      400,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "DPRubberCalender",
+   "name": "SM_DPRubberCalender",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -100,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": 100,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": 200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      200,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "DPCoilWinder",
+   "name": "SM_DPCoilWinder",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -300,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -800,
+     "y": 300,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 100,
+     "yaw": 0,
+     "scale": 0.84,
+     "support": 0.68
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -800,
+     "y": 400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": -200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "fluid": false,
+     "x": 800,
+     "y": 200,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      200,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "DPPrecisionAssembler",
+   "name": "SM_DPPrecisionAssembler",
+   "length": 1600,
+   "width": 2000,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -500,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": -300,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": false,
+     "x": -800,
+     "y": 300,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 4,
+     "fluid": false,
+     "x": -800,
+     "y": 600,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -800,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -800,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": -400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": false,
+     "x": -800,
+     "y": 400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 4,
+     "fluid": false,
+     "x": -800,
+     "y": 800,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      800,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      0,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "DPCalibrationBench",
+   "name": "SM_DPCalibrationBench",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": -100,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -800,
+     "y": 100,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": false,
+     "x": -800,
+     "y": 400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -600,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -600,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": -200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -800,
+     "y": 200,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      200,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": false,
+     "x": -800,
+     "y": 600,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      600,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      0,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "DPEtchingLine",
+   "name": "SM_DPEtchingLine",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "i": 1,
+     "fluid": true,
+     "x": -475,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "i": 1,
+     "fluid": true,
+     "x": -600,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -600,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      200,
+      800,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "DPElectrolyticRecoveryCell",
+   "name": "SM_DPElectrolyticRecoveryCell",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "i": 1,
+     "fluid": true,
+     "x": -475,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "i": 1,
+     "fluid": true,
+     "x": 475,
+     "y": 800,
+     "yaw": 90
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "i": 1,
+     "fluid": true,
+     "x": -600,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -600,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 2,
+     "i": 1,
+     "fluid": true,
+     "x": 600,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      600,
+      800,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "DPAirCompressor",
+   "name": "SM_DPAirCompressor",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      200,
+      800,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "DPAirCondenser",
+   "name": "SM_DPAirCondenser",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      200,
+      800,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "DPSurfaceCondenser",
+   "name": "SM_DPSurfaceCondenser",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "i": 1,
+     "fluid": true,
+     "x": -475,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "i": 1,
+     "fluid": true,
+     "x": 475,
+     "y": 800,
+     "yaw": 90
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "i": 1,
+     "fluid": true,
+     "x": -600,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -600,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "i": 1,
+     "fluid": true,
+     "x": 600,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      600,
+      800,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "DPCoolingTower",
+   "name": "SM_DPCoolingTower",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "i": 1,
+     "fluid": true,
+     "x": 800,
+     "y": 0,
+     "yaw": 0
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "i": 1,
+     "fluid": true,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      800,
+      0,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "DPPressureSwingSeparator",
+   "name": "SM_DPPressureSwingSeparator",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "i": 1,
+     "fluid": true,
+     "x": 800,
+     "y": 0,
+     "yaw": 0
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": -200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "i": 0,
+     "fluid": true,
+     "x": 200,
+     "y": 800,
+     "yaw": 90,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      200,
+      800,
+      180
+     ],
+     "trim": -14
+    },
+    {
+     "s": 1,
+     "j": 1,
+     "i": 1,
+     "fluid": true,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      800,
+      0,
+      180
+     ],
+     "trim": -14
+    }
+   ]
+  },
+  {
+   "id": "DPWorkshopBench",
+   "name": "SM_DPWorkshopBench",
+   "length": 1600,
+   "width": 1600,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -300,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -800,
+     "y": 300,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -800,
+     "y": 400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      0,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "DPTransportWorkshop",
+   "name": "SM_DPTransportWorkshop",
+   "length": 1600,
+   "width": 2000,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -500,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": -300,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": false,
+     "x": -800,
+     "y": 300,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 4,
+     "fluid": false,
+     "x": -800,
+     "y": 600,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -800,
+     "y": -800,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -800,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -800,
+     "y": -400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      -400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -800,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": false,
+     "x": -800,
+     "y": 400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 4,
+     "fluid": false,
+     "x": -800,
+     "y": 800,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -700,
+      800,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 800,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      700,
+      0,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  },
+  {
+   "id": "DPRailServiceDepot",
+   "name": "SM_DPRailServiceDepot",
+   "length": 1800,
+   "width": 2000,
+   "old": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -900,
+     "y": -500,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -900,
+     "y": -300,
+     "yaw": 180,
+     "scale": 0.84,
+     "support": 0.68
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -900,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": false,
+     "x": -900,
+     "y": 300,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": -1,
+     "j": 4,
+     "fluid": false,
+     "x": -900,
+     "y": 600,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 900,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1
+    }
+   ],
+   "slots": [
+    {
+     "s": -1,
+     "j": 0,
+     "fluid": false,
+     "x": -900,
+     "y": -800,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -800,
+      -800,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 1,
+     "fluid": false,
+     "x": -900,
+     "y": -400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -800,
+      -400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 2,
+     "fluid": false,
+     "x": -900,
+     "y": 0,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -800,
+      0,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 3,
+     "fluid": false,
+     "x": -900,
+     "y": 400,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -800,
+      400,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": -1,
+     "j": 4,
+     "fluid": false,
+     "x": -900,
+     "y": 800,
+     "yaw": 180,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      -800,
+      800,
+      100
+     ],
+     "trim": 38
+    },
+    {
+     "s": 1,
+     "j": 0,
+     "fluid": false,
+     "x": 900,
+     "y": 0,
+     "yaw": 0,
+     "scale": 1,
+     "support": 1,
+     "pin": [
+      800,
+      0,
+      100
+     ],
+     "trim": 38
+    }
+   ]
+  }
+ ]
+}
