@@ -1,0 +1,30 @@
+{
+  "/FactoryIndustry/Works/I_BenchCrusher": [],
+  "/FactoryIndustry/Works/I_BenchFurnace": [],
+  "/FactoryIndustry/Works/I_BenchPress": [],
+  "/FactoryIndustry/Works/I_P_V3_Crush": [],
+  "/FactoryIndustry/Works/M_V3Stock": [
+    "/FactoryIndustry/Works/T_V3finish",
+    "/FactoryIndustry/Works/T_V3normal",
+    "/FactoryIndustry/Works/T_V3surface"
+  ],
+  "/FactoryIndustry/Works/SM_BenchCrusher": [
+    "/FactoryParts/Works/M_BenchPaint",
+    "/Script/NavigationSystem"
+  ],
+  "/FactoryIndustry/Works/SM_BenchFurnace": [
+    "/FactoryParts/Works/M_BenchPaint",
+    "/Script/NavigationSystem"
+  ],
+  "/FactoryIndustry/Works/SM_BenchPress": [
+    "/FactoryParts/Works/M_BenchPaint",
+    "/Script/NavigationSystem"
+  ],
+  "/FactoryIndustry/Works/SM_P_V3_Crush": [
+    "/FactoryIndustry/Works/M_V3Stock",
+    "/Script/NavigationSystem"
+  ],
+  "/FactoryIndustry/Works/T_V3finish": [],
+  "/FactoryIndustry/Works/T_V3normal": [],
+  "/FactoryIndustry/Works/T_V3surface": []
+}

@@ -1,0 +1,92 @@
+{
+  "I_BenchCrusher": {
+    "name": "I_BenchCrusher",
+    "requires": [],
+    "shared": false,
+    "sourceSHA256": "7df582e5ab097258ddf4bbdabb2b5ca220153f2b33a3228007d7e63415910800"
+  },
+  "I_BenchFurnace": {
+    "name": "I_BenchFurnace",
+    "requires": [],
+    "shared": false,
+    "sourceSHA256": "36881dfa08b11b77b5ab0b4ab047eed71465c5759b2c1258f57009b29abe6bd4"
+  },
+  "I_BenchPress": {
+    "name": "I_BenchPress",
+    "requires": [],
+    "shared": false,
+    "sourceSHA256": "3dab648a1f03f39171a8476eefa0c36c4154d3b0348c25343889872ef292dc4a"
+  },
+  "I_P_V3_Crush": {
+    "name": "I_P_V3_Crush",
+    "requires": [],
+    "shared": false,
+    "sourceSHA256": "a62b8473ee99f9ded7630f51d74c548ed75af0e51a4220c7474ce76e9b0821bd"
+  },
+  "M_BenchPaint": {
+    "name": "M_BenchPaint",
+    "requires": [],
+    "shared": true,
+    "sourceSHA256": "827012d0e82aadacb737b652fcbce05f7a895e35a62b3b05ffd344470aac2d74"
+  },
+  "M_V3Stock": {
+    "name": "M_V3Stock",
+    "requires": [
+      "T_V3finish",
+      "T_V3normal",
+      "T_V3surface"
+    ],
+    "shared": false,
+    "sourceSHA256": "417a19341e224e83c7712c3e32713861e844190162fd6f3d6b93f0e67b39dfa8"
+  },
+  "SM_BenchCrusher": {
+    "name": "SM_BenchCrusher",
+    "requires": [
+      "M_BenchPaint"
+    ],
+    "shared": false,
+    "sourceSHA256": "5a2edf4872397d5ac7d83985a899cd2ac6fd01912fbf4f3f6dbc9c5927a3d321"
+  },
+  "SM_BenchFurnace": {
+    "name": "SM_BenchFurnace",
+    "requires": [
+      "M_BenchPaint"
+    ],
+    "shared": false,
+    "sourceSHA256": "49ce92317a37eb5091507073eb604dadb6297d80ce7a597cbcc226baa6693686"
+  },
+  "SM_BenchPress": {
+    "name": "SM_BenchPress",
+    "requires": [
+      "M_BenchPaint"
+    ],
+    "shared": false,
+    "sourceSHA256": "722b861318606ee9362f73114b169a8059b7c002b19ad536e26ccd6327ec2e91"
+  },
+  "SM_P_V3_Crush": {
+    "name": "SM_P_V3_Crush",
+    "requires": [
+      "M_V3Stock"
+    ],
+    "shared": false,
+    "sourceSHA256": "31de87aff3bbac85777f74f1493f22b56e301aac9f7d418cf53c386906ee7a12"
+  },
+  "T_V3finish": {
+    "name": "T_V3finish",
+    "requires": [],
+    "shared": false,
+    "sourceSHA256": "520caf92fdb038a142ae91b75376de7d513746bbdbd5259731f6da51728448e2"
+  },
+  "T_V3normal": {
+    "name": "T_V3normal",
+    "requires": [],
+    "shared": false,
+    "sourceSHA256": "464ff53eb1bcdeb6e815cec1cc59c7258ee600b14f04d3c07648f4b735429328"
+  },
+  "T_V3surface": {
+    "name": "T_V3surface",
+    "requires": [],
+    "shared": false,
+    "sourceSHA256": "71079c74c3ecc96448b592e24dfafa9b15f52a431079fd5aebd3e124c3986f10"
+  }
+}
