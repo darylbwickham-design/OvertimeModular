@@ -1,8 +1,9 @@
-param([ValidateSet('Landing','Skip','Reload','Vanilla')][string]$Scenario='Landing')
+param([ValidateSet('Landing','Skip','Reload','Vanilla','Desk')][string]$Scenario='Landing')
 $ErrorActionPreference='Stop'
 $root=(Resolve-Path -LiteralPath (Join-Path $PSScriptRoot '../..')).Path
 $stage=Join-Path $root '.stage'
 $game=Join-Path $stage 'game'
+if($Scenario -eq 'Desk'){$game=Join-Path $stage 'HWPlay'}
 $exe=Join-Path $game 'Engine/Binaries/Win64/FactoryGameSteam-Win64-Shipping.exe'
 if(Get-Process -Name 'FactoryGame*' -ErrorAction SilentlyContinue){throw 'A game is running. Smoke test cancelled.'}
 foreach($path in @($stage,$game,(Join-Path $game 'FactoryGame'),(Join-Path $game 'FactoryGame/Mods'))){
@@ -21,6 +22,10 @@ $flags=@('FactoryGame','-SavesUseProjectSavedDir',"-userdir=`"$profile`"","-absl
  '-NoSound','-NoSplash','-NoStartupMovies','-unattended','-NoCrashDialog','-NoAnalytics','-NoP4','-HighwaterSmoke','-HighwaterCheck')
 if($Scenario -eq 'Vanilla'){$flags+='-FactoryOutpostVanilla'}else{$flags+='-FactoryCampaign=Highwater'}
 if($Scenario -eq 'Skip'){$map+='?skipOnboarding=1'; $flags+='-HighwaterSmokeSave'}
+if($Scenario -eq 'Desk'){
+ $map+='?skipOnboarding=1'
+ $flags+=@('-RiftWalk','-RiftDeskCheck','-RiftGuidedCheck')
+}
 if($Scenario -eq 'Reload'){
  $prior=Get-ChildItem -LiteralPath $stage -Filter 'smoke-Skip-*' -Directory | Sort-Object CreationTime -Descending | Select-Object -First 1
  $save=@(Get-ChildItem -LiteralPath $prior.FullName -Filter 'OvertimeSmoke.sav' -Recurse -File)
@@ -41,6 +46,11 @@ if(!$qa.WaitForExit(180000)){
 }
 if($qa.ExitCode -ne 0){throw "Test process exited $($qa.ExitCode)"}
 $journal=Get-Content -LiteralPath $log -Raw
+if($Scenario -eq 'Desk'){
+ Select-String -LiteralPath $log -Pattern 'LogHighwater: .*RiftDeskCheck|LogHighwater: Error' | ForEach-Object Line
+ if($journal -notmatch 'RiftDeskCheck sphere units=\d+ wild=\d+ faults=0' -or $journal -match 'RiftDeskCheck sight mismatch|LogHighwater: Error'){throw 'Inspect terminal and sphere checks'}
+ return
+}
 $expected=if($Scenario -eq 'Vanilla'){'HW smoke applied=1 ready=0 vanilla=1 outpostVanilla=1 discovery=0'}else{'HW smoke applied=1 ready=1 vanilla=0'}
 if(!$journal.Contains($expected)){throw 'Missing expected campaign state'}
 if($Scenario -ne 'Vanilla' -and $journal -notmatch 'books=1 discoveries=1 sites=1 kit=\d guide=\d+ bound=1'){throw 'Missing or duplicated world state'}

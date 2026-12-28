@@ -21,11 +21,26 @@ for(const [module,files] of Object.entries(mounts))for(const [path,hash] of Obje
  (byName[path.split('/').at(-1)]??=[]).push(entry);
 }
 const assets=report.assets={},sources=report.sourceFiles={},counts={};
+const replacements={
+ 'Drive.cpp':['FactoryIndustry','IndustryDriveService.cpp'],
+ 'KitMessage.h':['Highwater','Radio.cpp'],
+ 'LanceRuntime.inl':['FactoryOutpost','OutpostRig.inl'],
+ 'OutpostCompass.inl':['FactoryOutpost','OutpostNavigation.cpp'],
+ 'OutpostFootprint.h':['FactoryOutpost','OutpostSiteFootprint.h'],
+ 'OutpostPower.inl':['FactoryOutpost','OutpostCampaignFoundation.cpp'],
+ 'PortLights.inl':['FactoryIndustry','IndustryMachineMotion.cpp']
+};
 for(const [path,hash] of Object.entries(original)){
  const name=path.split('/').at(-1),previous=prior[path]||null;
  if(path.startsWith('Source/')){
   sources[path]={classic:hash,previous,current:campaign[path]||null,
    status:campaign[path]===hash?'exact':campaign[path]?'divergent':'retired or unmapped'};
+  if(!campaign[path]){
+   const [provider,target]=replacements[name]||(name.startsWith('Rift')?['FactoryOutpost','OutpostRig.inl']:
+      [name==='OutpostWildlife.inl'?'FactoryOutpost':'FactoryIndustry',name]);
+   const dest=Object.keys(mounts[provider]).find(k=>k.endsWith('/'+target));
+   if(dest)sources[path]={...sources[path],status:'replacement source',provider,dest,hash:mounts[provider][dest]};
+  }
   continue;
  }
  const options=byName[name]||[];
@@ -47,6 +62,7 @@ for(const [path,hash] of Object.entries(original)){
  counts[status]=(counts[status]||0)+1;
 }
 report.assetTotals=counts;
+report.assetsUnchangedSinceModular=Object.values(assets).filter(x=>x.status==='divergent'&&x.previous===x.current.hash).length;
 report.candidateFiles=candidates;
 report.voices=JSON.parse(read(root+'ArtefactCues.json')).cues;
 const rows=read(root+'Source/Highwater/Private/ArtefactVoice.inl');
@@ -87,6 +103,7 @@ const text=['# Overtime Campaign comparison','', 'Classic '+report.classic+' · 
  '## Changed supporting tables','', ...Object.entries(report.tableChanges).map(([k,v])=>'- **'+k+'** — '+v),'',
  '## Integration boundaries','', ...Object.entries(report.features).map(([k,[state,file,note]])=>'- **'+k+'** ('+state+') — '+note+'. See '+file+'.'),'',
  '## Assets','',...Object.entries(counts).map(([k,v])=>'- '+k+' · '+v),'',
+ report.assetsUnchangedSinceModular+' of the differing Highwater files were already identical to the 8.7.13 modular snapshot. Visual equivalence to Classic remains a manual check. Source replacements in sourceFiles identify the current implementation area.','','## Replay tests','',report.effective.migration+'.',report.effective.resolvedShipment+'.','',
  'Ten processed proximity WAVs were checked against the cue sheet. Nine can play. No Survey Control photograph receipt is available to enable cue 09. Audio playback and trigger cadence require listening tests.','',
  '## Source rows','',...Object.entries(report.contracts).map(([id,r])=>'- '+r.status+' `'+id+'`')];
 fs.writeFileSync(dir+'parity.json',JSON.stringify(report,null,1)+'\n');

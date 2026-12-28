@@ -1,0 +1,56 @@
+--- a/Source/FactoryParts/Private/FactoryItem.cpp
++++ b/Source/FactoryParts/Private/FactoryItem.cpp
+@@ -3,6 +3,8 @@
+ #include "FactoryItems.h"
+ #include "Engine/Texture2D.h"
+ #include "Engine/StaticMesh.h"
++#include "Misc/CoreDelegates.h"
++#include "Engine/Engine.h"
+ 
+ namespace
+ {
+@@ -63,22 +65,33 @@
+ 
+     // Share the stock category and product fluid properties only. Distinct
+     // inventory identities must keep their own icons and conveyor meshes.
+-    UClass* Peer = LoadClass<UFGItemDescriptor>(nullptr, D.Peer);
+-    if (Peer)
++    // Stock descriptor blueprints can load Niagara systems. Loading those from
++    // the native CDO pass can re-enter Niagara before it has initialized.
++    const auto ApplyPeer = [this, Definition=&D]()
+     {
+-        mCategory = GetCategory(Peer);
+-        if (D.Form != EResourceForm::RF_SOLID)
++        UClass* Peer = LoadClass<UFGItemDescriptor>(nullptr, Definition->Peer);
++        if (Peer)
+         {
+-            const auto* Stock = Peer->GetDefaultObject<UFGItemDescriptor>();
+-            if (FString(D.Art).StartsWith(TEXT("P_V3_OT_")))
++            mCategory = GetCategory(Peer);
++            if (Definition->Form != EResourceForm::RF_SOLID)
+             {
+-                mFluidColor = Stock->FluidColor();
+-                mGasColor = Stock->GasColor();
+-                mGasType = Stock->GasType();
++                const auto* Stock = Peer->GetDefaultObject<UFGItemDescriptor>();
++                if (FString(Definition->Art).StartsWith(TEXT("P_V3_OT_")))
++                {
++                    mFluidColor = Stock->FluidColor();
++                    mGasColor = Stock->GasColor();
++                    mGasType = Stock->GasType();
++                }
++                else mFluidColor = mGasColor = ProcessColor(Definition->Art, Definition->Form);
+             }
+-            else mFluidColor = mGasColor = ProcessColor(D.Art, D.Form);
+         }
+-    }
++    };
++    // D is an entry in the static Definitions array above. All item classes
++    // are native and registered before engine init. Preserve late construction.
++    if (!GEngine && HasAnyFlags(RF_ClassDefaultObject) && !IsRunningCommandlet())
++        FCoreDelegates::OnPostEngineInit.AddWeakLambda(this,ApplyPeer);
++    else
++        ApplyPeer();
+     mSmallIcon = mPersistentBigIcon = LoadLocalArt<UTexture2D>(TEXT("I_"), D.Art);
+     mConveyorMesh = LoadLocalArt<UStaticMesh>(TEXT("SM_"), D.Art);
+ }

@@ -5,7 +5,7 @@ import os
 import shutil
 import subprocess
 import zipfile
-from campaign_build import build, names, output, patch, pins, root, stage
+from campaign_build import build, names, output, patch, parts_patch, pins, root, stage
 
 archive = output / "Overtime-8.7.14-dev-Steam.zip"
 receipt = archive.with_suffix(".json")
@@ -30,7 +30,8 @@ def assemble(sml):
         raise ValueError(extra)
     info = {"branch": ref, "campaign": commit, "providers": pins, "sml": build.SML_VERSION,
             "gameBuild": build.GAME_BUILD, "platform": "Win64 Steam", "startup": "-FactoryCampaign=Highwater",
-            "industryPatch": build.sha256(patch), "modules": {}, "payload": {}}
+            "industryPatch": build.sha256(patch), "partsPatch": build.sha256(parts_patch),
+            "modules": {}, "payload": {}}
     hashes = info["payload"]
     temp = archive.with_suffix(".partial")
     if archive.exists() or receipt.exists():

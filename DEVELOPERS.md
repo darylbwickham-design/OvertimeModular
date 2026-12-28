@@ -9,6 +9,10 @@ Highwater 8.7.14-dev runs on Steam CL 588266 and SML 3.12.1. The [pin file](MODU
 - [Factory Outpost](https://github.com/darylbwickham-design/FactoryOutpost/wiki) 0.11.4 supplies the site and animated rig. HighwaterWorldModule.cpp registers one combined site profile for Highwater.Guide. Expedition.cpp supplies native and trial actions and motion IDs. Highwater owns the ordered guide and ledger. Registering the old site recipe path as well would introduce competing owners.
 - Select the plan with `-FactoryCampaign=Highwater` before startup. The normal provider path is available with `-FactoryOutpostVanilla` in a separate profile. Audio and discovery live inside Highwater under Private/Audio and Private/Discovery. Keep independent legacy projects out of the test profile.
 
+## Parts patch handoff
+
+The [Parts patch](Modules/Tools/Integration/Parts-1.1.patch) applies to fe4418a. A cold packaged launch with the original binary intermittently asserted in Niagara during native class creation. The FactoryParts frames at RVAs 0x6A43A and 0x54D77 resolve within UFactoryItem::InitializeItem and UFPMaterial_Assay. The Assay peer is the native hard drive. The patch delays stock peer loading until engine initialization has completed. It preserves native identity, form, stack, icons and mesh setup. Test repeated cold launches, tier progression and peer category and fluid appearance before separate provider publication.
+
 ## Industry patch handoff
 
 Apply [Industry-1.1.patch](Modules/Tools/Integration/Industry-1.1.patch) only to a staging copy of commit 6ce25f0. Rebuild Industry and Highwater together. Do not mix patched and unpatched DLLs.
@@ -41,6 +45,6 @@ Use the local development-8.7.14 branch at the source revision being packaged. T
 
 ## Acceptance
 
-Unpack from the combined ZIP into a disposable copy only. The local test runner expects the clean game root at .stage/game. Run campaign_bundle.py --deploy once. Run campaign_smoke.ps1 with -Scenario Landing, Skip, Reload and Vanilla separately, with the game closed. Never point it at a live profile. The smoke test runs offscreen without sound. Check game logs for campaign activation, one ledger, saved balances, loaded art and provider errors.
+Unpack from the combined ZIP into a disposable copy only. The local test runner expects the clean game root at .stage/game. Run campaign_bundle.py --deploy once. Run campaign_smoke.ps1 with -Scenario Landing, Skip, Reload and Vanilla separately, with the game closed. For the Desk scenario use a second clean copy at .stage/HWPlay with the same mod set. The existing preview harness selects a temporary platform location and checks desk access at 45 degrees. Never point it at a live profile. The smoke test runs offscreen without sound. Check game logs for campaign activation, one ledger, saved balances, loaded art and provider errors.
 
 For manual checks use a new test profile with audio enabled. Compare landing and skip, kit count, chatty milestones and stale HUD rows after purchases. Verify seating, workshop reservation and drive recovery, drill output after power cycling, port connections and rotation on sloped ground. Commission once and save before and after each of eight payments. Confirm the motion, guide and exactly one sphere charged per shipment. Approach both artefact types, leave, return, reload and pick up while speaking. Verify captions, mute, native dialogue priority and no doubled speech. Cue 09 requires a first photograph delivered to Survey Control and remains withheld until that receipt exists.

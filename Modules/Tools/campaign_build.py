@@ -15,6 +15,7 @@ pins = build.load_json(root / "MODULE-REPOS.json")
 names = [pin["name"] for pin in pins] + ["Highwater"]
 inputs = stage / "inputs"
 patch = Path(__file__).parent / "Integration/Industry-1.1.patch"
+parts_patch = Path(__file__).parent / "Integration/Parts-1.1.patch"
 output = root / "output" / "Campaign-8.7.14"
 rig = "fa4fb468eabf1bacdf69ba072d50e7241382ab8fbaf0316360123deac07a210c"
 
@@ -32,6 +33,9 @@ def prepare():
             raise FileExistsError(inputs / name)
         with zipfile.ZipFile(archive) as bundle:
             bundle.extractall(inputs)
+        if name == "FactoryParts":
+            subprocess.run(["git", "apply", "--directory=.stage/inputs/FactoryParts",
+                            str(parts_patch)], check=True, cwd=root)
         if name == "FactoryIndustry":
             subprocess.run(["git", "apply", "--ignore-space-change", "--directory=.stage/inputs/FactoryIndustry",
                             str(patch)], check=True, cwd=root)
