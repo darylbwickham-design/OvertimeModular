@@ -9,6 +9,7 @@
 #include "WorksCatalog.h"
 #include "FactorySettings.h"
 #include "EngineUtils.h"
+#include "TimerManager.h"
 #include "Misc/PackageName.h"
 #include "OutpostCampaignSite.h"
 #include "UObject/SoftObjectPath.h"
@@ -306,6 +307,25 @@ void UHighwaterWorldModule::DispatchLifecycleEvent(ELifecyclePhase Phase)
     }
     if (Coordinator && Phase==ELifecyclePhase::INITIALIZATION &&
         Coordinator->Freeze(UFactoryWorldPlan::StartupSelection(),Error)) Coordinator->Apply(nullptr,Error);
+    if (Phase==ELifecyclePhase::POST_INITIALIZATION && !HWCampaignEnabled() &&
+        FParse::Param(FCommandLine::Get(),TEXT("HighwaterSmoke")) &&
+        FParse::Param(FCommandLine::Get(),TEXT("SavesUseProjectSavedDir")) &&
+        FParse::Param(FCommandLine::Get(),TEXT("nosound")) &&
+        FParse::Param(FCommandLine::Get(),TEXT("unattended")) &&
+        FPaths::ConvertRelativePathToFull(FPaths::ProjectDir()).Contains(TEXT("/.stage/game/")) &&
+        World->GetMapName().Contains(TEXT("Persistent_Level"))){
+        FTimerHandle Probe;
+        World->GetTimerManager().SetTimer(Probe,FTimerDelegate::CreateWeakLambda(World,[World](){
+            auto* Factory=World->GetSubsystem<UIndustryProviderRegistry>();
+            auto* Site=World->GetSubsystem<UOutpostProviderRegistry>();
+            auto* Plan=World->GetSubsystem<UFactoryWorldPlan>();
+            UE_LOG(LogHighwater,Display,TEXT("HW smoke applied=%d ready=%d vanilla=%d outpostVanilla=%d discovery=%d"),
+                Plan&&Plan->HasApplied(),World->GetSubsystem<UHighwaterWorld>()!=nullptr,
+                Factory&&Factory->UsesVanilla(),Site&&Site->GetEffectiveProfile().Vanilla,
+                AAnomalyDiscoveryState::Get(World)!=nullptr);
+            FPlatformMisc::RequestExit(false);
+        }),15.f,false);
+    }
     if (!Error.IsEmpty()) UE_LOG(LogHighwater,Error,TEXT("%s"),*Error);
     Super::DispatchLifecycleEvent(Phase);
 }
