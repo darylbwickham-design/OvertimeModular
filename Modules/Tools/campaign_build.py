@@ -88,19 +88,73 @@ def cook(name):
     owner = mods / name
     sandbox = build.cook(owner, folder)
     paths = build.inspect_cook(owner, folder, sandbox)
-    build.containers(owner, folder, paths)
+    outputs = build.containers(owner, folder, paths)
+    build.json_file(folder / "cooked-inputs.json", cooked_inputs(owner, outputs))
+
+
+def cooked_inputs(owner, outputs):
+    return {"assets": {f.relative_to(owner).as_posix(): build.sha256(f)
+                       for f in (owner / "Content").rglob("*") if f.is_file()},
+            "containers": {f.name: build.sha256(f) for f in outputs}}
+
+
+def industry():
+    editor_manifests()
+    build.run([build.BIN / "UnrealEditor-Cmd.exe", build.PROJECT, "-run=IndustryAudit",
+               build.cook_plugins("FactoryIndustry"), "-abslog=" + str(stage / "industry.log"),
+               *build.EDITOR_FLAGS], stage / "industry-console.log")
+
+
+def compile_all(editor):
+    target = "FactoryEditor" if editor else build.TARGET
+    dotnet, = build.ENGINE.glob("Binaries/ThirdParty/DotNet/*/win-x64/dotnet.exe")
+    tool = build.ENGINE / "Binaries/DotNET/UnrealBuildTool/UnrealBuildTool.dll"
+    inputs_before = {name: build.source_hashes(mods / name) for name in names}
+    build.run([dotnet, tool, target, build.PLATFORM, "Development" if editor else build.CONFIG,
+               f"-Project={build.PROJECT}", *["-Module=" + name for name in names],
+               "-NoHotReload", "-NoUBTMakefiles", "-ForceHeaderGeneration", "-DisableAdaptiveUnity",
+               "-NoUBA", "-MaxParallelActions=4", "-Log=" + str(stage / (target + "-ubt.log"))],
+              stage / (target + ".log"), build.ENGINE / "Source")
+    if editor:
+        editor_manifests()
+        return
+    for name in names:
+        folder = output / name
+        folder.mkdir(exist_ok=True, parents=True)
+        if build.source_hashes(mods / name) != inputs_before[name]:
+            raise ValueError("Source changed during compilation")
+        dll = mods / name / "Binaries/Win64" / f"{target}-{name}-Win64-Shipping.dll"
+        pdb = dll.with_suffix(".pdb")
+        shutil.copyfile(pdb, folder / pdb.name)
+        build.json_file(folder / "build.json", {
+            "gameBuild": build.GAME_BUILD, "sml": build.SML_VERSION, "target": target,
+            "sources": inputs_before[name], "dll": {"name": dll.name, "sha256": build.sha256(dll)},
+            "symbols": {"name": pdb.name, "sha256": build.sha256(pdb)}})
+
+
+def package(name):
+    folder = output / name
+    owner = mods / name
+    files = [folder / (name + "FactoryGame-Windows." + ext) for ext in ("pak","utoc","ucas")]
+    if cooked_inputs(owner, files) != build.load_json(folder / "cooked-inputs.json"):
+        raise ValueError("Cooked content changed")
+    build.package(owner, folder, files)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("command", choices=["prepare", "verify", "capture", "cook", "manifests"])
+    parser.add_argument("command", choices=["prepare", "verify", "capture", "cook", "manifests",
+                                            "industry", "editor", "shipping", "package"])
     parser.add_argument("modules", nargs="*")
     args = parser.parse_args()
-    if args.command == "cook":
-        editor_manifests()
+    if args.command in ("cook", "package"):
+        verify()
+        if args.command == "cook":
+            editor_manifests()
         for module in args.modules or names:
             if module not in names:
                 raise ValueError(module)
-            cook(module)
+            (cook if args.command == "cook" else package)(module)
     else:
-        {"prepare": prepare, "verify": verify, "capture": capture, "manifests": editor_manifests}[args.command]()
+        {"prepare": prepare, "verify": verify, "capture": capture, "manifests": editor_manifests,
+         "industry": industry, "editor": lambda: compile_all(True), "shipping": lambda: compile_all(False)}[args.command]()

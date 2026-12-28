@@ -1,4 +1,5 @@
 #include "FactorySoundPlayback.h"
+#include "CampaignStartup.h"
 #include "FactoryWorldPlan.h"
 #include "FactorySettings.h"
 #include "Buildables/FGBuildableFactory.h"
@@ -22,7 +23,7 @@ namespace
 void UFactorySoundPlayback::OnWorldBeginPlay(UWorld& World)
 {
     Super::OnWorldBeginPlay(World);
-    if (World.GetNetMode() == NM_DedicatedServer || !World.IsGameWorld()) return;
+    if (!HWCampaignEnabled() || World.GetNetMode() == NM_DedicatedServer || !World.IsGameWorld()) return;
     auto* Plan=World.GetSubsystem<UFactoryWorldPlan>();
     if (!Plan || !Plan->HasApplied()) return;
     Plan->OnCommitted.AddWeakLambda(this,[this](const FFactoryCommittedEvent& Event) { PlayCommitted(Event); });

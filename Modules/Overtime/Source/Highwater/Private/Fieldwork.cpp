@@ -6,6 +6,9 @@
 #include "OutpostLayoutLibrary.h"
 #include "IndustryProducerCompatibility.h"
 #include "CampaignStartup.h"
+#include "FGSaveSession.h"
+#include "FGTutorialIntroManager.h"
+#include "IndustryProviderRegistry.h"
 #include "Civil.h"
 #include "Equipment/FGBuildGun.h"
 #include "Equipment/FGBuildGunBuild.h"
@@ -158,6 +161,40 @@ bool UHighwaterWorld::ValidateLoadedCampaignState(const AOutpostWorldState* Outp
 void UHighwaterWorld::OnWorldBeginPlay(UWorld& World)
 {
  Super::OnWorldBeginPlay(World);
+ // Only the unattended test copy may create a disposable round-trip save.
+ if(FParse::Param(FCommandLine::Get(),TEXT("HighwaterSmoke")) &&
+    FParse::Param(FCommandLine::Get(),TEXT("SavesUseProjectSavedDir")) &&
+    FParse::Param(FCommandLine::Get(),TEXT("nosound")) &&
+    FParse::Param(FCommandLine::Get(),TEXT("unattended")) &&
+    FPaths::ConvertRelativePathToFull(FPaths::ProjectDir()).Contains(TEXT("/.stage/game/")) &&
+    World.GetMapName().Contains(TEXT("Persistent_Level"))){
+  FTimerHandle Probe;
+  World.GetTimerManager().SetTimer(Probe,FTimerDelegate::CreateWeakLambda(this,[this](){
+   auto* W=GetWorld();
+   auto* Intro=AFGTutorialIntroManager::Get(W);
+   auto* Factory=W->GetSubsystem<UIndustryProviderRegistry>();
+   auto* Plan=W->GetSubsystem<UFactoryWorldPlan>();
+   auto* PC=W->GetFirstPlayerController();
+   int32 Ledgers=0,Claims=0,Sites=0;
+   for(TActorIterator<AHWLogbook> It(W);It;++It)++Ledgers;
+   for(TActorIterator<AAnomalyDiscoveryState> It(W);It;++It)++Claims;
+   for(TActorIterator<AOutpostWorldState> It(W);It;++It)++Sites;
+   UE_LOG(LogHighwater,Display,TEXT("HW smoke applied=%d ready=%d vanilla=%d pawn=%s skip=%d books=%d discoveries=%d sites=%d kit=%d guide=%d bound=%d"),
+    Plan&&Plan->HasApplied(),bReady,Factory&&Factory->UsesVanilla(),*GetNameSafe(PC?PC->GetPawn():nullptr),
+    Intro&&Intro->ShouldSkipOnboarding(),Ledgers,Claims,Sites,Book.IsValid()&&Book->bOutpostKitIssued,
+    Book.IsValid()?Book->Expedition:-1,Book.IsValid()&&Book->BoundPlan.IsBound());
+   if(bReady&&Book.IsValid()&&FParse::Param(FCommandLine::Get(),TEXT("HighwaterSmokeSave"))){
+    if(auto* Session=UFGSaveSession::Get(W)){
+     Session->SaveGame(TEXT("OvertimeSmoke"),FOnSaveGameComplete::CreateLambda([](bool Ok,const FText& Why,void*){
+      UE_LOG(LogHighwater,Display,TEXT("HW smoke saved=%d %s"),Ok,*Why.ToString());
+      FPlatformMisc::RequestExit(false);
+     }),nullptr);
+     return;
+    }
+   }
+   FPlatformMisc::RequestExit(false);
+  }),25.f,false);
+ }
  auto* Coordinator=World.GetSubsystem<UFactoryWorldPlan>();
  if(!bReady||!Coordinator||!Coordinator->HasApplied())return;
  FString LedgerError;

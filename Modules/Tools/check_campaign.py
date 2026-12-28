@@ -27,7 +27,7 @@ def check(capture, steps):
 if __name__ == "__main__":
     out = audit.MODULAR / ".stage/capture"
     data = json.loads((out / "effective.json").read_text(encoding="utf-8"))
-    steps = json.loads((audit.HANDOFF / "campaign-reference.json").read_text(encoding="utf-8-sig"))["steps"]
+    steps = json.loads((Path(__file__).parent / "Integration/route.json").read_text(encoding="utf-8"))["steps"]
     result = check(data, steps)
     (out / "checked-route.json").write_text(json.dumps(result, indent=2), encoding="utf-8")
     rows = result["checkpoints"]

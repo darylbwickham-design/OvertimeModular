@@ -233,6 +233,7 @@ FFactoryProvider HWMakeCampaignProvider(FName Plugin)
 UHighwaterWorldModule::UHighwaterWorldModule()
 {
     bRootModule=true;
+    if (!HWCampaignEnabled()) return;
     ModSubsystems.Add(AAnomalyDiscoveryState::StaticClass());
     mChatCommands.Add(AAnomalySettingsCommand::StaticClass());
 }

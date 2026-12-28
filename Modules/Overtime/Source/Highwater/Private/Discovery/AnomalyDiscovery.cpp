@@ -1,4 +1,5 @@
 #include "AnomalyDiscovery.h"
+#include "CampaignStartup.h"
 #include "FactorySettings.h"
 #include "FactoryWorldPlan.h"
 #include "Components/StaticMeshComponent.h"
@@ -63,7 +64,7 @@ void AAnomalyDiscoveryState::BeginPlay()
 {
     Super::BeginPlay();
     auto* Plan=GetWorld()->GetSubsystem<UFactoryWorldPlan>();
-    if (!Plan || !Plan->HasApplied()) return;
+    if (!HWCampaignEnabled() || !Plan || !Plan->HasApplied()) return;
     FString Error;
     if (HasAuthority() && !ValidateSavedClaims(Error))
     {
