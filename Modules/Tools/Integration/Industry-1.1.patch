@@ -1,0 +1,82 @@
+diff --git a/Source/FactoryIndustry/Public/IndustryResourceMachines.h b/Source/FactoryIndustry/Public/IndustryResourceMachines.h
+index 310d4c8..3771496 100644
+--- a/Source/FactoryIndustry/Public/IndustryResourceMachines.h
++++ b/Source/FactoryIndustry/Public/IndustryResourceMachines.h
+@@ -53,6 +53,8 @@ public:
+  float NodeFactor() const {return HeadGrade==0?1.f:float(HeadGrade)*.5f;}
+ protected:
+  virtual void DiscoverLocalOre() {}
++ // A deposit may supply an inventory item with a different descriptor type.
++ virtual UClass* DepositForProduct(UClass* Product) const { return Product; }
+  void InitCompactDrill(bool bPowered,const TCHAR* Description);
+  void ShowCartridge(bool Visible);
+  void SelectLocalRecipe(const TArray<TSubclassOf<UFGRecipe>>& Choices);
+diff --git a/Source/FactoryIndustry/Private/IndustryMineMachine.cpp b/Source/FactoryIndustry/Private/IndustryMineMachine.cpp
+index ccfeb30..9934c72 100644
+--- a/Source/FactoryIndustry/Private/IndustryMineMachine.cpp
++++ b/Source/FactoryIndustry/Private/IndustryMineMachine.cpp
+@@ -244,7 +244,7 @@ void AIndustryMineMachine::RestoreCompactNode(ULevel* Level, UWorld* World)
+  const auto* Recipe = BoreJob->GetDefaultObject<UFGRecipe>();
+  const int32 Amount = IndustryMine::Debit(Recipe, true);
+  if (Amount <= 0) return;
+- auto* Kind = Recipe->GetProducts()[0].ItemClass.Get();
++ auto* Kind = DepositForProduct(Recipe->GetProducts()[0].ItemClass.Get());
+  if (!HasSeam){
+   // New placements and legacy saves without a stored location bind once.
+   if (!Level) AttachNode(SelectSeam(Kind, Amount));
+@@ -318,7 +318,7 @@ void AIndustryMineMachine::ServiceDrill()
+   // A temporary power loss does not release the assigned seam.
+   return;
+  }
+- auto* Kind=Recipe->GetProducts()[0].ItemClass.Get();
++ auto* Kind=DepositForProduct(Recipe->GetProducts()[0].ItemClass.Get());
+  auto* N=OreNode.Get();
+  if (!IsCompact() && (!N || N->GetResourceClass().Get() != Kind || !N->IsOccupied() ||
+      FVector::DistSquared(N->GetActorLocation(), GetActorLocation()) > IndustryMine::Reach * IndustryMine::Reach)){
+diff --git a/Source/FactoryIndustry/Private/IndustryProviderRegistry.cpp b/Source/FactoryIndustry/Private/IndustryProviderRegistry.cpp
+index 382fdf6..a3eb437 100644
+--- a/Source/FactoryIndustry/Private/IndustryProviderRegistry.cpp
++++ b/Source/FactoryIndustry/Private/IndustryProviderRegistry.cpp
+@@ -148,10 +148,10 @@ TArray<FIndustryEquipment> UIndustryProviderRegistry::ListEquipment() const
+         int32 L,W,H,MW,In,Out,PipeIn,PipeOut;
+         bool Boost;
+         float Rate;
+-    } Specs[] = {
++    } EquipmentSpecs[] = {
+ #include "IndustryEquipmentValues.inl"
+     };
+-    for (const auto& Spec : Specs) FindEquipment(Spec.Key,Result.AddDefaulted_GetRef());
++    for (const auto& Spec : EquipmentSpecs) FindEquipment(Spec.Key,Result.AddDefaulted_GetRef());
+     for (const auto& Role : IndustryNative::Roles)
+         if (!FindIndustryEquipment(Role.Key)) FindEquipment(Role.Key,Result.AddDefaulted_GetRef());
+     return Result;
+@@ -414,7 +414,28 @@ bool UIndustryProviderRegistry::Prepare(FString& Error)
+                     !Goods[0].ItemClass->IsChildOf(UFGBuildingDescriptor::StaticClass()))
+                     return Reject(Prefix+TEXT("expected one building descriptor"),Error);
+                 auto* Type=UFGBuildingDescriptor::GetBuildableClass(Goods[0].ItemClass.Get()).Get();
+-                if (!Type || !Item.Actor.LoadSynchronous() || !Type->IsChildOf(Item.Actor.Get()) ||
++                const auto* Expected=Item.Actor.LoadSynchronous();
++                const auto* Machine=Type?Cast<AIndustryMachine>(Type->GetDefaultObject()):nullptr;
++                const auto* Model=Expected?Cast<AIndustryMachine>(Expected->GetDefaultObject()):nullptr;
++                // Consumers can specialize a shared public machine base (drives, saved routes).
++                // Require the same catalogue identity, machine family and physical connections.
++                bool Compatible=Machine && Model && !Model->GetEquipmentId().IsNone() &&
++                    Machine->GetEquipmentId()==Model->GetEquipmentId() &&
++                    Type->IsChildOf(Expected->GetSuperClass()) && Machine->MachineFrame()==Model->MachineFrame();
++                if (Compatible)
++                {
++                    FIndustryEquipment Actual;
++                    IndustryPolicy::DescribePorts(Type,Actual);
++                    Compatible=Actual.Ports.Num()==Item.Ports.Num();
++                    for(int32 I=0;Compatible && I<Item.Ports.Num();++I)
++                    {
++                        const auto& APort=Actual.Ports[I];
++                        const auto& BPort=Item.Ports[I];
++                        Compatible=APort.Name==BPort.Name && APort.Pipe==BPort.Pipe &&
++                            APort.Output==BPort.Output && APort.Local.Equals(BPort.Local);
++                    }
++                }
++                if (!Type || !Expected || (!Type->IsChildOf(Expected) && !Compatible) ||
+                     Placed.Contains(Item.Id) || StockActors.Contains(Item.Id))
+                     return Reject(Prefix+TEXT("unexpected or duplicate building for ")+Item.Id.ToString(),Error);
+                 const auto Producers=UFGRecipe::GetProducedIn(Recipe);

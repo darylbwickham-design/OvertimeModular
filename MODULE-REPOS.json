@@ -1,0 +1,29 @@
+[
+  {
+    "name": "FactoryParts",
+    "repo": "https://github.com/darylbwickham-design/FactoryParts.git",
+    "branch": "development-0.4.1",
+    "sha": "fe4418a5ea63bf70b71c7a0d8c244fa46270b8d5",
+    "tree": "86cda4ae00991cc4814d7ce870a521391b9a8cad",
+    "alias": "factory-parts",
+    "api": "1.1"
+  },
+  {
+    "name": "FactoryIndustry",
+    "repo": "https://github.com/darylbwickham-design/FactoryIndustry.git",
+    "branch": "development-0.4.5",
+    "sha": "6ce25f073aac99a1e51ad7d7cf663bcdbbbc4201",
+    "tree": "b5811a5833c38743fa5c07dae5be7e017f8d8d5a",
+    "alias": "factory-industry",
+    "api": "1.1"
+  },
+  {
+    "name": "FactoryOutpost",
+    "repo": "https://github.com/darylbwickham-design/FactoryOutpost.git",
+    "branch": "development-0.11.4",
+    "sha": "6111fb327a5dedc68b16624865513e3c5fb14c74",
+    "tree": "8bc9e4cca6e7a01feaf84b0f3e6a7e8fd63ccd74",
+    "alias": "factory-outpost",
+    "api": "1.1"
+  }
+]
