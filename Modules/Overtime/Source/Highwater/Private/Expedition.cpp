@@ -130,6 +130,8 @@ int32 HWIntegratedBurners(int32 Lessons) { return FMath::Clamp(Lessons-3,0,2); }
 #include "FGStorySubsystem.h"
 #include "FGOnboardingStep.h"
 #include "FGTutorialIntroManager.h"
+#include "Blueprint/WidgetBlueprintLibrary.h"
+#include "Blueprint/UserWidget.h"
 #include "FGPlayerController.h"
 #include "UI/FGGameUI.h"
 #include "UI/FGInteractWidget.h"
@@ -281,14 +283,14 @@ void HWRegisterOutpostOrders(UModContentRegistry* Registry)
  if(!Sphere||!Gun)return;
  GetMutableDefault<UHWRiftCommission>()->Setup(Steps[2].Name,
   TEXT("Craft the Object Scanner at the Equipment Workshop and select Mercer Sphere. Install one Sphere here to deploy the Rift. Send the Orbital Frame at the outdoor console to open Tier 2."),
-  1,TEXT("RiftColumn1"),{{UHWPartSheet::StaticClass(),16},{UHWPartGear::StaticClass(),8},{UHWProductWire::StaticClass(),30},{UHWPartCore::StaticClass(),4},{Sphere,1}},
+  1,TEXT("RiftColumn1"),{{UFPMaterial_Sheet::StaticClass(),16},{UFPMaterial_Gear::StaticClass(),8},{UFPProduct_Wire::StaticClass(),30},{UFPMaterial_Core::StaticClass(),4},{Sphere,1}},
   {HWLesson(6)},{},0);
  Registry->RegisterSchematic(TEXT("Highwater"),OrderClass(2));
  const TCHAR* Detail=TEXT("A field-scale Rift receiver. Placement prototype only. Linking and transport are offline.");
  GetMutableDefault<UHWBuildPortableRift>()->Setup(AHWPortableRift::StaticClass(),TEXT("FieldFurnace"),TEXT("Portable Rift"),Detail,16,UHWSectionWorkshop::StaticClass(),false);
- GetMutableDefault<UHWPlacePortableRift>()->Setup(TEXT("Portable Rift"),{{Sphere,1},{UHWPartRack::StaticClass(),2},{UHWProductCable::StaticClass(),16},{UHWProductModularFrame::StaticClass(),4}},{{UHWBuildPortableRift::StaticClass(),1}},1,Gun);
+ GetMutableDefault<UHWPlacePortableRift>()->Setup(TEXT("Portable Rift"),{{Sphere,1},{UFPMaterial_Rack::StaticClass(),2},{UFPProduct_Cable::StaticClass(),16},{UFPProduct_ModularFrame::StaticClass(),4}},{{UHWBuildPortableRift::StaticClass(),1}},1,Gun);
  GetMutableDefault<UHWPortableSurvey>()->Setup(TEXT("Outpost / Portable receiver"),Detail,5,TEXT("P_V3_Mirror"),
-  {{UHWPartRack::StaticClass(),1},{UHWProductCable::StaticClass(),12}},{OrderClass(12)},{UHWPlacePortableRift::StaticClass()},90);
+  {{UFPMaterial_Rack::StaticClass(),1},{UFPProduct_Cable::StaticClass(),12}},{OrderClass(12)},{UHWPlacePortableRift::StaticClass()},90);
  Registry->RegisterSchematic(TEXT("Highwater"),UHWPortableSurvey::StaticClass());
  // Retain the native identities for tutorial completion, saves and tier locks.
  auto Require=[](UClass* Schema,UClass* Parent){
@@ -318,6 +320,26 @@ void HWRegisterOutpostOrders(UModContentRegistry* Registry)
  for(int N:{3,4,5,6,7,10,11,12,15,16,19})Require(OrderClass(N),OrderClass(N-1));
 }
 
+void HWEndPodPresentation(UWorld* W,int32 FadeMs)
+{
+ auto* PodAudio=LoadObject<UAkAudioEvent>(nullptr,TEXT("/Game/WwiseAudio/Events/Cinematics/DropPod/Play_Cinematic_DropPod.Play_Cinematic_DropPod"));
+ if(PodAudio)PodAudio->ExecuteAction(EAkActionOnEventType::Stop,nullptr,0,FadeMs);
+ int32 Hidden=0;
+ if(auto* Cutscene=FindObject<UClass>(nullptr,TEXT("/Game/FactoryGame/Interface/UI/Message/BPW_CutsceneSubtitles.BPW_CutsceneSubtitles_C"))){
+  TArray<UUserWidget*> Captions;
+  UWidgetBlueprintLibrary::GetAllWidgetsOfClass(W,Captions,Cutscene,false);
+  const auto* Field=FindFProperty<FObjectPropertyBase>(Cutscene,TEXT("mMessage"));
+  for(auto* Caption:Captions){
+   auto* Message=Field?Field->GetObjectPropertyValue_InContainer(Caption):nullptr;
+   if(!IsValid(Message)||Message->GetPathName()!=TEXT("/Game/FactoryGame/Narrative/IntroSequence/MSG_IntroSequence.MSG_IntroSequence"))continue;
+   // Let the widget finish its own timers and release itself normally.
+   Caption->SetRenderOpacity(0.f);
+   ++Hidden;
+  }
+ }
+ UE_LOG(LogHighwater,Display,TEXT("Outpost landing: drop pod event=%d intro captions retired=%d fadeMs=%d"),int(PodAudio!=nullptr),Hidden,FadeMs);
+}
+
 void HWGuideLanding(UWorld* W,bool Built)
 {
  auto* Intro=AFGTutorialIntroManager::Get(W);
@@ -331,6 +353,8 @@ void HWGuideLanding(UWorld* W,bool Built)
  static double ChangedAt=0.;
  if(LastIntro.Get()!=Intro||LastStep.Get()!=Step||WasLanded!=Landed){
   // The pod can post its landing VO outside the narrative queue.
+  if(Landed&&!WasLanded&&LastIntro.Get()==Intro&&W->GetNetMode()!=NM_DedicatedServer)
+   HWEndPodPresentation(W,0);
   if(Landed&&W->GetNetMode()!=NM_DedicatedServer&&(LastIntro.Get()!=Intro||!WasLanded||(Step&&Step->LegacyID==ID::ITS_INTRO))){
    if(auto* Msg=LoadObject<UFGMessage>(nullptr,TEXT("/Game/FactoryGame/Narrative/Onboarding/MSG_Onboarding_Landing.MSG_Onboarding_Landing")))
     if(auto* Event=Msg->mAudioEvent.LoadSynchronous())Event->ExecuteAction(EAkActionOnEventType::Stop,nullptr);

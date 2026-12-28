@@ -2,7 +2,5 @@
   "FactoryParts": [],
   "FactoryOutpost": ["FactoryParts"],
   "FactoryIndustry": ["FactoryParts"],
-  "FactoryAnomalies": ["FactoryParts"],
-  "FactorySounds": ["FactoryParts"],
-  "Highwater": ["FactoryParts", "FactoryOutpost", "FactoryIndustry", "FactoryAnomalies", "FactorySounds"]
+  "Highwater": ["FactoryParts", "FactoryOutpost", "FactoryIndustry"]
 }

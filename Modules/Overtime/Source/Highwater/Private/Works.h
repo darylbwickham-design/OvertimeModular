@@ -193,6 +193,23 @@ class UHWGrant : public UFGUnlockRecipe
 public:
  void Set(const FPlans& Grants){mRecipes=Grants;}
 };
+// Registration only. The campaign never purchases this custom schematic.
+// Real unlocks stay on their individual milestone, research or workshop steps.
+UCLASS()
+class UHWIndustryCatalogue : public UFGSchematic
+{
+ GENERATED_BODY()
+public:
+ void Bind(const FPlans& Plans)
+ {
+  mType=ESchematicType::EST_Custom;
+  mDisplayName=FText::FromString(TEXT("Overtime production catalogue"));
+  mUnlocks.Reset();
+  auto* Grant=NewObject<UHWGrant>(this);
+  Grant->Set(Plans);
+  mUnlocks.Add(Grant);
+ }
+};
 UCLASS(Abstract)
 class UHWStep : public UFGSchematic
 {
@@ -311,6 +328,8 @@ public:
  // Save actor references, leaving fuel, wires and production to the native factories.
  UPROPERTY(SaveGame) TArray<TObjectPtr<class AFGBuildableGeneratorFuel>> OutpostBurners;
  UPROPERTY(SaveGame) FString LastMessage;
+ UPROPERTY(SaveGame) bool bLandingAnnounced=false;
+ UPROPERTY(SaveGame) bool bKitAnnounced=false;
  AHWLogbook();
  virtual void GetLifetimeReplicatedProps(TArray<FLifetimeProperty>& Out) const override;
  UPROPERTY(Replicated,SaveGame) TArray<FString> DriveOwners;
@@ -344,6 +363,7 @@ class UHighwaterWorld : public UWorldSubsystem
 {
  GENERATED_BODY()
  bool bRecipesPrepared = false;
+ friend class UHighwaterWorldModule;
  bool PrepareProductionRecipes();
  UPROPERTY(Transient) TObjectPtr<UIndustryProducerCompatibility> ConstructorCompatibility;
 public:
@@ -355,6 +375,9 @@ public:
  void OnWorldBeginPlay(UWorld& World) override;
  void Deinitialize() override;
  UFUNCTION() void Purchased(TSubclassOf<UFGSchematic> Step);
+ UFUNCTION() void ActiveMilestoneChanged(TSubclassOf<UFGSchematic> Step);
+ void ReconcileMilestoneRows();
+ FTimerHandle MilestoneRefresh;
  UFUNCTION() void Advanced(UFGGamePhase* Phase,bool Suppressed);
  UFUNCTION() void Completed(bool Suppressed);
  int32 Certificates() const {return Book.IsValid()?Book->Trials:0;}
@@ -467,6 +490,12 @@ private:
  int32 LastInduction=-1;
  bool LandingSpoken=false,KitSpoken=false;
  void Silence();
+ void PollLures();
+ TSet<TWeakObjectPtr<AActor>> ProximitySpeakers;
+ TWeakObjectPtr<AActor> LureSource;
+ FString LureId;
+ double LureStarted=0,LureRetry=0,LureScan=0;
+ int32 LastLure=0;
  int32 CheckRadio();
  void AnimateSite();
  FTimerHandle MeterTimer,KeyTimer,RigTimer;

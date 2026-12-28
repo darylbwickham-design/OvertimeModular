@@ -3,6 +3,7 @@
 #include "IndustryDriveService.h"
 #include "WorksCatalog.h"
 #include "FGRecipeManager.h"
+#include "Registry/ModContentRegistry.h"
 #include "FGInventoryComponent.h"
 #include "Buildables/FGBuildableResourceExtractorBase.h"
 #include "Engine/World.h"
@@ -16,20 +17,20 @@ namespace HWMine
 {
  constexpr const TCHAR* DrillHelp=TEXT("Place on or beside an unlocked ore node, within 7.5 m of its centre. Uses one shared drive. Collect ore by hand. Stops when full. 20 / 40 / 80 per minute by purity.");
  constexpr const TCHAR* GridHelp=TEXT("Snaps to the centre of a free ore node. Rotate to aim the conveyor output. Requires 5 MW. 30 / 60 / 120 per minute by purity.");
- struct FFieldJob {int32 Gate;UClass* Plan;UClass* Ore;const TCHAR* Title;};
+ struct FFieldJob {int32 Gate;UClass* Plan;UClass* Ore;UClass* Product;const TCHAR* Title;};
  static const TArray<FFieldJob>& Jobs()
  {
   static const TArray<FFieldJob> List={
-   {1,UHWDrillSiderite::StaticClass(),UHWPartSiderite::StaticClass(),TEXT("Drill Siderite")},
-   {1,UHWDrillChalcopyrite::StaticClass(),UHWPartChalcopyrite::StaticClass(),TEXT("Drill Chalcopyrite")},
-   {1,UHWDrillMarl::StaticClass(),UHWPartMarl::StaticClass(),TEXT("Drill Chalk")},
-   {9,UHWDrillShale::StaticClass(),UHWPartShale::StaticClass(),TEXT("Drill Bituminous Coal")},
-   {6,UHWDrillQuartzite::StaticClass(),UHWPartQuartzite::StaticClass(),TEXT("Drill Quartzite")},
-   {6,UHWDrillBrimstone::StaticClass(),UHWPartBrimstone::StaticClass(),TEXT("Drill Native Sulfur")},
-   {6,UHWDrillAuriferite::StaticClass(),UHWPartAuriferite::StaticClass(),TEXT("Drill Calaverite")},
-   {6,UHWDrillBreccia::StaticClass(),UHWPartBreccia::StaticClass(),TEXT("Drill Fluorite")},
-   {18,UHWDrillLaterite::StaticClass(),UHWPartLaterite::StaticClass(),TEXT("Drill Laterite")},
-   {22,UHWDrillVeinstone::StaticClass(),UHWPartVeinstone::StaticClass(),TEXT("Drill Uraninite")},
+   {1,UHWDrillSiderite::StaticClass(),UHWPartSiderite::StaticClass(),UFPMaterial_Siderite::StaticClass(),TEXT("Drill Siderite")},
+   {1,UHWDrillChalcopyrite::StaticClass(),UHWPartChalcopyrite::StaticClass(),UFPMaterial_Chalcopyrite::StaticClass(),TEXT("Drill Chalcopyrite")},
+   {1,UHWDrillMarl::StaticClass(),UHWPartMarl::StaticClass(),UFPMaterial_Marl::StaticClass(),TEXT("Drill Chalk")},
+   {9,UHWDrillShale::StaticClass(),UHWPartShale::StaticClass(),UFPMaterial_Shale::StaticClass(),TEXT("Drill Bituminous Coal")},
+   {6,UHWDrillQuartzite::StaticClass(),UHWPartQuartzite::StaticClass(),UFPMaterial_Quartzite::StaticClass(),TEXT("Drill Quartzite")},
+   {6,UHWDrillBrimstone::StaticClass(),UHWPartBrimstone::StaticClass(),UFPMaterial_Brimstone::StaticClass(),TEXT("Drill Native Sulfur")},
+   {6,UHWDrillAuriferite::StaticClass(),UHWPartAuriferite::StaticClass(),UFPMaterial_Auriferite::StaticClass(),TEXT("Drill Calaverite")},
+   {6,UHWDrillBreccia::StaticClass(),UHWPartBreccia::StaticClass(),UFPMaterial_Breccia::StaticClass(),TEXT("Drill Fluorite")},
+   {18,UHWDrillLaterite::StaticClass(),UHWPartLaterite::StaticClass(),UFPMaterial_Laterite::StaticClass(),TEXT("Drill Laterite")},
+   {22,UHWDrillVeinstone::StaticClass(),UHWPartVeinstone::StaticClass(),UFPMaterial_Veinstone::StaticClass(),TEXT("Drill Uraninite")},
   };
   return List;
  }
@@ -47,13 +48,32 @@ namespace HWMine
   GetMutableDefault<UHWBuildFieldDrill>()->Setup(AHWFieldDrill::StaticClass(),TEXT("FieldDrill"),TEXT("Field Drill"),DrillHelp,1,UHWSectionExtraction::StaticClass(),false);
   GetMutableDefault<UHWPlaceFieldDrill>()->Setup(TEXT("Field Drill"),{},{FItemAmount(UHWBuildFieldDrill::StaticClass(),1)},1,Gun);
   GetMutableDefault<UHWBuildGridDrill>()->Setup(AHWGridDrill::StaticClass(),TEXT("GridDrill"),TEXT("Powered Miner"),GridHelp,2,UHWSectionExtraction::StaticClass(),false);
-  GetMutableDefault<UHWPlaceGridDrill>()->Setup(TEXT("Powered Miner"),{{UHWPartSheet::StaticClass(),6},{UHWPartRivets::StaticClass(),12},{UHWProductWire::StaticClass(),8}},{{UHWBuildGridDrill::StaticClass(),1}},1,Gun);
+  GetMutableDefault<UHWPlaceGridDrill>()->Setup(TEXT("Powered Miner"),{{UFPMaterial_Sheet::StaticClass(),6},{UFPMaterial_Rivets::StaticClass(),12},{UFPProduct_Wire::StaticClass(),8}},{{UHWBuildGridDrill::StaticClass(),1}},1,Gun);
   for(const auto& Entry:Jobs())
-   Entry.Plan->GetDefaultObject<UHWPlan>()->Setup(Entry.Title,{},{FItemAmount(Entry.Ore,1)},1.5f,AHWFieldDrill::StaticClass(),nullptr,AHWGridDrill::StaticClass());
+   Entry.Plan->GetDefaultObject<UHWPlan>()->Setup(Entry.Title,{},{FItemAmount(Entry.Product,1)},1.5f,AHWFieldDrill::StaticClass(),nullptr,AHWGridDrill::StaticClass());
   return true;
  }
 }
 bool HWPrepareDrillRecipes() { return HWMine::PrepareDrill(); }
+
+void HWRegisterDrillRecipes(UModContentRegistry* Registry)
+{
+ for(const auto& Job:HWMine::Jobs())Registry->RegisterRecipe(TEXT("Highwater"),Job.Plan);
+ Registry->RegisterRecipe(TEXT("Highwater"),UHWPlaceFieldDrill::StaticClass());
+ Registry->RegisterRecipe(TEXT("Highwater"),UHWPlaceGridDrill::StaticClass());
+}
+
+UClass* HWInventoryOre(UClass* Deposit)
+{
+ for(const auto& Job:HWMine::Jobs())if(Job.Ore==Deposit)return Job.Product;
+ return nullptr;
+}
+
+UClass* AHWMineHeadBase::DepositForProduct(UClass* Product) const
+{
+ for(const auto& Job:HWMine::Jobs())if(Job.Product==Product)return Job.Ore;
+ return Product;
+}
 
 // Highwater decides which ore jobs the player's training has unlocked.
 static AIndustryMineMachine::FOreRecipes HWAvailableOres(UWorld* World)
@@ -80,11 +100,8 @@ bool HWDrillSite(UWorld* W,FVector At,bool Portable){
 }
 void HWFilterDrillRecipes(const AFGBuildableManufacturer* Machine,FPlans& Recipes)
 {
- // Compact drills derive their product from the assigned deposit.
- // The configuration UI cannot switch the drill to a nearby seam.
  if (const auto* Drill = Cast<AHWCompactDrill>(Machine)){
-  const auto Assigned = Drill->GetCurrentRecipe();
-  Recipes.RemoveAll([Assigned](const auto& Plan){ return Plan != Assigned; });
+  Recipes=HWLocalOres(Drill->GetWorld(),Drill->GetActorLocation(),Drill->IsA<AHWFieldDrill>(),Drill->BoundOreNode());
  }
 }
 void AHWCompactDrill::DetectOre()
@@ -134,7 +151,8 @@ void HWAuditFieldResources(FJsonObject& Data)
  TArray<TSharedPtr<FJsonValue>> Nodes;
  for(const auto& Job:HWMine::Jobs()){
   auto Row=MakeShared<FJsonObject>();
-  Row->SetStringField(TEXT("item"),Job.Ore->GetPathName());
+  Row->SetStringField(TEXT("node"),Job.Ore->GetPathName());
+  Row->SetStringField(TEXT("item"),Job.Product->GetPathName());
   Row->SetStringField(TEXT("recipe"),Job.Plan->GetPathName());
   Row->SetNumberField(TEXT("guide"),Job.Gate);
   Row->SetNumberField(TEXT("lesson"),HWMine::LessonGate(Job));

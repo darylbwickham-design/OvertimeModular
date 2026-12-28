@@ -31,8 +31,8 @@ void UHighwaterWorld::Sample()
  if(!Book->BoundPlan.Matches(ActivePlan))return;
  AHWFieldStand::Reconcile(W);
  FHWSample Now;
- const TSubclassOf<UFGItemDescriptor> Monitored[]={UHWPartCrush::StaticClass(), UHWPartKilngas::StaticClass(),
-  UHWPartWornDie::StaticClass(), UHWPartEmptyTray::StaticClass(), UHWPartFilterFrame::StaticClass(), UHWPartSpentCell::StaticClass()};
+ const TSubclassOf<UFGItemDescriptor> Monitored[]={UFPMaterial_Crush::StaticClass(), UFPMaterial_Kilngas::StaticClass(),
+  UFPMaterial_WornDie::StaticClass(), UFPMaterial_EmptyTray::StaticClass(), UFPMaterial_FilterFrame::StaticClass(), UFPMaterial_SpentCell::StaticClass()};
  for(TActorIterator<AIndustryMachine> It(W);It;++It)
  {
   for(int32 J=0;J<UE_ARRAY_COUNT(Monitored);++J)Now.Output[J]+=It->ReadOutputCount(Monitored[J]);

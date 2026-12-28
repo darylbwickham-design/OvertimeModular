@@ -13,6 +13,7 @@ public:
  EIndustryFrame MachineFrame() const override;
 protected:
  TSubclassOf<AFGFactoryHologram> PreviewClass() const override;
+ UClass* DepositForProduct(UClass* Product) const override;
 };
 // Dry rigs share the auger and local ore discovery. Only the powered
 // model leases a seam and has a conveyor connector.

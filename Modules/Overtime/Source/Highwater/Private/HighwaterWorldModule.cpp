@@ -1,6 +1,12 @@
 #include "HighwaterWorldModule.h"
 
 #include "CampaignStartup.h"
+#include "Discovery/AnomalyDiscovery.h"
+#include "IndustryProviderRegistry.h"
+#include "OutpostProviderRegistry.h"
+#include "OutpostProfile.h"
+#include "Registry/ModContentRegistry.h"
+#include "WorksCatalog.h"
 #include "FactorySettings.h"
 #include "EngineUtils.h"
 #include "Misc/PackageName.h"
@@ -199,8 +205,8 @@ FFactoryProvider HWMakeCampaignProvider(FName Plugin)
 {
     auto Provider=UFactoryWorldPlan::NativeProvider(Plugin,TEXT("Highwater.Campaign"));
     Provider.Campaign=TEXT("Highwater");
-    for(FName Capability:{FName(TEXT("FactoryOutpost.Sites")),FName(TEXT("FactoryIndustry.Production")),
-        FName(TEXT("FactoryAnomalies.Discoveries")),FName(TEXT("FactorySounds.Cues"))})
+    Provider.Pack.ContentRevision=2;
+    for(FName Capability:{FName(TEXT("FactoryOutpost.Sites")),FName(TEXT("FactoryIndustry.Production"))})
         Provider.Pack.Requirements.AddDefaulted_GetRef().Id=Capability;
     FName Previous;
     const auto Add=[&](FName Id) -> FFactoryDefinition&
@@ -218,11 +224,22 @@ FFactoryProvider HWMakeCampaignProvider(FName Plugin)
     }
     auto& Rule=Add(TEXT("Highwater.Campaign.Rules"));
     Rule.Handler=Activation;
-    Rule.StructuralRevision=HWKeepConstructor()?2:1;
+    Rule.StructuralRevision=HWKeepConstructor()?4:3;
     Rule.Target=TEXT("FactoryOutpost.Sites");
     Rule.Field=TEXT("CampaignRecipeProvider");
     return Provider;
 }
+
+UHighwaterWorldModule::UHighwaterWorldModule()
+{
+    bRootModule=true;
+    ModSubsystems.Add(AAnomalyDiscoveryState::StaticClass());
+    mChatCommands.Add(AAnomalySettingsCommand::StaticClass());
+}
+
+UOutpostProfile* HWCampaignHardware(UObject* Outer);
+bool HWRegisterIndustry(UGameWorldModule* Owner,FString& Error);
+void HWRegisterDrillRecipes(UModContentRegistry* Registry);
 
 void UHighwaterWorldModule::DispatchLifecycleEvent(ELifecyclePhase Phase)
 {
@@ -237,7 +254,33 @@ void UHighwaterWorldModule::DispatchLifecycleEvent(ELifecyclePhase Phase)
                 TEXT("Use the native Constructor with the Highwater production routes in a matching startup profile."),
                 TEXT("Highwater.Startup"), TEXT("KeepConstructor"), false));
         auto Provider=HWMakeCampaignProvider(GetOwnerModReference());
-        Coordinator->RegisterProvider(Provider,Error);
+        if(HWCampaignEnabled()){
+            auto* Campaign=World->GetSubsystem<UHighwaterWorld>();
+            auto* Outpost=World->GetSubsystem<UOutpostProviderRegistry>();
+            auto* Content=UModContentRegistry::Get(World);
+            if(!Campaign||!Content||!Outpost||!Campaign->PrepareProductionRecipes()){
+                Error=TEXT("Missing Overtime campaign registry or production definitions");
+            }else{
+                auto* Site=NewObject<UOutpostProfileAsset>(this,NAME_None,RF_Transient);
+                Site->Plugin=GetOwnerModReference();
+                Site->ProviderId=TEXT("Highwater.Outpost");
+                Site->ProfileId=TEXT("Highwater.Hardware.821");
+                Site->Campaign=TEXT("Highwater");
+                Site->Track=TEXT("Highwater.Guide");
+                Site->CombinedSite=true;
+                Site->HubControl=Site->RiftControl=EOutpostControl::Provider;
+                Site->Building=HWCampaignHardware(Site);
+                Site->ContentRevision=Site->Building->DefinitionVersion;
+                if(Outpost->RegisterProfile(this,Site,Error)&&HWRegisterIndustry(this,Error)){
+                    auto& Rules=Provider.Definitions.Last();
+                    Rules.Requires.Add(TEXT("FactoryIndustry.Resolve"));
+                    Rules.Requires.Add(TEXT("Highwater.Hardware.821.OutpostBinding"));
+                    Content->RegisterRecipe(TEXT("Highwater"),UHWPlaceOutpost::StaticClass());
+                    HWRegisterDrillRecipes(Content);
+                }else if(Error.IsEmpty())Error=TEXT("Campaign hardware profile registration failed");
+            }
+        }
+        if(Error.IsEmpty())Coordinator->RegisterProvider(Provider,Error);
         if (Error.IsEmpty())
         {
             const TWeakObjectPtr<UWorld> Weak(World);

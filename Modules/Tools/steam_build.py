@@ -11,7 +11,7 @@ import subprocess
 import zipfile
 
 MODULAR = Path(__file__).resolve().parents[2]
-SDK = MODULAR.parent / "tmp/FitSDK"
+SDK = MODULAR / ".stage/sdk"
 ENGINE = Path("D:/UECSS87/Engine")
 PROJECT = SDK / "FactoryGame.uproject"
 BIN = ENGINE / "Binaries/Win64"
@@ -28,7 +28,7 @@ EDITOR_FLAGS = ["-Unattended", "-NullRHI", "-NoSplash", "-NoSound", "-NoCrashDia
 
 
 def editor_flags(module):
-    if module != "FactorySounds":
+    if module != "Highwater":
         return EDITOR_FLAGS
     return [flag for flag in EDITOR_FLAGS if flag != "-NoSound"] + ["-AllowCommandletAudio"]
 
@@ -169,7 +169,7 @@ def cook(owner, stage):
     log = stage / "cook-editor.log"
     if sandbox.exists():
         raise ValueError(f"Use a new cook sandbox or clear the failed private cook: {sandbox}")
-    prepare_industry_intakes(owner, stage)
+    # The pinned provider includes its authored grid. Never regenerate during packaging.
     run([BIN / "UnrealEditor-Cmd.exe", PROJECT, "-run=cook", "-targetplatform=Windows",
          f"-DLCName={module}", "-BasedOnReleaseVersion=SMLNonExistentBasedOnReleaseVersion",
          "-AllowUncookedAssetReferences", "-errorOnEngineContentUse", f"-CookDir={owner / 'Content'}",
@@ -260,7 +260,7 @@ def package(owner, stage, cooked_paths):
         raise ValueError("Wrong game build or SML compatibility range")
     built = load_json(stage / "build.json")
     dll = owner / "Binaries/Win64" / built["dll"]["name"]
-    source = MODULAR / "Modules" / ("Overtime" if module == "Highwater" else module)
+    source = MODULAR / "Modules/Overtime" if module == "Highwater" else MODULAR / ".stage/inputs" / module
     if (built["sources"] != source_hashes(owner) or built["sources"] != source_hashes(source)
             or built["dll"]["sha256"] != sha256(dll)
             or (source / descriptor.name).read_bytes() != descriptor.read_bytes()):

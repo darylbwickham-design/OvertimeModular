@@ -7,26 +7,16 @@
   {
     "Name": "FactoryOutpost",
     "Enabled": true,
-    "SemVersion": "^0.11.4"
+    "SemVersion": "0.11.4"
   },
   {
     "Name": "FactoryParts",
     "Enabled": true,
-    "SemVersion": "^0.4.1"
+    "SemVersion": "0.4.1"
   },
   {
     "Name": "FactoryIndustry",
     "Enabled": true,
-    "SemVersion": "^0.4.1"
-  },
-  {
-    "Name": "FactoryAnomalies",
-    "Enabled": true,
-    "SemVersion": "^0.4.1"
-  },
-  {
-    "Name": "FactorySounds",
-    "Enabled": true,
-    "SemVersion": "^0.4.1"
+    "SemVersion": "0.4.5"
   }
 ]

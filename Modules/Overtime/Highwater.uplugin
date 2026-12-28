@@ -1,8 +1,8 @@
 {
   "FileVersion": 3,
-  "Version": 30,
-  "VersionName": "8.7.13-dev",
-  "SemVersion": "8.7.13",
+  "Version": 31,
+  "VersionName": "8.7.14-dev",
+  "SemVersion": "8.7.14",
   "GameVersion": ">=588266 <588267",
   "FriendlyName": "Overtime",
   "CreatedBy": "LumiCon",
@@ -40,27 +40,17 @@
     {
       "Name": "FactoryOutpost",
       "Enabled": true,
-      "SemVersion": "^0.11.4"
+      "SemVersion": "0.11.4"
     },
     {
       "Name": "FactoryParts",
       "Enabled": true,
-      "SemVersion": "^0.4.1"
+      "SemVersion": "0.4.1"
     },
     {
       "Name": "FactoryIndustry",
       "Enabled": true,
-      "SemVersion": "^0.4.4"
-    },
-    {
-      "Name": "FactoryAnomalies",
-      "Enabled": true,
-      "SemVersion": "^0.4.1"
-    },
-    {
-      "Name": "FactorySounds",
-      "Enabled": true,
-      "SemVersion": "^0.4.1"
+      "SemVersion": "0.4.5"
     }
   ]
 }

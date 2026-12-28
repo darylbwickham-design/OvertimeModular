@@ -1,6 +1,8 @@
 #include "Works.h"
 #include "RopeBase.h"
 #include "Audio.h"
+#include "AkComponent.h"
+#include "FGItemPickup.h"
 #include "AkAudioEvent.h"
 #include "Components/AudioComponent.h"
 #include "Engine/World.h"
@@ -8,7 +10,7 @@
 #include "FGLocalSettings.h"
 #include "FGOptionInterface.h"
 #include "FGPlayerController.h"
-#include "FactorySoundPlayback.h"
+#include "Audio/FactorySoundPlayback.h"
 #include "FGGamePhase.h"
 #include "FGGamePhaseManager.h"
 #include "Interfaces/IPluginManager.h"
@@ -20,24 +22,36 @@
 
 namespace HWSpeech
 {
- struct FLine{const TCHAR* Name;const TCHAR* Caption;float Duration;};
+ struct FLine{const TCHAR* Name;const TCHAR* Caption;float Duration;float Start=0;float End=0;};
  const FLine Table[]={
  #include "WorksVoice.inl"
  #include "ExpeditionVoice.inl"
+ #include "ArtefactVoice.inl"
  };
  const FLine* Find(const FString& Key)
  {
   for(auto& Line:Table)if(Key==Line.Name)return &Line;
   return nullptr;
  }
+ // Player comparison with the vanilla dialogue mix, +3 dB over RC2.
+ constexpr float VoiceTrim=1.70f*1.41253754f;
+ // Only round off the highest peaks. Leave room for both sliders at 100%.
+ static int16 LimitVoicePeak(int16 Sample)
+ {
+  const int32 Magnitude=Sample<0?-int32(Sample):int32(Sample);
+  constexpr int32 Knee=11500,Room=1800;
+  static_assert((Knee+Room)*VoiceTrim<32767.f);
+  if(Magnitude<=Knee)return Sample;
+  const int32 Excess=Magnitude-Knee;
+  const int32 Limited=Knee+Room*Excess/(Room+Excess);
+  return int16(Sample<0?-Limited:Limited);
+ }
  float Volume()
  {
   auto Settings=UFGGameUserSettings::GetOptionInterface();
-  // Matched to the landing VO through the game mixer. Preserve a true zero.
-  constexpr float Trim=1.70f;
-  if(!Settings)return Trim;
+  if(!Settings)return VoiceTrim;
   auto Value=[&Settings](const TCHAR* Key){return FMath::Clamp(Settings->GetOptionValueTyped<float>(Key,1.f),0.f,1.f);};
-  return Trim*Value(TEXT("RTPC.Menu_Volume_Master"))*Value(TEXT("RTPC.Menu_Volume_Dialogue"));
+  return VoiceTrim*Value(TEXT("RTPC.Menu_Volume_Master"))*Value(TEXT("RTPC.Menu_Volume_Dialogue"));
  }
  USoundWaveProcedural* Read(const FLine& Line)
  {
@@ -57,9 +71,13 @@ namespace HWSpeech
   const float Seconds=Info.SampleDataSize/48000.f;
   const float Tail=Seconds-Line.Duration;
   if(FMath::Abs(Tail)>.005f&&FMath::Abs(Tail-1.f)>.005f)return nullptr;
+  TArray<int16> Samples;
+  Samples.SetNumUninitialized(Info.SampleDataSize/sizeof(int16));
+  FMemory::Memcpy(Samples.GetData(),Info.SampleDataStart,Info.SampleDataSize);
+  if(!Line.End)for(auto& Sample:Samples)Sample=LimitVoicePeak(Sample);
   auto* Wave=NewObject<USoundWaveProcedural>(GetTransientPackage(),NAME_None,RF_Transient);
   Wave->SetSampleRate(24000);Wave->NumChannels=1;Wave->Duration=Seconds;
-  Wave->QueueAudio(Info.SampleDataStart,Info.SampleDataSize);
+  Wave->QueueAudio(reinterpret_cast<const uint8*>(Samples.GetData()),Info.SampleDataSize);
   return Wave;
  }
 }
@@ -98,18 +116,20 @@ void UHighwaterWorld::Completed(bool Suppressed)
 }
 void UHighwaterWorld::Silence()
 {
+ LureSource.Reset();LureId.Reset();
  if(IsValid(Radio))Radio->Stop();
  Radio=nullptr;bInterrupted=false;Notice.Reset();NoticeEnds=0;
 }
 void UHighwaterWorld::Dispatch()
 {
- if(Notice.IsEmpty()&&Inbox.IsEmpty())return;
+ if(!LureId.IsEmpty()&&!Inbox.IsEmpty())Silence();
+ if(!LureId.IsEmpty()||(Notice.IsEmpty()&&Inbox.IsEmpty()))return;
  if(UFGLocalSettings::Get()->mNoNarrativeMessages){Silence();Inbox.Reset();return;}
  auto* W=GetWorld();
  auto* Controller=Cast<AFGPlayerController>(W->GetFirstPlayerController());
  auto* UI=Controller?Controller->GetGameUI():nullptr;
  double Clock=W->GetTimeSeconds();
- if(UI&&(UI->GetActiveAudioMessage()||!UI->mMessageQueue.IsEmpty()))
+ if(UI&&(UI->GetActiveAudioMessage()||UI->mPendingInterruptMessage||!UI->mMessageQueue.IsEmpty()))
  {
   if(!bInterrupted&&!Notice.IsEmpty())
   {
@@ -125,10 +145,16 @@ void UHighwaterWorld::Dispatch()
  if(IsValid(Radio))Radio->SetVolumeMultiplier(HWSpeech::Volume());
  if(NoticeEnds>Clock)return;
  Silence();
- if(Inbox.IsEmpty()||!Controller||Controller->bShowMouseCursor)return;
+ if(Inbox.IsEmpty()||!IsValid(Controller))return;
+ if(Controller->bShowMouseCursor&&(Inbox[0]!=TEXT("Exp34")||UGameplayStatics::IsGamePaused(W)))return;
+ if((Inbox[0]==TEXT("Exp33")||Inbox[0]==TEXT("Exp34"))&&(!UI||Controller->IsPlayingIntroSequence()))return;
  const FString Cue=Inbox[0];Inbox.RemoveAt(0);
  auto* Script=HWSpeech::Find(Cue);if(!Script)return;
- if(Book.IsValid())Book->LastMessage=Cue;
+ if(Book.IsValid()){
+  Book->LastMessage=Cue;
+  if(Cue==TEXT("Exp33"))Book->bLandingAnnounced=true;
+  if(Cue==TEXT("Exp34"))Book->bKitAnnounced=true;
+ }
  Notice=TEXT("ADA   /   HIGHWATER\n")+FString(Script->Caption);
  NoticeDuration=Script->Duration+.55;
  NoticeEnds=Clock+NoticeDuration;
@@ -142,9 +168,69 @@ void UHighwaterWorld::Dispatch()
    UE_LOG(LogHighwater,Display,TEXT("ADA playback %s gain=%.2f"),*Cue,HWSpeech::Volume());}
  }else UE_LOG(LogHighwater,Warning,TEXT("Missing or invalid ADA recording %s"),*Cue);
 }
+void UHighwaterWorld::PollLures()
+{
+ auto* W=GetWorld();
+ auto* PC=Cast<AFGPlayerController>(W->GetFirstPlayerController());
+ if(!PC||!PC->IsLocalController()||!PC->GetPawn()||W->bIsTearingDown)return;
+ const double Now=W->GetTimeSeconds();
+ auto* UI=PC->GetGameUI();
+ auto* Playback=W->GetSubsystem<UFactorySoundPlayback>();
+ const bool bVoiceBusy=!IsValid(UI)||UI->GetActiveAudioMessage()||UI->mPendingInterruptMessage||
+    !UI->mMessageQueue.IsEmpty()||!Inbox.IsEmpty()||PC->IsPlayingIntroSequence()||
+    UFGLocalSettings::Get()->mNoNarrativeMessages||!Playback||Playback->VoiceMuted();
+ const auto Position=PC->GetPawn()->GetActorLocation();
+ const auto Near=[&](AFGItemPickup* Item){
+  return IsValid(Item)&&Item->GetWorld()==W&&!Item->IsActorBeingDestroyed()&&!Item->IsPickedUp()&&
+      FVector::DistSquared(Item->GetActorLocation(),Position)<=FMath::Square(5000.);
+ };
+ // WAT owns the trigger and repeat cadence. No history or progression writes.
+ if(!LureId.IsEmpty()){
+  const auto* Script=HWSpeech::Find(LureId);
+  const double LureElapsed=Now-LureStarted;
+  if(bVoiceBusy||!Near(Cast<AFGItemPickup>(LureSource.Get()))||!Script||LureElapsed>=Script->Duration||!IsValid(Radio)){
+   Silence();
+  }else{
+   Radio->SetVolumeMultiplier(HWSpeech::Volume()/1.41253754f);
+   if(Playback->ShowCaptions()&&LureElapsed>=Script->Start&&LureElapsed<Script->End){
+    Notice=TEXT("ADA\n")+FString(Script->Caption);
+    NoticeEnds=LureStarted+Script->End;
+    NoticeDuration=Script->End-Script->Start;
+   }else Notice.Reset();
+  }
+ }
+ if(Now<LureScan)return;
+ LureScan=Now+.1;
+ for(auto It=ProximitySpeakers.CreateIterator();It;++It){
+  auto* Item=Cast<AFGItemPickup>((*It).Get());
+  if(!Item||Item->GetWorld()!=W){It.RemoveCurrent();continue;}
+  if(!Near(Item))continue;
+  auto* Field=FindFProperty<FObjectPropertyBase>(Item->GetClass(),TEXT("m_MercerSphereVO"));
+  auto* Voice=Field?Cast<UAkComponent>(Field->GetObjectPropertyValue_InContainer(Item)):nullptr;
+  if(!IsValid(Voice)||Voice->GetWorld()!=W||!Voice->IsRegistered()||!Voice->HasActiveEvents())continue;
+  auto* Loop=FindFProperty<FObjectPropertyBase>(Item->GetClass(),TEXT("m_WeirdAlienLoop"));
+  if(!Loop||Loop->GetObjectPropertyValue_InContainer(Item)==Voice)continue;
+  if(bVoiceBusy||Now<LureRetry||!LureId.IsEmpty()||!Notice.IsEmpty()||IsValid(Radio)){Voice->Stop();continue;}
+  // No saved Survey Control photograph receipt exists, so 09 stays reserved.
+  constexpr int32 Choices[]={1,2,3,4,5,6,7,8,10};
+  int32 Pick;
+  do{Pick=Choices[FMath::RandHelper(UE_ARRAY_COUNT(Choices))];}while(Pick==LastLure);
+  const FString Key=FString::Printf(TEXT("Artefact%02d"),Pick);
+  const auto* Script=HWSpeech::Find(Key);
+  auto* Wave=Script?HWSpeech::Read(*Script):nullptr;
+  if(!Wave)continue;
+  Radio=Playback->CreateLocalVoice(PC,Wave,HWSpeech::Volume()/1.41253754f);
+  if(!Radio)continue;
+  Voice->Stop();
+  LureId=Key;LureSource=Item;LureStarted=Now;LastLure=Pick;
+  LureRetry=Now+Wave->Duration+1.;
+  Radio->Play();
+ }
+}
 void UHighwaterWorld::PollKeys()
 {
  auto* PC=GetWorld()->GetFirstPlayerController();if(!PC||!PC->IsLocalController())return;
+ PollLures();
  HWRope::Poll(PC);
  PollSite(PC);
  PollWorkshop(PC);

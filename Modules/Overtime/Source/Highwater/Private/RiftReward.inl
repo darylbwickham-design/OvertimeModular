@@ -162,7 +162,7 @@ static void HWRebuildRewards()
   auto* CDO=Scanner->GetDefaultObject<UFGRecipe>();
   if(auto* Ingredients=FindFProperty<FArrayProperty>(Scanner,TEXT("mIngredients"))){
    if(!SurveyPlan.IsValid()){SurveyPlan=CDO;SurveyCost=CDO->GetIngredients();}
-   *Ingredients->ContainerPtrToValuePtr<FBill>(CDO)={{UHWPartSheet::StaticClass(),2},{UHWPartRivets::StaticClass(),6},{UHWProductWire::StaticClass(),12}};
+   *Ingredients->ContainerPtrToValuePtr<FBill>(CDO)={{UFPMaterial_Sheet::StaticClass(),2},{UFPMaterial_Rivets::StaticClass(),6},{UFPProduct_Wire::StaticClass(),12}};
   }
  }
  if(auto* Unlock=LoadClass<UFGUnlockScannableObject>(nullptr,TEXT("/Game/FactoryGame/Unlocks/BP_UnlockScannableObject.BP_UnlockScannableObject_C"))){

@@ -1,5 +1,9 @@
 #include "Works.h"
 #include "CampaignStartup.h"
+#include "UI/Message/FGMessageSender.h"
+#include "FGPlayerController.h"
+extern void HWEndPodPresentation(UWorld*,int32);
+#include "Discovery/AnomalyDiscovery.h"
 #include "CampaignArt.h"
 #include "OutpostCampaignSite.h"
 #include "OutpostProfileLibrary.h"
@@ -15,6 +19,7 @@
 #include "FGOnboardingStep.h"
 #include "FGStartingPod.h"
 #include "FGInventoryComponent.h"
+#include "Resources/FGResourceNode.h"
 #include "FGCharacterPlayer.h"
 #include "FGItemPickup_Spawnable.h"
 #include "EngineUtils.h"
@@ -49,6 +54,7 @@
 #include "Misc/Parse.h"
 
 DEFINE_LOG_CATEGORY(LogHighwater);
+UClass* HWInventoryOre(UClass* Deposit);
 // Our descriptors are native classes, so a scan of Blueprint asset tags alone
 // misses them. Supply the full list before either conveyor lookup is built.
 class FHighwaterModule final : public FDefaultModuleImpl
@@ -57,6 +63,27 @@ class FHighwaterModule final : public FDefaultModuleImpl
  bool AliasesRegistered=false;
  FDelegateHandle BeltHandle;
  FDelegateHandle MessageHandle;
+ FDelegateHandle PodExitHandle;
+ FDelegateHandle HandMining;
+ static void MineByHand(TCallScope<void(*)(AFGResourceNode*,AFGCharacterPlayer*,int32)>& Scope,
+                       AFGResourceNode* Node,AFGCharacterPlayer* Player,int32 Amount)
+ {
+  if(!IsValid(Player)||!Player->HasAuthority()||!IsValid(Node)||!Node->GetWorld()||
+     !Node->GetWorld()->GetSubsystem<UHighwaterWorld>())return;
+  auto* Deposit=Node->GetResourceClass().Get();
+  auto* Product=HWInventoryOre(Deposit);
+  auto* Bag=Player->GetInventory();
+  if(!Product||!IsValid(Bag))return;
+  const int32 Before=Bag->GetNumItems(Deposit);
+  Scope(Node,Player,Amount);
+  if(!IsValid(Bag))return;
+  // Preserve native depletion, mining speed, inventory limits and pickup effects.
+  const int32 Received=Bag->GetNumItems(Deposit)-Before;
+  if(Received<=0)return;
+  Bag->Remove(Deposit,Received);
+  const int32 Added=Bag->AddStack(FInventoryStack(Received,Product),true);
+  if(Added<Received)Bag->AddStack(FInventoryStack(Received-Added,Deposit),true);
+ }
  FDelegateHandle DrillHandle;
  FDelegateHandle ConstructHandle;
 
@@ -86,33 +113,71 @@ class FHighwaterModule final : public FDefaultModuleImpl
   UE_LOG(LogHighwater, Warning, TEXT("Skipped construction because its hologram is missing or being destroyed"));
   Scope.Cancel();
  }
+ static void OnPodExit(AFGStartingPod* Pod)
+ {
+  auto* World=IsValid(Pod)?Pod->GetWorld():nullptr;
+  if(!World||World->bIsTearingDown||World->GetNetMode()==NM_DedicatedServer)return;
+  auto* Owner=Pod->GetOwnerPlayer();
+  if(!IsValid(Owner)||!Owner->IsLocallyControlled())return;
+  // CL 588266 starts the congratulations about 22.5 seconds after this cue.
+  // Keep the exit sound effects, then fade the cinematic before its final VO.
+  // Use game time and drop the callback on a skipped intro, teardown or travel.
+  FTimerHandle Fade;
+  World->GetTimerManager().SetTimer(Fade,FTimerDelegate::CreateWeakLambda(Pod,[Pod](){
+   auto* W=Pod->GetWorld();
+   if(!W||W->bIsTearingDown||Pod->IsActorBeingDestroyed()||!Pod->IsIntroSequencePlaying())return;
+   auto* Player=Pod->GetOwnerPlayer();
+   if(IsValid(Player)&&Player->IsLocallyControlled())HWEndPodPresentation(W,300);
+  }),20.5f,false);
+ }
+ // Vanilla can store the speaker on the message, the legacy subtitles or
+ // the individual dialogue lines. Overtime uses ADA's sender too.
+ static bool ReplaceVanillaVoice(const UFGMessage* Msg)
+ {
+  if(!IsValid(Msg))return false;
+  const FString Path=Msg->GetPathName();
+  if(!Path.StartsWith(TEXT("/Game/FactoryGame/"))||
+     Path.Contains(TEXT("/Narrative/IntroSequence/"))||Path.Contains(TEXT("/Narrative/OutroSequence/")))return false;
+  bool Target=false,Other=false;
+  auto Speaker=[&](const FString& Name){
+   if(Name.IsEmpty())return;
+   if(Name==TEXT("Sender_ADA_C")||Name==TEXT("Sender_ADA_Ficsmas_C")||
+      Name==TEXT("Sender_ADA_Pelevator_C")||Name==TEXT("Sender_Aliens_C"))Target=true;
+   else Other=true;
+  };
+  Speaker(Msg->mSenderClass.ToSoftObjectPath().GetAssetName());
+  auto ReadSenders=[&](const auto& Lines){
+   for(const auto& Line:Lines)if(auto* Sender=Line.SenderClass.Get())Speaker(Sender->GetName());
+  };
+  ReadSenders(Msg->mSubtitles);
+  for(const auto& Dialogue:Msg->mDialogueData)ReadSenders(Dialogue.MessageSubtitles);
+  if(Other)return false;
+  // Older game messages sometimes specify only an audio event.
+  return Target||Path.Contains(TEXT("/Narrative/Onboarding/"))||Path.Contains(TEXT("/Narrative/Alien/"))||
+         (Path.Contains(TEXT("/Narrative/"))&&!Msg->mAudioEvent.IsNull());
+ }
  static void FilterMessages(TCallScope<void(*)(UFGGameUI*,const TArray<UFGMessage*>&)>& Scope,UFGGameUI* UI,const TArray<UFGMessage*>& Messages)
  {
-  const auto* Plan=UI&&UI->GetWorld()?UI->GetWorld()->GetSubsystem<UFactoryWorldPlan>():nullptr;
-  if(!Plan||!Plan->HasApplied()||Plan->GetPlan()->Stamp.Campaign!=TEXT("Highwater"))return;
-  TArray<UFGMessage*> Keep;
-  for(auto* Msg:Messages){
-   if(Msg&&Msg->GetPathName().StartsWith(TEXT("/Game/FactoryGame/"))&&
-     (Msg->GetPathName().Contains(TEXT("/Narrative/Onboarding/"))||Msg->mSenderClass.ToString().Contains(TEXT("ADA"))||(Msg->mSenderClass.IsNull()&&!Msg->mAudioEvent.IsNull()))){
-    // The tutorial waits for this particular message to finish before it
-    // enables dismantling. Defer the normal UI notification until the
-    // story subsystem has finished delivering the current batch.
-    UWorld* World=UI?UI->GetWorld():nullptr;
-    auto* Intro=World?AFGTutorialIntroManager::Get(World):nullptr;
-    if(Intro&&!Intro->GetIsTutorialCompleted()){
-     auto* Landing=FindFProperty<FObjectPropertyBase>(Intro->GetClass(),TEXT("mLandingOnboardingMessage"));
-     if(Landing&&Landing->GetObjectPropertyValue_InContainer(Intro)==Msg){
-      UE_LOG(LogHighwater,Display,TEXT("Outpost landing: muted %s, forwarding completion"),*Msg->GetName());
-      World->GetTimerManager().SetTimerForNextTick(FTimerDelegate::CreateWeakLambda(UI,[UI,Pending=TWeakObjectPtr<UFGMessage>(Msg)](){
-       if(auto* Notice=Pending.Get())UI->mOnMessageFinishedDelegate.Broadcast(Notice);
-      }));
-     }
-    }
-    continue;
+  auto* World=IsValid(UI)?UI->GetWorld():nullptr;
+  if(!World||World->bIsTearingDown||World->GetMapName().Contains(TEXT("Menu")))return;
+  auto Keep=Messages;
+  if(!Keep.RemoveAll([](UFGMessage* Msg){return ReplaceVanillaVoice(Msg);}))return;
+  UE_LOG(LogHighwater,Display,TEXT("Overtime radio: suppressed %d vanilla messages, retained %d"),Messages.Num()-Keep.Num(),Keep.Num());
+  // Only landing needs a synthetic finish. Filtering continues in skipped,
+  // completed and reloaded worlds, independently of the tutorial manager.
+  auto* Intro=AFGTutorialIntroManager::Get(World);
+  if(IsValid(Intro)&&!Intro->ShouldSkipOnboarding()&&!Intro->GetIsTutorialCompleted()){
+   const auto* Field=FindFProperty<FObjectPropertyBase>(Intro->GetClass(),TEXT("mLandingOnboardingMessage"));
+   auto* Landing=Field?Cast<UFGMessage>(Field->GetObjectPropertyValue_InContainer(Intro)):nullptr;
+   if(Landing&&Messages.Contains(Landing)&&!Keep.Contains(Landing)){
+    UE_LOG(LogHighwater,Display,TEXT("Outpost landing: replacing %s, retained %d messages"),*Landing->GetName(),Keep.Num());
+    World->GetTimerManager().SetTimerForNextTick(FTimerDelegate::CreateWeakLambda(UI,[UI,Pending=TWeakObjectPtr<UFGMessage>(Landing)](){
+     if(auto* W=UI->GetWorld();W&&!W->bIsTearingDown&&Pending.IsValid())
+      UI->mOnMessageFinishedDelegate.Broadcast(Pending.Get());
+    }));
    }
-   Keep.Add(Msg);
   }
-  if(Keep.Num()!=Messages.Num()){if(Keep.IsEmpty())Scope.Cancel();else Scope(UI,Keep);}
+  if(Keep.IsEmpty())Scope.Cancel();else Scope(UI,Keep);
  }
  static UWorld* PickupWorld(AFGItemPickup* Drop)
  {
@@ -130,7 +195,8 @@ class FHighwaterModule final : public FDefaultModuleImpl
    const bool Loose=Drop->IsA<AFGItemPickup_Spawnable>();
    UClass* Kind=Drop->GetPickupItemClass().Get();
    if(!Loose&&(!Kind||(!Kind->GetPathName().StartsWith(TEXT("/Game/FactoryGame/Resource/Parts/"))&&
-      Kind->GetOutermost()!=UHWStock::StaticClass()->GetOutermost())))return;
+      Kind->GetOutermost()!=UHWStock::StaticClass()->GetOutermost()&&
+      Kind->GetOutermost()!=UFPMaterial_Gear::StaticClass()->GetOutermost())))return;
    // Crash-site loot can be a placed pickup with a scene root. Resolve
    // the actual item mesh, leaving plants, artifacts and scenery alone.
    auto* Expected=Kind?UFGItemDescriptor::GetItemMesh(Kind):nullptr;
@@ -168,7 +234,8 @@ class FHighwaterModule final : public FDefaultModuleImpl
    // an interaction target. The exported item meshes have no simple hull.
    Target->SetCollisionObjectType(ECC_WorldStatic);
    Target->SetCollisionResponseToAllChannels(ECR_Ignore);
-   if(Loose&&Kind->GetOutermost()==UHWStock::StaticClass()->GetOutermost()){
+   if(Loose&&Kind&&(Kind->GetOutermost()==UHWStock::StaticClass()->GetOutermost()||
+      Kind->GetOutermost()==UFPMaterial_Gear::StaticClass()->GetOutermost())){
     Target->SetCollisionResponseToChannel(ECC_WorldStatic,ECR_Block);
     Target->SetCollisionResponseToChannel(ECC_WorldDynamic,ECR_Block);
     Target->SetCollisionResponseToChannel(ECC_GameTraceChannel3,ECR_Block);
@@ -179,6 +246,7 @@ class FHighwaterModule final : public FDefaultModuleImpl
    Target->RegisterComponent();
    UE_LOG(LogHighwater,Verbose,TEXT("Pickup target %s bounds %s"),*Kind->GetName(),*Bounds.BoxExtent.ToString());
  }
+public:
  static UOutpostProfile* CampaignHardware(UObject* Outer)
  {
   auto* Profile=UOutpostProfileLibrary::MakeVanillaProfile(Outer);
@@ -205,14 +273,12 @@ public:
    World->GetTimerManager().SetTimerForNextTick(FTimerDelegate::CreateWeakLambda(Drop,[Drop](){FitDrop(Drop,0);}));
  }
 public:
- bool ClaimOutpost(UWorld* InWorld)
- {
-  return UOutpostCampaignSite::ClaimBuildingRecipes(InWorld,TEXT("Highwater"),&FHighwaterModule::CampaignHardware);
- }
  FDelegateHandle InstallTargets(UWorld* World)
  {
   if(!DrillHandle.IsValid())DrillHandle=SUBSCRIBE_METHOD_AFTER(AFGBuildableManufacturer::GetAvailableRecipes,&HWFilterDrillRecipes);
+  if(!HandMining.IsValid())HandMining=SUBSCRIBE_METHOD(AFGResourceNode::ExtractResourceAndGiveToPlayer,&FHighwaterModule::MineByHand);
   if(!MessageHandle.IsValid())MessageHandle=SUBSCRIBE_METHOD(UFGGameUI::AddPendingMessages,&FHighwaterModule::FilterMessages);
+  if(!PodExitHandle.IsValid())PodExitHandle=SUBSCRIBE_METHOD_AFTER(AFGStartingPod::RequestDropPodExit,&FHighwaterModule::OnPodExit);
   if(!World||!World->IsGameWorld())return {};
   const auto Handle=World->AddOnActorSpawnedHandler(FOnActorSpawned::FDelegate::CreateStatic(&TargetDrop));
   for(TActorIterator<AFGItemPickup> It(World);It;++It)TargetDrop(*It);
@@ -228,31 +294,39 @@ public:
 public:
  void StartupModule() override
  {
-  if(!HWCampaignEnabled())return;
+  if(!HWCampaignEnabled()||IsRunningCommandlet())return;
+  HWStartDiscovery();
   ConstructHandle = SUBSCRIBE_METHOD(UFGBuildGunStateBuild::InternalConstructHologram, &FHighwaterModule::GuardConstruction);
   static const struct {const TCHAR* Old;const TCHAR* Current;} ArtAliases[]={
 #include "CampaignAssetRedirects.inl"
   };
   SavedArtworkAliases.Reserve(UE_ARRAY_COUNT(ArtAliases));
   for(const auto& Alias:ArtAliases)SavedArtworkAliases.Emplace(ECoreRedirectFlags::Type_Package,Alias.Old,Alias.Current);
+  static const struct {const TCHAR* Old;const TCHAR* Current;} StockAliases[]={
+#include "CampaignStockRedirects.inl"
+   {TEXT("/Script/FactoryAnomalies.AnomalyDiscoveryState"),TEXT("/Script/Highwater.AnomalyDiscoveryState")}
+  };
+  for(const auto& Alias:StockAliases)SavedArtworkAliases.Emplace(ECoreRedirectFlags::Type_Class,Alias.Old,Alias.Current);
   AliasesRegistered=FCoreRedirects::AddRedirectList(SavedArtworkAliases,TEXT("Highwater retained artwork paths"));
   BeltHandle=AFGConveyorChainSubsystem::GetAdditionalItemDescriptors.AddStatic(&FHighwaterModule::GatherSolids);
  }
  void ShutdownModule() override
  {
+  HWStopDiscovery();
   if(AliasesRegistered)FCoreRedirects::RemoveRedirectList(SavedArtworkAliases,TEXT("Highwater retained artwork paths"));
   if(ConstructHandle.IsValid())UNSUBSCRIBE_METHOD(UFGBuildGunStateBuild::InternalConstructHologram, ConstructHandle);
   if(DrillHandle.IsValid())UNSUBSCRIBE_METHOD(AFGBuildableManufacturer::GetAvailableRecipes,DrillHandle);
+  if(HandMining.IsValid())UNSUBSCRIBE_METHOD(AFGResourceNode::ExtractResourceAndGiveToPlayer,HandMining);
   if(MessageHandle.IsValid())UNSUBSCRIBE_METHOD(UFGGameUI::AddPendingMessages,MessageHandle);
+  if(PodExitHandle.IsValid())UNSUBSCRIBE_METHOD(AFGStartingPod::RequestDropPodExit,PodExitHandle);
   AFGConveyorChainSubsystem::GetAdditionalItemDescriptors.Remove(BeltHandle);
 
  }
 };
 IMPLEMENT_MODULE(FHighwaterModule, Highwater)
-bool HWClaimOutpost(UWorld* World)
+UOutpostProfile* HWCampaignHardware(UObject* Outer)
 {
- if(auto* Module=FModuleManager::GetModulePtr<FHighwaterModule>(TEXT("Highwater")))return Module->ClaimOutpost(World);
- return false;
+ return FHighwaterModule::CampaignHardware(Outer);
 }
 FDelegateHandle HWInstallTargets(UWorld* World)
 {
@@ -609,11 +683,15 @@ void UHighwaterWorld::MaintainOutpostMenu()
   if(Intro){
    const bool Skip=Intro->ShouldSkipOnboarding();
    if(!Order&&!Skip&&!Intro->GetIsTutorialCompleted()){
-    if(Book->bOutpostKitIssued&&!KitSpoken){
+    auto* PC=Cast<AFGPlayerController>(GetWorld()->GetFirstPlayerController());
+    auto* Step=Intro->GetCurrentOnboardingStep();
+    if(Book->bOutpostKitIssued&&!KitSpoken&&!Book->bKitAnnounced){
      KitSpoken=true;
      Inbox.Remove(TEXT("Exp33"));
      Queue(TEXT("Exp34"));
-    }else if(!Book->bOutpostKitIssued&&!LandingSpoken&&Intro->GetIsIntroSequenceDone()){
+    }else if(!Book->bOutpostKitIssued&&!LandingSpoken&&!Book->bLandingAnnounced&&Intro->GetIsIntroSequenceDone()
+             &&PC&&!PC->IsPlayingIntroSequence()&&Step&&Step->LegacyID!=EIntroTutorialSteps::ITS_INTRO){
+     UE_LOG(LogHighwater,Display,TEXT("Outpost landing: pod sequence complete, queuing Exp33 at %s"),*Step->GetName());
      LandingSpoken=true;
      Queue(TEXT("Exp33"));
     }

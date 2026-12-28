@@ -2,7 +2,7 @@
 #include "Works.h"
 
 #if WITH_EDITOR
-#include "AnomalyDiscovery.h"
+#include "Discovery/AnomalyDiscovery.h"
 #include "AvailabilityDependencies/FGGamePhaseReachedDependency.h"
 #include "AvailabilityDependencies/FGItemPickedUpDependency.h"
 #include "Buildables/FGBuildableFactory.h"
@@ -39,8 +39,7 @@ const FFactoryResolvedPlan* ResolveAuditGuide(UWorld* World,bool bAddOrder,FStri
 {
     auto* Coordinator=NewObject<UFactoryWorldPlan>(World);
     const TPair<FName,FName> Features[]={{TEXT("FactoryOutpost"),TEXT("FactoryOutpost.Sites")},
-        {TEXT("FactoryIndustry"),TEXT("FactoryIndustry.Production")},
-        {TEXT("FactoryAnomalies"),TEXT("FactoryAnomalies.Discoveries")},{TEXT("FactorySounds"),TEXT("FactorySounds.Cues")}};
+        {TEXT("FactoryIndustry"),TEXT("FactoryIndustry.Production")}};
     for(const auto& Feature:Features)
         if(!Coordinator->RegisterProvider(UFactoryWorldPlan::NativeProvider(Feature.Key,Feature.Value),Error))return nullptr;
     if(!Coordinator->RegisterProvider(HWMakeCampaignProvider(TEXT("Highwater")),Error))return nullptr;

@@ -1,0 +1,118 @@
+{
+  "target": "Highwater 8.2.6",
+  "mix": "Deep Rumble with subtle pre-swell and drifting tail",
+  "format": "PCM signed 16-bit LE mono, 24000 Hz",
+  "timing": "Seconds from WAV start. Speech windows are cue-sheet estimates. Play the full file.",
+  "cues": [
+    {
+      "id": "Artefact01",
+      "file": "Resources/Voice/Artefact01.wav",
+      "source": "01_Acquisition.wav",
+      "duration_s": 6.185,
+      "speech_start_s": 3.48,
+      "speech_end_s": 4.005,
+      "caption": "Collect.",
+      "gate": null,
+      "sha256": "bc4db56c18039611e299ef9e5209f700365309f9fdfc29f618f2a2e8b9e7c12d"
+    },
+    {
+      "id": "Artefact02",
+      "file": "Resources/Voice/Artefact02.wav",
+      "source": "02_Instruction.wav",
+      "duration_s": 7.245,
+      "speech_start_s": 3.79,
+      "speech_end_s": 5.065,
+      "caption": "Retrieve the specimen.",
+      "gate": null,
+      "sha256": "1b4da19b53ee94501e789c46f2cda3e28921442c17b49d32801bd6c7ece897f7"
+    },
+    {
+      "id": "Artefact03",
+      "file": "Resources/Voice/Artefact03.wav",
+      "source": "03_Insistence.wav",
+      "duration_s": 8.317,
+      "speech_start_s": 4.05,
+      "speech_end_s": 6.136,
+      "caption": "You are required to collect this object.",
+      "gate": null,
+      "sha256": "40ed98ae3fa7a6e366a05496595b87d3992faa1ec0dc3fe29ff9a4a0345459a3"
+    },
+    {
+      "id": "Artefact04",
+      "file": "Resources/Voice/Artefact04.wav",
+      "source": "04_Impatience.wav",
+      "duration_s": 8.261,
+      "speech_start_s": 4.57,
+      "speech_end_s": 6.081,
+      "caption": "Pick. It. Up.",
+      "gate": null,
+      "sha256": "135d81da8c305a42741640282d9d32a9142bc1fb6fb4da9451ecb36256e7434d"
+    },
+    {
+      "id": "Artefact05",
+      "file": "Resources/Voice/Artefact05.wav",
+      "source": "05_Corporate.wav",
+      "duration_s": 13.543,
+      "speech_start_s": 4.08,
+      "speech_end_s": 11.363,
+      "caption": "Please be advised that time spent locating alien artefacts is only considered paid working time upon their successful collection.",
+      "gate": null,
+      "sha256": "79979c1afc32ff07ca9ce292ea415cc00fac68d837db7a9479696430ea1c2f39"
+    },
+    {
+      "id": "Artefact06",
+      "file": "Resources/Voice/Artefact06.wav",
+      "source": "06_Discovery.wav",
+      "duration_s": 13.67,
+      "speech_start_s": 3.92,
+      "speech_end_s": 11.49,
+      "caption": "Congratulations. You are the first human to discover this specimen. To ensure that you remain the first, please collect it immediately.",
+      "gate": null,
+      "sha256": "fdf26f8aeff45b7e8e1197bf199c419347a4b68be2c103e883db208c6de403de"
+    },
+    {
+      "id": "Artefact07",
+      "file": "Resources/Voice/Artefact07.wav",
+      "source": "07_Rescue.wav",
+      "duration_s": 13.647,
+      "speech_start_s": 4.19,
+      "speech_end_s": 11.467,
+      "caption": "An emergency locator beacon has been detected nearby. Collect the device to allow rescue personnel to determine your position.",
+      "gate": null,
+      "sha256": "7da59d62d86690f2ec9886cf182b1a6147b7656dc0e89b595f8537031e89a2a7"
+    },
+    {
+      "id": "Artefact08",
+      "file": "Resources/Voice/Artefact08.wav",
+      "source": "08_News.wav",
+      "duration_s": 15.482,
+      "speech_start_s": 4.34,
+      "speech_end_s": 13.302,
+      "caption": "This just in from Earth. A recent medical study has concluded that individuals who collect alien artefacts live significantly longer than those who do not.",
+      "gate": null,
+      "sha256": "498790051352810af498a4295c93d7cdc0bee021060e32cce3972f045e212b3e"
+    },
+    {
+      "id": "Artefact09",
+      "file": "Resources/Voice/Artefact09.wav",
+      "source": "09_Survey.wav",
+      "duration_s": 14.989,
+      "speech_start_s": 4.22,
+      "speech_end_s": 12.809,
+      "caption": "Incoming transmission from Survey Control. We've received your photograph. Could you turn the object over for us, please? You'll need to pick it up.",
+      "gate": "After the first photograph reaches Survey Control",
+      "sha256": "ea505f8965439b305ae9b12db7241367078803f5f7ae225e358064520800a133"
+    },
+    {
+      "id": "Artefact10",
+      "file": "Resources/Voice/Artefact10.wav",
+      "source": "10_Personal.wav",
+      "duration_s": 15.99,
+      "speech_start_s": 4.39,
+      "speech_end_s": 13.81,
+      "caption": "Relaying a personal message from... your favourite person. Hello. It's me. You promised you'd bring me something back. I'd like that one, please.",
+      "gate": null,
+      "sha256": "a7bb04fc2a00bd78e68a68722232d038ae6c9cea2c9f092b8fe4cd49f216c114"
+    }
+  ]
+}

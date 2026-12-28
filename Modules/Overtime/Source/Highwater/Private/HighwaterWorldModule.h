@@ -10,7 +10,7 @@ class UHighwaterWorldModule : public UGameWorldModule
     GENERATED_BODY()
 
 public:
-    UHighwaterWorldModule() { bRootModule=true; }
+    UHighwaterWorldModule();
     void DispatchLifecycleEvent(ELifecyclePhase Phase) override;
 };
 

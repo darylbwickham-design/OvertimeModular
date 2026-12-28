@@ -2,7 +2,7 @@
 
 void AHWFieldStand::DescribeJobs(TArray<FIndustryWorkOffer>& Offers) const
 {
- Offers.Add({UHWMakeFieldOrder::StaticClass(),true,UHWProductIronPlate::StaticClass(),1});
+ Offers.Add({UHWMakeFieldOrder::StaticClass(),true,UFPProduct_IronPlate::StaticClass(),1});
  Offers.Add({UHWMakeFieldTools::StaticClass(),true,nullptr,0});
  const auto* Manager=AFGSchematicManager::Get(GetWorld());
  if(Manager&&Manager->IsSchematicPurchased(UHWWorkshopDrives::StaticClass())){

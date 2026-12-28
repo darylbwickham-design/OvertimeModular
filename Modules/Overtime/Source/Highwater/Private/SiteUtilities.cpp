@@ -55,7 +55,7 @@ namespace HWUtilities
     It->CopyCompleteValue_InContainer(Plan,Template);
    FBill Needs=Template->GetIngredients();
    if(Entry.Plan==UHWUtilityPowerLine::StaticClass()&&Needs.Num()==1)
-    Needs[0].ItemClass=UHWProductCable::StaticClass();
+    Needs[0].ItemClass=UFPProduct_Cable::StaticClass();
    Plan->Setup(Entry.Title,Needs,Template->GetProducts(),Template->GetManufacturingDuration(),Gun);
    Changes.Add(Original,Entry.Plan);
   }

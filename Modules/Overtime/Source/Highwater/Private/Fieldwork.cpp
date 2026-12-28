@@ -1,6 +1,6 @@
 #include "Works.h"
 #include "EnhancedInputSubsystems.h"
-#include "AnomalyDiscovery.h"
+#include "Discovery/AnomalyDiscovery.h"
 #include "OutpostWorldState.h"
 #include "OutpostCampaignSite.h"
 #include "OutpostLayoutLibrary.h"
@@ -26,6 +26,9 @@
 #include "Engine/World.h"
 #include "EngineUtils.h"
 #include "TimerManager.h"
+#include "Blueprint/UserWidget.h"
+#include "Components/PanelWidget.h"
+#include "UObject/UObjectIterator.h"
 #include "GameFramework/PlayerController.h"
 #include "GameFramework/Pawn.h"
 #include "InputCoreTypes.h"
@@ -202,7 +205,13 @@ void UHighwaterWorld::OnWorldBeginPlay(UWorld& World)
  FWorldDelegates::LevelAddedToWorld.AddUObject(this,&UHighwaterWorld::MapSites);
  World.GetTimerManager().SetTimer(SurveyTimer,this,&UHighwaterWorld::Survey,3.f,true,.5f);
  HWCivil::Start(&World);
- if(auto* M=AFGSchematicManager::Get(&World))M->PurchasedSchematicDelegate.AddUniqueDynamic(this,&UHighwaterWorld::Purchased);
+ if(auto* M=AFGSchematicManager::Get(&World)){
+  M->PurchasedSchematicDelegate.AddUniqueDynamic(this,&UHighwaterWorld::Purchased);
+  if(World.GetNetMode()!=NM_DedicatedServer){
+   M->mOnActiveSchematicChanged.AddUniqueDynamic(this,&UHighwaterWorld::ActiveMilestoneChanged);
+   ActiveMilestoneChanged(M->GetActiveSchematic());
+  }
+ }
  RefreshStudies();
  if(World.GetNetMode()!=NM_Client)
  {
@@ -240,6 +249,9 @@ void UHighwaterWorld::Deinitialize()
  {
   FWorldDelegates::LevelAddedToWorld.RemoveAll(this);
   W->GetTimerManager().ClearTimer(SurveyTimer);
+  W->GetTimerManager().ClearTimer(MilestoneRefresh);
+  if(auto* Manager=AFGSchematicManager::Get(W))
+   Manager->mOnActiveSchematicChanged.RemoveDynamic(this,&UHighwaterWorld::ActiveMilestoneChanged);
   W->GetTimerManager().ClearTimer(InstrumentTimer);
   W->GetTimerManager().ClearTimer(ServerSiteTimer);
   W->GetTimerManager().ClearTimer(MeterTimer);
@@ -266,8 +278,48 @@ void UHighwaterWorld::RefreshStudies()
  for(int32 Index=0;Index<UE_ARRAY_COUNT(Studies);++Index)
   if(Manager->IsSchematicPurchased(Studies[Index]))Known|=1<<Index;
 }
+void UHighwaterWorld::ActiveMilestoneChanged(TSubclassOf<UFGSchematic> Step)
+{
+ auto* W=GetWorld();
+ if(!W||W->bIsTearingDown||W->GetNetMode()==NM_DedicatedServer)return;
+ auto& Timers=W->GetTimerManager();
+ Timers.ClearTimer(MilestoneRefresh);
+ MilestoneRefresh=Timers.SetTimerForNextTick(this,&UHighwaterWorld::ReconcileMilestoneRows);
+}
+
+void UHighwaterWorld::ReconcileMilestoneRows()
+{
+ auto* W=GetWorld();
+ if(!W||W->bIsTearingDown)return;
+ auto* Manager=AFGSchematicManager::Get(W);
+ if(!Manager)return;
+ const auto Active=Manager->GetActiveSchematic();
+ const int32 Count=Active?UFGSchematic::GetCost(Active).Num():0;
+ auto* Cost=FindObject<UClass>(nullptr,TEXT("/Game/FactoryGame/Interface/UI/InGame/ShoppingList/Widget_ActiveSchematicCost.Widget_ActiveSchematicCost_C"));
+ if(!Cost)return;
+ const auto* Handle=FindFProperty<FStructProperty>(Cost,TEXT("mUpdateHandle"));
+ if(!Handle||Handle->Struct!=FTimerHandle::StaticStruct())return;
+ // Native UMG rebuilds on selection. Removed rows can retain world timers
+ // even after their panel has detached them and the cached cost is empty.
+ TArray<UUserWidget*> Stale;
+ for(TObjectIterator<UUserWidget> It;It;++It){
+  auto* Row=*It;
+  if(!IsValid(Row)||Row->GetClass()!=Cost||Row->GetWorld()!=W)continue;
+  auto* Box=Row->GetParent();
+  if(!Box||!Count||Box->GetChildIndex(Row)>=Count)Stale.Add(Row);
+ }
+ for(auto* Row:Stale){
+  if(!IsValid(Row))continue;
+  auto* Timer=Handle->ContainerPtrToValuePtr<FTimerHandle>(Row);
+  W->GetTimerManager().ClearTimer(*Timer);
+  Row->RemoveFromParent();
+ }
+ if(Stale.Num())UE_LOG(LogHighwater,Display,TEXT("Retired %d stale milestone cost rows"),Stale.Num());
+}
+
 void UHighwaterWorld::Purchased(TSubclassOf<UFGSchematic> Step)
 {
+ ActiveMilestoneChanged(Step);
  MapScanner(AFGUnlockSubsystem::Get(GetWorld()),TEXT("mScannableResourcesPairs"));
  if(!ShotIndex&&Step&&Book.IsValid()&&Book->Expedition>0&&
     (Step.Get()==UHWRiftCommission::StaticClass()||Step->GetPathName().StartsWith(TEXT("/Game/FactoryGame/Schematics/Progression/"))))UnlockChime();
@@ -430,7 +482,7 @@ void UHighwaterWorld::UpdateInstrument()
    double Best=DBL_MAX;FVector Target=FVector::ZeroVector;
    for(TActorIterator<AFGResourceNode> It(W);It;++It)
    {
-    if(It->GetResourceClass()!=UHWPartSiderite::StaticClass()||!It->CanPlaceResourceExtractor())continue;
+    if(It->GetResourceClass()!=UFPMaterial_Siderite::StaticClass()||!It->CanPlaceResourceExtractor())continue;
     double D=FVector::Distance(Eye,It->GetActorLocation());if(D<Best){Best=D;Target=It->GetActorLocation();}
    }
    Msg+=(Best<DBL_MAX?FString::Printf(TEXT("\nTin-bearing siderite    %.0f m    (%.0f, %.0f)"),Best*.01,Target.X*.01,Target.Y*.01):FString(TEXT("\nNo tin-bearing seams in survey range")));

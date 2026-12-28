@@ -275,7 +275,7 @@ void UHighwaterWorld::CheckFieldProducts()
   CheckMesh(*It);
   if(auto* Link=FindFProperty<FSoftObjectProperty>(AFGResourceNodeBase::StaticClass(),TEXT("mMeshActor")))CheckMesh(Cast<AActor>(Link->GetObjectPropertyValue_InContainer(*It)));
  }
- const auto* Rod=GetDefault<UHWPartCuRod>();
+ const auto* Rod=GetDefault<UFPMaterial_CuRod>();
  auto* MeshField=FindFProperty<FObjectPropertyBase>(UFGItemDescriptor::StaticClass(),TEXT("mConveyorMesh"));
  auto* Mesh=MeshField?MeshField->GetObjectPropertyValue_InContainer(Rod):nullptr;
  UE_LOG(LogHighwater,Display,TEXT("HighwaterCheck records=%d stale=%d strata=%d painted=%d/%d rod=%s"),Seen,Bad,VeinMaterials.Num(),Painted,Visible,*GetNameSafe(Mesh));
