@@ -74,6 +74,32 @@ for(const [id,r] of Object.entries(recipes)){
  }
 }
 const report={classic:tag,pins,items,fixtures,portOrder:['beltIn','beltOut','pipeIn','pipeOut'],contracts,hardwareIssues,findings};
+if(fs.existsSync('.stage/capture/route.json')){
+ const capture=report.effective=JSON.parse(read('.stage/capture/effective.json'));
+ report.route=JSON.parse(read('.stage/capture/route.json'));
+ const native={BaseCrudeoil:'Desc_LiquidOil_C',BaseWater:'Desc_Water_C',BaseHardDrive:'Desc_HardDrive_C'};
+ for(const [id,recipe] of Object.entries(recipes)){
+  const path='/Script/Highwater.HWMake'+id;
+  const cdo=capture.definitions[path];
+  assert(cdo&&cdo.kind==='recipe',id);
+  assert.equal(cdo.seconds,recipe.seconds,id);
+  assert.deepEqual(cdo.producers.map(p=>'A'+p.split('.').at(-1)).sort(),[...recipe.producers].sort(),id);
+  for(const [expected,actual] of [[recipe.inputs,cdo.ingredients],[recipe.outputs,cdo.products]]){
+   assert.equal(expected.length,actual.length,id);
+   for(const [i,[key,n]] of expected.entries()){
+    const part=items.find(x=>x.id===key), row=actual[i];
+    if(part){
+     assert.equal(row.item,part.classPath,id);
+     assert.equal(row.form,{SOLID:1,LIQUID:2,GAS:3}[part.form],id);
+    }else assert.equal(row.item.split('.').at(-1),native[key]||key.replace(/^Base/,''),id);
+    assert.equal(row.amount,n,id);
+   }
+  }
+  contracts['recipe.'+id].effective=path;
+ }
+ assert.equal(report.route.checkpoints.length,33);
+ assert(report.route.checkpoints.every(r=>!r.missing.length&&!r.unbought.length));
+}
 const totals={};for(const x of Object.values(contracts))totals[x.status]=(totals[x.status]||0)+1;
 console.log({totals,issues:hardwareIssues.length,examples:hardwareIssues.slice(0,2),findings:findings.slice(0,10)});
 fs.mkdirSync('QA/Campaign',{recursive:true});

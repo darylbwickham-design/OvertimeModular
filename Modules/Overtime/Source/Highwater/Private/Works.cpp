@@ -276,7 +276,7 @@ public:
  FDelegateHandle InstallTargets(UWorld* World)
  {
   if(!DrillHandle.IsValid())DrillHandle=SUBSCRIBE_METHOD_AFTER(AFGBuildableManufacturer::GetAvailableRecipes,&HWFilterDrillRecipes);
-  if(!HandMining.IsValid())HandMining=SUBSCRIBE_METHOD(AFGResourceNode::ExtractResourceAndGiveToPlayer,&FHighwaterModule::MineByHand);
+  if(!HandMining.IsValid())HandMining=SUBSCRIBE_METHOD_VIRTUAL(AFGResourceNode::ExtractResourceAndGiveToPlayer,GetMutableDefault<AFGResourceNode>(),&FHighwaterModule::MineByHand);
   if(!MessageHandle.IsValid())MessageHandle=SUBSCRIBE_METHOD(UFGGameUI::AddPendingMessages,&FHighwaterModule::FilterMessages);
   if(!PodExitHandle.IsValid())PodExitHandle=SUBSCRIBE_METHOD_AFTER(AFGStartingPod::RequestDropPodExit,&FHighwaterModule::OnPodExit);
   if(!World||!World->IsGameWorld())return {};

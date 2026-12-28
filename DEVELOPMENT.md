@@ -1,3 +1,7 @@
-# Modular development source
+# Development source
 
-Development branch for Overtime 8.7.13 / FactoryIndustry 0.4.5 / FactoryOutpost 0.11.4 / FactoryAnomalies, FactoryParts and FactorySounds 0.4.1 (SML 3.12.1, game build 588266). This is source, not a new installable release. The six module sources are under Modules/, with Overtime containing the internal Highwater campaign plugin. Use Modules/, not the older Plugin/ or ArtSource/ history. Latest editable Content and resources and raw grid-model authoring JSON are included. Before building, run python Modules/FactoryOutpost/BuildAssets/restore_lance.py to reconstruct and SHA-256 verify the original 349,011,796-byte Rift rig. The matching SML/Unreal SDK is external; verify original build script paths in a clean checkout first. Never install classic and modular Highwater together. Main and published tags remain unchanged.
+Campaign 8.7.14-dev is under `Modules/Overtime`. Use the exact [provider commits](MODULE-REPOS.json) and the [isolated build instructions](DEVELOPERS.md). The independent provider trees in this historical combined checkout can differ from those pins.
+
+Earlier plugin snapshots, editable art, generator inputs and the independent sound and discovery projects remain for recovery. The campaign now owns sound and discovery internally. Avoid loading a second copy. Preserve the original rig and verify its SHA-256 before cooking. Rebase original generator paths before any future authoring work.
+
+This branch does not publish a release or update any independent provider.

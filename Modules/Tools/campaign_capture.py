@@ -16,6 +16,8 @@ fixture = json.loads((Path(__file__).parent / "Integration/route.json").read_tex
 steps = fixture["steps"]
 paths = set(fixture["targets"])
 paths.update(row["originalTarget"] for row in steps if row.get("originalTarget"))
+# Phase bills come from game phase assets. Only pass classes to the class loader.
+paths = {p for p in paths if not p.startswith("/Game/FactoryGame/GamePhases/")}
 content = Path(unreal.Paths.convert_relative_path_to_full(unreal.Paths.project_content_dir()))
 for area in ("Research", "Progression"):
     for asset in (content / "FactoryGame/Schematics" / area).rglob("*.uasset"):
