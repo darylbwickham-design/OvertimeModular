@@ -158,6 +158,20 @@ void UHighwaterWorld::AnimateSite()
  }),.005f,Rate);
 }
 
+// The two transient desks belong to the one built platform. Give them its
+// construction identity before native BeginPlay tries legacy save repair.
+void AHWOutpostDesk::BeginPlay()
+{
+ SetBuiltWithRecipe(UHWPlaceOutpost::StaticClass());
+ Super::BeginPlay();
+}
+
+void AHWRiftDesk::BeginPlay()
+{
+ SetBuiltWithRecipe(UHWPlaceOutpost::StaticClass());
+ Super::BeginPlay();
+}
+
 void AHWOutpostFoundation::BeginPlay()
 {
  SetBuiltWithRecipe(UHWPlaceOutpost::StaticClass());

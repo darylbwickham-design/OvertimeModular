@@ -349,12 +349,15 @@ UCLASS(Transient)
 class AHWOutpostDesk : public AOutpostCampaignHubTerminal
 {
  GENERATED_BODY()
+public:
+ virtual void BeginPlay() override;
 };
 UCLASS(Transient)
 class AHWRiftDesk : public AOutpostCampaignRiftTerminal
 {
  GENERATED_BODY()
 public:
+ virtual void BeginPlay() override;
  virtual void UpgradeTowTruck_Implementation() override;
 };
 

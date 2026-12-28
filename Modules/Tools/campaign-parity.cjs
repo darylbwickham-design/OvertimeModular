@@ -99,6 +99,33 @@ if(fs.existsSync('.stage/capture/route.json')){
  }
  assert.equal(report.route.checkpoints.length,33);
  assert(report.route.checkpoints.every(r=>!r.missing.length&&!r.unbought.length));
+ const sphere='/Game/FactoryGame/Prototype/WAT/Desc_WAT2.Desc_WAT2_C';
+ const assembly=baseline('Expedition.cpp'), trials=baseline('Journey.inl').split('default:return')[0];
+ const payments={};
+ function compareBill(id,line,actual,file){
+  const expected={[sphere]:1};
+  for(const [,key,n] of line.matchAll(/(UHW\w+)::StaticClass\(\),\s*(\d+)/g)){
+   const item=items.find(i=>i.legacy==='/Script/Highwater.'+key.slice(1));
+   assert(item,key);
+   expected[item.classPath]=Number(n);
+  }
+  const effective=Object.fromEntries(actual.map(x=>[x.item,x.amount]));
+  assert.equal(Object.keys(effective).length,actual.length,id);
+  assert.deepEqual(effective,expected,id);
+  payments[id]={status:'exact',from:file,classicAsParts:expected,effective};
+ }
+ const commission=assembly.split('GetMutableDefault<UHWRiftCommission>()->Setup(')[1].split(');')[0];
+ assert(commission.includes('{Sphere,1}'));
+ compareBill('Highwater.Commission',commission,capture.definitions['/Script/Highwater.HWRiftCommission'].cost,'Expedition.cpp');
+ const slots=[1,2,3,20,4,24,26,5];
+ for(const [i,slot] of slots.entries()){
+  const native=slot<6, entry=capture.shipments[i];
+  const line=(native?catalogue:trials).split('\n').find(x=>x.includes(native?'AdaptPhase('+slot+',':'case '+slot+':'));
+  assert(line,entry.id);
+  compareBill(entry.id,line,entry.bill,native?'WorksCatalog.cpp and Expedition.cpp':'Journey.inl and Expedition.cpp');
+  Object.assign(payments[entry.id],{movement:entry.movement,terminal:entry.ending,slot});
+ }
+ report.payments=payments;
 }
 const totals={};for(const x of Object.values(contracts))totals[x.status]=(totals[x.status]||0)+1;
 console.log({totals,issues:hardwareIssues.length,examples:hardwareIssues.slice(0,2),findings:findings.slice(0,10)});

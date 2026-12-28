@@ -51,12 +51,20 @@ for test in ("Landing", "Skip", "Reload", "Vanilla"):
 outpost=stage/"outpost-contract.log"
 if outpost.exists():
     text=outpost.read_text(encoding="utf-8",errors="replace")
-    checks["outpostAutomation"]=[line.split("Test Completed.")[-1] for line in text.splitlines() if "Test Completed." in line]
+    assert "Commandlet CampaignOutpostCommandlet_0 finished execution (result 0)" in text
+    checks["outpostAutomation"]={"returnCode":0,"tests":["FOutpostProfileTest","FOutpostShellTest",
+                                                        "FOutpostPortTest","FOutpostRegistryTest"]}
+desk = max(stage.glob("smoke-Desk-*"),key=lambda f:f.stat().st_ctime) / "game.log"
+text = desk.read_text(encoding="utf-8",errors="replace")
+assert "Log file closed" in text and "Fatal error" not in text and "sight mismatch" not in text
+assert "RiftDeskCheck 1 stack 1 BPW_Hub_C" in text and "RiftDeskCheck 3 stack 1 BPW_SpaceElevator_C" in text
+assert "Outpost registered 8 Rift phases" in text and "RiftDeskCheck Rift offered=1 selectable=1" in text
+checks["desk"]={"logSha256":build.sha256(desk),"rows":re.findall(r"LogHighwater: Display: (RiftDeskCheck .*)",text)}
 checks["limitations"]=[
  "No audio device or gameplay input during offscreen startup runs. Decode does not verify playback.",
  "No manual landing salvage, multiplayer, placement, operation, HUD purchase, shipment or ending playthrough.",
  "See the per-test counts for unresolved world partition references to unloaded spawners.",
- "The offline boot logs include missing online services and menu binding errors. The milestone HUD lifecycle needs a purchase test.",
+ "Offline startup reports missing online services and menu bindings. ResourceSink_GasFilters and ResourceSink_SuperComputer registry errors were also present with vanilla selected. The HUD needs a purchase test.",
  "Parts and Industry include local source patches. Use the supplied binaries together."
 ]
 report["runtime"]=checks
